@@ -3807,5 +3807,36 @@
         "url": ""
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "checked_unique": 53,
+    "checked_slots": 54,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 0,
+      "always_read_dropped": 1,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [
+      {
+        "slot": 4,
+        "broken_source": "Scuttleblurb",
+        "broken_url": "https://scuttleblurb.com",
+        "substitute_source": "BioSpace",
+        "substitute_headline": "Sanofi's $41B megadeal lands as pharma sentiment rises",
+        "substitute_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVXG4W1ZGLn0W44kNmx5fjxBvW7zr5cm5XNW4lN52hRhx5nR3bW7Y9pgv6lZ3lHW7wpGGT4HznBzN5yhsV8PkbGZW7CrvnX6q9bDBW4yHqkf7sq3xvW4xQPS64n_p0KV9RvyQ2SmDpjVYVS-L3Y6z6mW5jd9G32sLXS6W7rTcpf9gL0yhW2HWhjK9kZyCLW693rD92sqbMTW5-d4Bq26ZCHKW5TvdFC3Rc9T1Vhqdw_8wfDdcW7Ct-kr1NS6gbN4qMB7Tj1vx7W18G98h3q52gwW1B8D4n5Db4dkN7X6VfY7VBXvW6N327d5LvgZ5W7mrlYT7YwcKhW7zX0vt6shqDwW6W2M2-2GcT84N4XYLjtD5F__W3fL8tP5sK_QtW7dFtGY4SyGbwW4g5FZ15t5mKFW1sQwRP5gdsPgW6M47FN129jKyW850w9X9bHKlGW6MQ6n97_1yMQN3N5ZR4C9yKXW8SYN6y8MPVyHW995pY_3hWd6jW2Hr4Kv3PLV7kW35Xqql7_cStrW2W9xmg9fTDjmW7GVdPS22Dw0JW5hzBvm1VXWDFN3Jlf6T_kp9mVLR4KQ2kXK43W45BTBz4WR6fbf3N-4CC04"
+      }
+    ],
+    "dropped_items": [
+      {
+        "surface": "always_read",
+        "source": "MBI",
+        "headline": "Thank you for 6 months of supporting MBI Deep Dives",
+        "url": ""
+      }
+    ]
   }
 ]

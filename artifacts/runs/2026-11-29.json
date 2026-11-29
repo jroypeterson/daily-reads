@@ -1,0 +1,81 @@
+{
+  "run_date": "2026-11-29",
+  "generated_at": "2026-11-29T19:53:57Z",
+  "counts": {
+    "gmail_items": 102,
+    "tier2_items": 75,
+    "selected_articles": 4
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "2c9550a89ff2f710",
+      "headline": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
+      "source": "FiercePharma",
+      "url": "https://www.fiercepharma.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
+      "slot": 1,
+      "summary": "Sanofi is acquiring Insmed for $41 billion ($175/share, ~46% premium over Monday's close), its largest deal since the 2004 Aventis merger, securing two commercial respiratory drugs \u2014 Brinsupri (on pace for $1.35\u20131.4B in its first full year) and Arikayce (~$470M) \u2014 plus Phase 3 pipeline asset TPIP across pulmonary hypertension and fibrotic lung disease. The deal is explicitly designed to offset Dupixent's 2031 patent cliff, which accounts for roughly 40% of Sanofi revenue. Guggenheim estimates combined peak sales of the three assets could exceed $15 billion, with Sanofi's CFO expecting EPS accretion by end of 2028.",
+      "why_it_matters": "The largest biopharma M&A deal of 2026 resets valuation benchmarks for commercial-stage respiratory and rare-disease assets, with direct implications for SNY holders and comparable acquisition targets in the coverage universe.",
+      "signal_tags": [
+        "ticker_match:INSM",
+        "ticker_match:SNY",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "4 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "e063dca887fa3639",
+      "headline": "High Alert \u2014 Skepticism, in this kind of investment boom and technological transformation, is healthy",
+      "source": "The Transcript",
+      "url": "https://thetranscript.substack.com/p/11-23-2026-high-alert",
+      "slot": 2,
+      "summary": "The Transcript's weekly digest synthesizes executive commentary from major firms and AI leaders to map the tension between soaring AI infrastructure demand and investor skepticism about monetization and capital misallocation. Blackstone's Jon Gray acknowledges 'high bubble alert' while arguing pessimism has gone too far; AMD's Lisa Su insists demand is generational rather than cyclical; and OpenAI's Sam Altman raises a supply-chain double-counting risk where multiple chip makers each assume hyperscalers will absorb their entire output. The issue also notes Anthropic's IPO and Fed Chair Kevin Warsh's view that AI could supercharge idea generation and sustain growth well above long-run averages.",
+      "why_it_matters": "For a reader focused on AI impact, structural market insight, and investment-relevant analysis, this digest distills the highest-signal primary sources on the defining macro question of the cycle \u2014 whether AI capex is a generational buildout or a bubble \u2014 making it directly relevant to portfolio positioning across tech and finance holdings.",
+      "signal_tags": [
+        "priority:high",
+        "novelty",
+        "actionability",
+        "structural_market_insight",
+        "AI_impact"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "4e3e24b6b8ff2536",
+      "headline": "Building pharma's laboratory of the future",
+      "source": "McKinsey",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/building-pharmas-laboratory-of-the-future",
+      "slot": 3,
+      "summary": "McKinsey argues pharma R&D has hit an inflection point where agentic AI and physical lab robotics can converge into a closed-loop 'autonomous lab' \u2014 where robots execute experiments continuously and AI analyzes outputs to design the next run, compounding institutional knowledge rather than discarding it. The piece maps three architectural stages (isolated automation islands \u2192 orchestrated labs \u2192 fully autonomous labs) and lays out five strategic design choices, including what to build vs. buy, where to integrate tightly, and how to handle data governance. Real-world examples \u2014 Genentech's 54-fold molecule selection improvement, Novartis compressing purification from 7 days to 42 hours, AstraZeneca's 900 automated reactions in 192 hours \u2014 ground the framework in demonstrated results.",
+      "why_it_matters": "For investors and strategists tracking biopharma R&D productivity, this piece frames the competitive moat question directly: which companies are building proprietary AI-data flywheels (like BioNTech via InstaDeep) versus those ceding differentiation to commodity vendors \u2014 with downstream implications for CDMO, CRO, and lab tools valuations as DMTA cycle compression becomes the new benchmark.",
+      "signal_tags": [
+        "priority:high",
+        "AI_biology_intersection",
+        "analytical_depth",
+        "forward_looking",
+        "subsector:CDMO",
+        "subsector:CRO"
+      ],
+      "reading_time": "7 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "ef8d0c02ec9e671c",
+      "headline": "Sanofi's $41B megadeal lands as pharma sentiment rises",
+      "source": "BioSpace",
+      "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVXG4W1ZGLn0W44kNmx5fjxBvW7zr5cm5XNW4lN52hRhx5nR3bW7Y9pgv6lZ3lHW7wpGGT4HznBzN5yhsV8PkbGZW7CrvnX6q9bDBW4yHqkf7sq3xvW4xQPS64n_p0KV9RvyQ2SmDpjVYVS-L3Y6z6mW5jd9G32sLXS6W7rTcpf9gL0yhW2HWhjK9kZyCLW693rD92sqbMTW5-d4Bq26ZCHKW5TvdFC3Rc9T1Vhqdw_8wfDdcW7Ct-kr1NS6gbN4qMB7Tj1vx7W18G98h3q52gwW1B8D4n5Db4dkN7X6VfY7VBXvW6N327d5LvgZ5W7mrlYT7YwcKhW7zX0vt6shqDwW6W2M2-2GcT84N4XYLjtD5F__W3fL8tP5sK_QtW7dFtGY4SyGbwW4g5FZ15t5mKFW1sQwRP5gdsPgW6M47FN129jKyW850w9X9bHKlGW6MQ6n97_1yMQN3N5ZR4C9yKXW8SYN6y8MPVyHW995pY_3hWd6jW2Hr4Kv3PLV7kW35Xqql7_cStrW2W9xmg9fTDjmW7GVdPS22Dw0JW5hzBvm1VXWDFN3Jlf6T_kp9mVLR4KQ2kXK43W45BTBz4WR6fbf3N-4CC04",
+      "slot": 4,
+      "summary": "Plus, 5 biotechs likely to go public \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "why_it_matters": "Promoted from 'also considered' because the original slot-4 pick (Scuttleblurb) shipped a dead link.",
+      "signal_tags": [],
+      "reading_time": "N/A"
+    }
+  ]
+}
