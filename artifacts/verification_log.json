@@ -16459,5 +16459,77 @@
     "extraction_tier": "trafilatura",
     "passed": true,
     "reason": "Scuttleblurb's 'slops' format delivers exactly the competitive-moat and capital-allocation analytical depth the reader prizes, covering NVDA/AI positioning, TDG's M&A funnel, Remitly's unit economics, and Wise's strategic expansion \u2014 all with the practitioner lens that matches strong reader preferences."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Summit shares rebound with frontline lung cancer data",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article reports a high-impact Phase III clinical trial readout (HARMONi-3) with specific efficacy data, competitive context against Keytruda, and near-term regulatory implications \u2014 substantive and directly on-theme for Slot 1."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "MAHA ally Sara Brenner named acting commissioner of FDA",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a Slot 1 (Healthcare/Biopharma regulatory) story about FDA leadership succession, not a Finance/Macro story \u2014 and it lacks the analytical depth, market framework, or investment implications needed for Slot 2."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "We Must Pace the Frontier, Part 2",
+    "source": "Dario Amodei / darioamodei.com (via Hacker News)",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a substantive, deeply analytical piece, but it belongs to Slot 3 (Tech/AI) \u2014 it is Anthropic CEO Dario Amodei's essay on AI governance, training delays for alignment, and proposed regulatory frameworks, not a Finance/Macro article."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "TransDigm: Getting Rich With Mostly Borrowed Money",
+    "source": "MBI Deep Dives (Substack)",
+    "url": "https://mbideepdives.substack.com/p/transdigm-getting-rich-with-mostly",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "MBI Deep Dives delivers a deeply substantive, analytically rich breakdown of TransDigm's compounding flywheel \u2014 sole-source pricing power, decentralized ops, and leveraged capital allocation \u2014 that directly maps to the reader's strong preferences for serial acquirer analysis, competitive moat analysis, and deep business diligence."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "We Must Pace the Frontier, Part 2",
+    "source": "Dario Amodei / darioamodei.com (via Hacker News)",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "Dario Amodei's essay is a substantive, first-person account of Anthropic's governance philosophy with concrete disclosures (six-week training delay, 18,000+ security fixes) and specific legislative proposals, directly relevant to AI infrastructure investment timelines and regulatory risk for frontier labs."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Medicare Advantage threats, and 'shocking' employer costs",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article content provided is essentially just a newsletter header/preamble with an author bio, a subscription pitch, and a single Humana CEO quote \u2014 the substantive analysis of Medicare Advantage threats and employer costs referenced in the shortlist summary is not present in the full text supplied."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Value Investor Insight New Issue \u2014 GMO's Long/Short Strategy & GPCR/SGHT Coverage",
+    "source": "Value Investors Insight",
+    "url": "https://valueinvestorinsight.com/Content_Premium/investor-insight-good-with-the-bad-november-2026.aspx",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is paywalled \u2014 the full text is not accessible, only a preview teaser \u2014 so there is no substantive content to evaluate or summarize for the digest."
+  },
+  {
+    "date": "2026-12-01",
+    "headline": "Weekly Rundown: Waystar integrates into Google Cloud's Gemini for Healthcare; Oracle debuts AI agents for clinical trials",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai-agents-clinical-trials",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "The article covers substantive enterprise AI deployment across healthcare operations (RCM automation via Waystar/Google, clinical trial AI via Oracle) with a ticker match (WAY) and strong alignment with the reader's data infrastructure and AI impact preferences."
   }
 ]

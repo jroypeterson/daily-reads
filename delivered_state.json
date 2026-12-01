@@ -1,22 +1,6 @@
 {
   "delivered": [
     {
-      "id": "2f8dd83201de0c50",
-      "date": "2026-11-15"
-    },
-    {
-      "id": "25914c57ac4c1e74",
-      "date": "2026-11-15"
-    },
-    {
-      "id": "6d4464ffc9538be0",
-      "date": "2026-11-16"
-    },
-    {
-      "id": "65e4d27b7d90a81c",
-      "date": "2026-11-16"
-    },
-    {
       "id": "a096ea98e97e9acf",
       "date": "2026-11-17"
     },
@@ -127,6 +111,22 @@
     {
       "id": "ef8d0c02ec9e671c",
       "date": "2026-11-29"
+    },
+    {
+      "id": "a3d9c379d7e8b853",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "b8e464b9fbfb7f9e",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "f7afcdcbb4e344ed",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "793d2279a1c07afa",
+      "date": "2026-12-01"
     }
   ],
   "reader_pushed": {
@@ -396,6 +396,13 @@
     "https://email.mckinsey.com/T/v71000001a1fa0369cfa967656e96638858/f20dd9a81c874ba10000021ef3a0bcc2/f20dd9a8-1c87-4ba1-95c9-6ad1c277131f?__dU__=v0G4RBKTXg2GsTlMa8YbE0npiPHb7Gzq29ujr-mrJsl6bcn0E30HNSquNCCrd1XNAz&__F__=v0fUYvjHMDjRPMSh3tviDHXIoXcPxvDgUUCCPvXMWoX_0JoZLAZABQFzGdi2cn1iU7KJEa5whIrwYFLmjwNbDvNYUFCfX81-jKKF7Og39FLdhpZM4ZNQ2HqfoOEskA3iTTt0Dz3knnLqKPt2sG63kYxlvCv-NgS3QXFQGK1UO87aF99j3deYRHE2HxNYHJukKMGvG24tAmpNLozjW6pgpl7yy4dpqOnHn6lELmwtC-_8qVV0ordyB5GZ854o7fc4WPLVDa7wsU1pscydFXXx6kwWl0c3egCMi0Iku-X8Mf0Jg%3D": "2026-11-27",
     "https://thetranscript.substack.com/p/11-23-2026-high-alert": "2026-11-29",
     "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVXG4W1ZGLn0W44kNmx5fjxBvW7zr5cm5XNW4lN52hRhx5nR3bW7Y9pgv6lZ3lHW7wpGGT4HznBzN5yhsV8PkbGZW7CrvnX6q9bDBW4yHqkf7sq3xvW4xQPS64n_p0KV9RvyQ2SmDpjVYVS-L3Y6z6mW5jd9G32sLXS6W7rTcpf9gL0yhW2HWhjK9kZyCLW693rD92sqbMTW5-d4Bq26ZCHKW5TvdFC3Rc9T1Vhqdw_8wfDdcW7Ct-kr1NS6gbN4qMB7Tj1vx7W18G98h3q52gwW1B8D4n5Db4dkN7X6VfY7VBXvW6N327d5LvgZ5W7mrlYT7YwcKhW7zX0vt6shqDwW6W2M2-2GcT84N4XYLjtD5F__W3fL8tP5sK_QtW7dFtGY4SyGbwW4g5FZ15t5mKFW1sQwRP5gdsPgW6M47FN129jKyW850w9X9bHKlGW6MQ6n97_1yMQN3N5ZR4C9yKXW8SYN6y8MPVyHW995pY_3hWd6jW2Hr4Kv3PLV7kW35Xqql7_cStrW2W9xmg9fTDjmW7GVdPS22Dw0JW5hzBvm1VXWDFN3Jlf6T_kp9mVLR4KQ2kXK43W45BTBz4WR6fbf3N-4CC04": "2026-11-29",
-    "https://email.mg1.substack.com/c/eJxsksuOmzAYhZ8GdhP5gklYsBjlUpGGZNLJXDQbZOwfYi42MqYUnr5i1EodqUt_x_oW_zmCOyiNnWKu9cCbh6ErLZfwYIoCrC9jtCZinfsQ43XEonCDEfKh5arJStBguQOZcfdPylDg32NWCFqgSAAKGBC8QYziEBNCw0CwNRK-igkiIcYkwiHCAVrRFZKUbYDlkAdRtEZ4ReeRt9V98gLUlnjVD3nvuKhXwrR-E9-d63qPPnrk4JGDu4OzXPfCqs59-eqRAxfCDNp59CDuXJeQdQ3XHt05O4BHwj-vCbhtJo-EwgydWQhhASXrKPJI6EwNC4LpiAV5nd5JUyeV-XXe1eR8uwan7bHK6euYE1bwt6u6qGQ6365zWgl2eU76pG3ucpuE6U2w860ml91-TLej-ni_j5-euSZpldB0fhxP22MnaKou6jjKt8Slc4LOt706bY-zfEsWXvFvrxUnEZbbY7RyxcML-hGkRbqv0psMv1enp8Thj311TJ7ai9zN76fnA72-bFJfG6cKJbhTRmdu6iBuua3BKV36pgOdOctFrXSZ9UPXWeh7kLHfDXkmTNsOWrkpA83zBmS83G-Jmr8-JWNKAoZ9G1fWTB04sL3RXoDKZTOfzfVDLk3LlY6_dOa7_09w6MEuXhxEIQs2_s-Y_A4AAP__PqzoBg": "2026-11-29"
+    "https://email.mg1.substack.com/c/eJxsksuOmzAYhZ8GdhP5gklYsBjlUpGGZNLJXDQbZOwfYi42MqYUnr5i1EodqUt_x_oW_zmCOyiNnWKu9cCbh6ErLZfwYIoCrC9jtCZinfsQ43XEonCDEfKh5arJStBguQOZcfdPylDg32NWCFqgSAAKGBC8QYziEBNCw0CwNRK-igkiIcYkwiHCAVrRFZKUbYDlkAdRtEZ4ReeRt9V98gLUlnjVD3nvuKhXwrR-E9-d63qPPnrk4JGDu4OzXPfCqs59-eqRAxfCDNp59CDuXJeQdQ3XHt05O4BHwj-vCbhtJo-EwgydWQhhASXrKPJI6EwNC4LpiAV5nd5JUyeV-XXe1eR8uwan7bHK6euYE1bwt6u6qGQ6365zWgl2eU76pG3ucpuE6U2w860ml91-TLej-ni_j5-euSZpldB0fhxP22MnaKou6jjKt8Slc4LOt706bY-zfEsWXvFvrxUnEZbbY7RyxcML-hGkRbqv0psMv1enp8Thj311TJ7ai9zN76fnA72-bFJfG6cKJbhTRmdu6iBuua3BKV36pgOdOctFrXSZ9UPXWeh7kLHfDXkmTNsOWrkpA83zBmS83G-Jmr8-JWNKAoZ9G1fWTB04sL3RXoDKZTOfzfVDLk3LlY6_dOa7_09w6MEuXhxEIQs2_s-Y_A4AAP__PqzoBg": "2026-11-29",
+    "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/": "2026-12-01",
+    "https://mbideepdives.substack.com/p/transdigm-getting-rich-with-mostly": "2026-12-01",
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2": "2026-12-01",
+    "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVqv7X3YRmGyW5N26bZ6kzMCxW8Ny6Rt5X_nTRN13dgql5nR3bW7Y9pgv6lZ3pvW2xMPY97BXsLGN4s4_qvm3SCVW96ssv_4SnyNXN24dQdMSWKJZW6QdLm24PVkgCW3ZPxp37y-j5TV6B9z1921RVdW8x599Z3Nl29zW5Xy07-4Nz12SW379hfC8r962hW7StCc46fW0rRW4Cj4R38ZdWBRN8Jnv8chDb6BN3ZqX-fv4Bv9VsGZZz6NNPC-W4RRKkj7XVmFmW6xk8J3985Rg-W2QvNYP1VbX2fW2xJYzd5lr_02W7TClPl8v4qq-W6hWTDx6cqtDbW14zdfL5PCFQXW4tW9nV7xs0HqVlhsmZ8WcplSW7cMyk74cT4JPN5gNqrnfZk-sV5rN_X2DtcjJW5jhKBH2MBbZYW1vjbKF1q3PMCW2V2qKw2szjsvW75lK_p55mjxQW3thm4f10n5s3N3dxy6zDT7v3W45pQVx7qGhBdW8SxHGH4MVKCTW5RLmg71HRcjDW8KG-TR4nWmb8W2hZB3Y4p4k15W3YYTHR4QPRzXW21cCLf293fSFW3mjG_V3dt6qkW8YHPgV2kd4SHf4d1zfY04": "2026-12-01",
+    "https://valueinvestorinsight.com/Content_Premium/investor-insight-good-with-the-bad-november-2026.aspx": "2026-12-01",
+    "https://mbideepdives.substack.com/p/transdigm-getting-rich-with-mostly?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjY3ODMyMTAsImlhdCI6MTc5NjA0OTM1NywiZXhwIjoxNzk4NjQxMzU3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.XfhxUNsWxZDCqRo2uT8sLDsG50NAeOsJm_dj-oJ54iE": "2026-12-01",
+    "https://thetranscript.substack.com/subscribe?r=w2qs&next=https%3A%2F%2Fthetranscript.substack.com%2Fp%2F11-30-2026-holiday-season": "2026-12-01"
   }
 }

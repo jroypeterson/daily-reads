@@ -3838,5 +3838,29 @@
         "url": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "checked_unique": 67,
+    "checked_slots": 70,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 0,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [
+      {
+        "slot": 4,
+        "broken_source": "Fierce Healthcare",
+        "broken_url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai-agents-clinical-trials",
+        "substitute_source": "BioSpace",
+        "substitute_headline": "Summit rebounds as ivonescimab beats Keytruda in lung cancer",
+        "substitute_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVqv7X3YRmGyW5N26bZ6kzMCxW8Ny6Rt5X_nTRN13dgql5nR3bW7Y9pgv6lZ3pvW2xMPY97BXsLGN4s4_qvm3SCVW96ssv_4SnyNXN24dQdMSWKJZW6QdLm24PVkgCW3ZPxp37y-j5TV6B9z1921RVdW8x599Z3Nl29zW5Xy07-4Nz12SW379hfC8r962hW7StCc46fW0rRW4Cj4R38ZdWBRN8Jnv8chDb6BN3ZqX-fv4Bv9VsGZZz6NNPC-W4RRKkj7XVmFmW6xk8J3985Rg-W2QvNYP1VbX2fW2xJYzd5lr_02W7TClPl8v4qq-W6hWTDx6cqtDbW14zdfL5PCFQXW4tW9nV7xs0HqVlhsmZ8WcplSW7cMyk74cT4JPN5gNqrnfZk-sV5rN_X2DtcjJW5jhKBH2MBbZYW1vjbKF1q3PMCW2V2qKw2szjsvW75lK_p55mjxQW3thm4f10n5s3N3dxy6zDT7v3W45pQVx7qGhBdW8SxHGH4MVKCTW5RLmg71HRcjDW8KG-TR4nWmb8W2hZB3Y4p4k15W3YYTHR4QPRzXW21cCLf293fSFW3mjG_V3dt6qkW8YHPgV2kd4SHf4d1zfY04"
+      }
+    ],
+    "dropped_items": []
   }
 ]

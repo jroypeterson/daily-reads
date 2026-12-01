@@ -1,0 +1,81 @@
+{
+  "run_date": "2026-12-01",
+  "generated_at": "2026-12-01T00:51:50Z",
+  "counts": {
+    "gmail_items": 101,
+    "tier2_items": 90,
+    "selected_articles": 4
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "a3d9c379d7e8b853",
+      "headline": "Summit shares rebound with frontline lung cancer data",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+      "slot": 1,
+      "summary": "Summit Therapeutics' ivonescimab combined with chemotherapy beat Keytruda plus chemotherapy in the global Phase III HARMONi-3 trial for first-line squamous NSCLC, reducing the risk of disease progression or death by 30% (HR 0.70) and extending median PFS by approximately four months. This marks the first global Phase III win for any drug against Keytruda in this setting, a dramatic reversal coming just two weeks after the FDA rejected ivonescimab in a different NSCLC subgroup. Overall survival data remain immature at interim analysis, leaving the full commercial and regulatory thesis still developing.",
+      "why_it_matters": "SMMT surged ~90% on the data, the result directly threatens Merck's most lucrative franchise, and it validates the PD-1\u00d7VEGF bispecific class \u2014 opening a potential new BLA pathway and reshaping competitive dynamics across first-line lung cancer treatment.",
+      "signal_tags": [
+        "ticker_match:SMMT",
+        "ticker_match:MRK",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "b8e464b9fbfb7f9e",
+      "headline": "TransDigm: Getting Rich With Mostly Borrowed Money",
+      "source": "MBI Deep Dives (Substack)",
+      "url": "https://mbideepdives.substack.com/p/transdigm-getting-rich-with-mostly",
+      "slot": 2,
+      "summary": "MBI Deep Dives conducts a comprehensive deep dive into TransDigm (TDG), tracing its evolution from a $55M leveraged buyout in 1993 through three private equity owners to a $35B-debt public compounder that has never issued equity. The piece dissects TDG's three core value drivers \u2014 proprietary sole-source parts, aggressive aftermarket repricing, and decentralized operations across 57 units \u2014 and shows how the LBO model persists inside a public wrapper, funding acquisitions and $394.50/share in cumulative special dividends entirely from cash flow and debt. Historical episodes (Adams Rite repricing, Champion Aviation post-9/11, GFC cost cuts) illustrate how the playbook repeats with high fidelity across cycles.",
+      "why_it_matters": "TransDigm is the canonical case study for evaluating sole-source pricing moats and leveraged roll-up structures \u2014 lessons directly transferable to medtech, healthcare services, and any serial acquirer where proprietary IP and switching costs sustain above-market pricing power.",
+      "signal_tags": [
+        "priority:high",
+        "serial_acquirer_analysis",
+        "competitive_moat_analysis",
+        "deep_business_diligence",
+        "analytical_depth",
+        "long_form_investment_writing"
+      ],
+      "reading_time": "18 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "dce8e69f9d7855ba",
+      "headline": "We Must Pace the Frontier, Part 2",
+      "source": "Dario Amodei / darioamodei.com (via Hacker News)",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "slot": 3,
+      "summary": "Anthropic CEO Dario Amodei reveals that the company deliberately delayed pretraining of its next frontier model by at least six weeks to address security and alignment concerns, fixing over 18,000 internal security issues in the process. The essay outlines five principles Amodei believes should become mandatory government legislation for frontier AI labs: risk assessments, independent audits, in-house safety watchdogs, speed limits on recursive self-improvement, and development restrictions. Amodei argues that voluntary self-regulation by big tech is structurally insufficient and that statutory mandates are the only credible path to safe frontier AI development.",
+      "why_it_matters": "A voluntary six-week training pause at a leading frontier lab signals that alignment risk is now a real operating constraint \u2014 not a theoretical one \u2014 with direct implications for competitive dynamics among frontier labs, enterprise AI adoption timelines, and the emerging regulatory framework that will shape infrastructure investment decisions.",
+      "signal_tags": [
+        "novelty",
+        "actionability",
+        "ai_impact",
+        "high_priority_source",
+        "analytical_depth"
+      ],
+      "reading_time": "14 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "793d2279a1c07afa",
+      "headline": "Summit rebounds as ivonescimab beats Keytruda in lung cancer",
+      "source": "BioSpace",
+      "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVqv7X3YRmGyW5N26bZ6kzMCxW8Ny6Rt5X_nTRN13dgql5nR3bW7Y9pgv6lZ3pvW2xMPY97BXsLGN4s4_qvm3SCVW96ssv_4SnyNXN24dQdMSWKJZW6QdLm24PVkgCW3ZPxp37y-j5TV6B9z1921RVdW8x599Z3Nl29zW5Xy07-4Nz12SW379hfC8r962hW7StCc46fW0rRW4Cj4R38ZdWBRN8Jnv8chDb6BN3ZqX-fv4Bv9VsGZZz6NNPC-W4RRKkj7XVmFmW6xk8J3985Rg-W2QvNYP1VbX2fW2xJYzd5lr_02W7TClPl8v4qq-W6hWTDx6cqtDbW14zdfL5PCFQXW4tW9nV7xs0HqVlhsmZ8WcplSW7cMyk74cT4JPN5gNqrnfZk-sV5rN_X2DtcjJW5jhKBH2MBbZYW1vjbKF1q3PMCW2V2qKw2szjsvW75lK_p55mjxQW3thm4f10n5s3N3dxy6zDT7v3W45pQVx7qGhBdW8SxHGH4MVKCTW5RLmg71HRcjDW8KG-TR4nWmb8W2hZB3Y4p4k15W3YYTHR4QPRzXW21cCLf293fSFW3mjG_V3dt6qkW8YHPgV2kd4SHf4d1zfY04",
+      "slot": 4,
+      "summary": "Plus, Vertex&#39;s kidney drug hit with FDA delay \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "why_it_matters": "Promoted from 'also considered' because the original slot-4 pick (Fierce Healthcare) shipped a dead link.",
+      "signal_tags": [],
+      "reading_time": "N/A"
+    }
+  ]
+}
