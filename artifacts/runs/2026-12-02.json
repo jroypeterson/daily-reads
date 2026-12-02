@@ -1,0 +1,74 @@
+{
+  "run_date": "2026-12-02",
+  "generated_at": "2026-12-02T09:59:55Z",
+  "counts": {
+    "gmail_items": 102,
+    "tier2_items": 90,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "d080d2408cdd8f39",
+      "headline": "Inside Judy Faulkner's relentless Epic leadership",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/",
+      "slot": 1,
+      "summary": "STAT News publishes an investigative series installment on Epic Systems CEO Judy Faulkner, 83, who after nearly 50 years still controls the company with granular intensity \u2014 including a color-coded competitor alert system to track rivals. Based on dozens of interviews with current and former employees, hospital executives, and competitors, the piece examines Epic's dominance over U.S. hospital infrastructure (280M+ patient records), its antitrust exposure, and an unresolved succession question. The article frames Epic less as a tech company and more as a personality-driven institution whose future is inseparable from Faulkner's continued control.",
+      "why_it_matters": "For healthcare and health-tech investors, Epic is effectively the data layer of U.S. hospital infrastructure \u2014 understanding its governance concentration risk, succession vacuum, and competitive defense posture is essential for evaluating any vendor, interoperability play, or company that must partner with or displace Epic.",
+      "signal_tags": [
+        "ticker_match:HCAT",
+        "high_priority_source:STAT",
+        "analytical_depth",
+        "competitive_moat_analysis",
+        "corporate_governance",
+        "health_software_SaaS",
+        "deep_business_diligence"
+      ],
+      "reading_time": "12 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "00aa10fcacc764aa",
+      "headline": "Nobody Wants to Own the Risk on Obesity Drugs. Medicare Just Proved It.",
+      "source": "The Health Care Blog",
+      "url": "https://thehealthcareblog.com/blog/2026/12/02/nobody-wants-to-own-the-risk-on-obesity-drugs-medicare-just-proved-it/",
+      "slot": 2,
+      "summary": "Medicare's GLP-1 Bridge program was deliberately architected to bypass Part D sponsors \u2014 removing insurer risk entirely \u2014 because when plans were asked to bear that risk under the BALANCE Model, participation collapsed and CMS postponed the Part D rollout indefinitely. The authors argue this isn't insurer greed but a structural impossibility: drugs whose savings materialize over 15-20 years cannot be rationally purchased by entities that hold patients for 1-4 years with no mechanism to recover preventive investment when members churn. Even Medicare, which has the right horizon, meets most patients too late to capture the highest-value early intervention window.",
+      "why_it_matters": "The structural risk-ownership vacuum described here is the central unresolved question in managed care economics \u2014 with direct valuation implications for Part D sponsors, PBMs, and any biopharma company (NVO, LLY) betting on durable broad Medicare reimbursement for GLP-1s and the gene therapies and dementia drugs that will face the same actuarial problem next.",
+      "signal_tags": [
+        "high_priority_source:THCB",
+        "healthcare_adjacent_finance",
+        "payer_dynamics",
+        "drug_pricing",
+        "reimbursement",
+        "structural_market_insight",
+        "actionability"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "dd8022d2de379d1f",
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "source": "Google DeepMind (via Hacker News / DeepMind Blog)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "slot": 3,
+      "summary": "Google DeepMind released CellGemma, an open-weight foundation model (~4.5B parameters on Gemma 4 E4B architecture) trained on 564 million cell states that predicts cellular responses to small-molecule drugs, cytokines, CRISPR perturbations, and real-world clinical treatments. Three architectural innovations \u2014 a whole-gene token vocabulary of ~20,000 genes, built-in biological context encoding, and a focus on treatment-specific differential gene expression \u2014 allow it to outperform population-average baselines across all 32 benchmarks while running on a single consumer GPU. In a lab-validated proof-of-concept, CellGemma's virtual screen across 15,000 drugs and a genome-wide gene screen identified candidates that successfully sensitized previously GPNMB-negative thyroid cancer cells to CAR T immunotherapy.",
+      "why_it_matters": "An openly licensed, GPU-accessible foundation model that demonstrably accelerates virtual drug and gene-target screening \u2014 with lab validation \u2014 raises near-term questions about R&D productivity gains across oncology-focused biotechs and the competitive positioning of CRO and AI drug-discovery platforms.",
+      "signal_tags": [
+        "AI_biology_intersection",
+        "novelty",
+        "actionability",
+        "open_weights_model",
+        "cancer_research",
+        "drug_discovery"
+      ],
+      "reading_time": "7 min",
+      "snippet_only": false
+    }
+  ]
+}

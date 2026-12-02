@@ -16531,5 +16531,77 @@
     "extraction_tier": "snippet_fallback",
     "passed": true,
     "reason": "The article covers substantive enterprise AI deployment across healthcare operations (RCM automation via Waystar/Google, clinical trial AI via Oracle) with a ticker match (WAY) and strong alignment with the reader's data infrastructure and AI impact preferences."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Inside Judy Faulkner's relentless Epic leadership",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "This is a substantive, deeply reported investigative profile from STAT News covering Epic's competitive moat, governance risks, succession uncertainty, and antitrust exposure \u2014 all highly relevant to healthcare infrastructure investors and health-tech strategists."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "source": "Google DeepMind (via Hacker News / DeepMind Blog)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a substantive, lab-validated AI-biology article but belongs squarely in Slot 3 (Tech/AI with healthcare application), not Slot 2 (Finance/Macro), and has no meaningful macro, earnings, pricing, or market-structure content."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Money Stuff: All the Bonds Are for AI",
+    "source": "Bloomberg (Matt Levine)",
+    "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-01/all-the-bonds-are-for-ai",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article text is essentially a Bloomberg paywall/navigation shell with no substantive content visible \u2014 the actual column text was truncated before any analytical substance about AI bond markets, credit ratings, or systematic risk could be evaluated, making it impossible to confirm the depth claimed in the shortlist summary."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "AI economics in action: What four companies have done and learned",
+    "source": "McKinsey",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is substantive and practitioner-grounded, but it fits Slot 3 (Tech/AI) far better than Slot 2 (Finance/Macro) \u2014 it is fundamentally an AI deployment and FinOps piece, not a finance or macro article, and the reader taste profile flags 'AI impact' and 'data infrastructure' as strong preferences that align with Slot 3."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Sara Brenner again tapped to lead FDA as 'acting' commissioner",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This article belongs in Slot 1 (Healthcare/Biopharma) as an FDA leadership/regulatory news item, not Slot 2 (Finance/Macro), and while substantive enough for Slot 1, it is a news brief rather than deep analysis \u2014 it lacks the macro, earnings, or market-structure depth required for the finance slot."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "Nobody Wants to Own the Risk on Obesity Drugs. Medicare Just Proved It.",
+    "source": "The Health Care Blog",
+    "url": "https://thehealthcareblog.com/blog/2026/12/02/nobody-wants-to-own-the-risk-on-obesity-drugs-medicare-just-proved-it/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article delivers genuine structural analysis of why GLP-1 coverage economics are broken across all U.S. payers \u2014 grounding the policy failure in a clear mechanism (mismatched time horizons, no market in members) with direct implications for managed care valuations and Medicare program durability."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "source": "Google DeepMind (via Hacker News / DeepMind Blog)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "CellGemma is a substantive, technically deep release from Google DeepMind that directly instantiates the reader's strongest preference \u2014 AI and biology intersection \u2014 with lab-validated results, open-weight access, and clear implications for drug discovery productivity, fitting Slot 3 precisely."
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "18 payers suing over 2027 Medicare Advantage star ratings",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "This is a substantive regulatory/litigation article but belongs in Slot 1 (Healthcare/Biopharma) given its direct payer sector and CMS regulatory focus, and it doesn't pass the Wildcard 'would I forward this?' test for a reader whose taste profile skews toward analytical depth, investment process, and AI/data infrastructure rather than litigation catalogues."
   }
 ]
