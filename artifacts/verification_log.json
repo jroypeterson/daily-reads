@@ -16603,5 +16603,77 @@
     "extraction_tier": "tavily",
     "passed": false,
     "reason": "This is a substantive regulatory/litigation article but belongs in Slot 1 (Healthcare/Biopharma) given its direct payer sector and CMS regulatory focus, and it doesn't pass the Wildcard 'would I forward this?' test for a reader whose taste profile skews toward analytical depth, investment process, and AI/data infrastructure rather than litigation catalogues."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article reports a clean Phase 3 win for argenx's empasiprubart in MMN \u2014 a coverage universe ticker event with direct NDA and revenue runway implications \u2014 and contains sufficient clinical and competitive depth to meet Slot 1 criteria."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "[LMB] Limbach didn't need an AI boom",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The full article text is a paywall-gated stub showing only teaser blurbs and 'upcoming posts' lists \u2014 there is no substantive LMB analysis visible in the provided content, so depth cannot be verified and the article cannot be evaluated on its merits."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+    "source": "Hacker News / NSA",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a thin press release with generic advisory bullet points \u2014 it lacks the analytical depth, market implications, or investment-relevant insight required for Slot 2, and while the topic is interesting, the actual content is a brief government announcement rather than substantive analysis of competitive moats, infrastructure spend, or financial implications."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "AI economics in action: What four companies have done and learned",
+    "source": "McKinsey",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey QuantumBlack's practitioner case studies on AI FinOps \u2014 including token governance, model routing, and cost-per-useful-outcome frameworks \u2014 offer substantive, investment-relevant depth on enterprise AI economics that directly aligns with the reader's strong interest in data infrastructure, AI impact, and competitive moat analysis."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+    "source": "Hacker News / NSA",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a thin press release (~300 words) with no analytical depth, no specific technical detail about the AI discoveries, and no actionable investment insight \u2014 it fails the depth standard and lacks the substance required for Slot 3 despite the topic being legitimately relevant."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "Exclusive: Inside Judy Faulkner's relentless Epic leadership",
+    "source": "STAT News",
+    "url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/VVyFgt3fytP4W5_4VXC3J4PJQW3hB9jJ5Y1-48N3X6VHv3qgz0W7lCdLW6lZ3n6W8SZ9pp1sQCBbW2VS7cd4s7R8cN6ZMsT334KPLW23w1zr7DhhggN5zxMTK7VXmlVDqdTx30PmPFW5-Yt733HqcsNW6vTl279bbntKW248hdl91nC-rW2N7XxG5BQZpHW2VFGZC738SN5W1x-Mx_1b_JN9W4X71ZD265mbgW6y4_sV4yV3FBW6pwhhF1RbngYW3mMqxs3cxghYW10tf2K4MgFqNW1KZ6Mv2MGsGwW2TJX9_466WqnW5PmDL53_kGntW4fQ0tt2zgpM8N7mDjtdphL6LW4tdzdZ3Kmr8XVnQz3S8Sv06Cf5MG9wF04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is fully paywalled \u2014 the actual content is inaccessible, and what was retrieved is only the STAT+ subscription page with pricing and feature descriptions, providing zero substantive information about Judy Faulkner or Epic's strategy."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "[scuttleslops] LYV, agentic commerce, AI and the real economy, superintelligence",
+    "source": "Scuttleblurb",
+    "url": "https://scuttleblurb.com",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article text provided is not the actual full content of the target scuttleslops issue \u2014 it's a jumbled feed of excerpts and teasers from multiple different Scuttleblurb posts, making it impossible to verify substance, depth, or accuracy of the shortlist summary about agentic commerce and superintelligence."
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "MBI Deep Dives: There Is No Next Buffett",
+    "source": "MBI",
+    "url": "https://mbideepdives.substack.com/p/there-is-no-next-buffett",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is paywalled after the introductory paragraph \u2014 there is no substantive content available to evaluate, making it impossible to verify depth, accuracy of the shortlist summary, or fit for any slot."
   }
 ]
