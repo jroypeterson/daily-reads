@@ -1,0 +1,65 @@
+{
+  "run_date": "2026-12-04",
+  "generated_at": "2026-12-04T20:21:46Z",
+  "counts": {
+    "gmail_items": 141,
+    "tier2_items": 90,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "77f6d46d3e402ba6",
+      "headline": "The pharma operations reset: Choosing what matters",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a24206edfdbef0cf6e965fd798/20b21308bd5949130000021ef3a0bcc2/20b21308-bd59-4913-b6c2-874b32a39496",
+      "slot": 1,
+      "summary": "McKinsey examines how pharma companies should reprioritize their operational strategies amid patent cliffs, biosimilar pressure, and cost headwinds, offering a structured framework for evaluating manufacturing, supply chain, and digital investments. The piece distinguishes which operational bets generate durable competitive advantage versus those that are table stakes. It is particularly relevant for assessing CDMOs, CROs, and large-cap biopharma holdings through a structural lens.",
+      "why_it_matters": "Provides a consulting-grade framework for evaluating operational moats in pharma \u2014 actionable for portfolio positioning in CDMOs and large-cap biopharma facing structural margin pressure.",
+      "signal_tags": [
+        "priority:high",
+        "source_preference:mckinsey",
+        "competitive_moat_analysis",
+        "deep_business_diligence",
+        "analytical_depth",
+        "actionability"
+      ],
+      "reading_time": "7 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "322d6d8eb483b890",
+      "headline": "3 payers picked for Missouri Medicaid contracts; UnitedHealthcare loses spot",
+      "source": "Becker's Payer Issues",
+      "url": "https://www.beckerspayer.com/payer/medicaid/3-payers-picked-for-missouri-medicaid-contracts-unitedhealthcare-loses-spot/",
+      "slot": 2,
+      "summary": "Missouri dropped UnitedHealthcare from its Medicaid managed care program, awarding contracts to Centene, Elevance Health, and Molina Healthcare starting July 2027. The contracts cover roughly 1 million beneficiaries, representing a meaningful redistribution of Medicaid market share. This loss compounds UNH's existing reputational and regulatory pressures, while providing a tangible win for its competitors.",
+      "why_it_matters": "A concrete Medicaid contract loss for UNH \u2014 with share going to CNC, ELV, and MOH \u2014 is directly actionable for managed care positioning and reinforces the thesis that UNH's franchise erosion may be structural rather than cyclical.",
+      "signal_tags": [
+        "ticker_match:CNC",
+        "ticker_match:ELV",
+        "ticker_match:UNH",
+        "regulatory_affairs",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "2 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "bfb97b944ff67782",
+      "headline": "BMS unveils $530M AI-enabled hub amid R&D restructure",
+      "source": "BioSpace",
+      "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWKFqP64zxxvW87lcFr3vm0yYW6YVQGc5Y7YrVN6pj1Xn5nR3bW7Y9pgv6lZ3pDW3hw4H61mQWQ0W44dv9w3PWp4JVzyf4-92Y0ZcW1gzmYW2s3Nr4VskBvM4V3Mb4W6x7JFJ3_mjjbVPG8D24-2LPmW1TjRP76Y8MjsN52yKPsz2v5pW7jBT2F2MT3KdW5NKb1h6Y-bK8VKftlX1y5j0gW5X1p7283jpQVW2BpvlL8bTy_TW1w922h5Khj1xW3qTqlx5S0z0rW81DdqJ676JKcW8XS5pP4xbjCWW8D-8n15xBZb3N11lb6VkVHmfN42DpcmJ59-fW2CK0R91s5lS5W3tPMSJ7ny1xzW7r-7-r1kxHqCVN5VJk8kbj6dVT_pSQ1VSF3gW6605lN13wgjSW3nW0Rp5d6mWrW5l5x-r3sydbqW77nsN0354LhXW2SBSQg79xFkqW7Mr2Cl79rsFKW6x6yp68G85xJW4Nf5yJ8K9Q4GW3y-YXb2K6-r6W12X_Pp8vb9hyVx-Xtt2y8yqLW6ftkVs6y9qK1W52M-Zf8CBwGVW979c5C1fyq9NV271Z15wdh13W1MrqRk4dVCtMf72PVlM04",
+      "slot": 3,
+      "summary": "Plus, faith-based investors demand drug price transparency from Big Pharma \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "why_it_matters": "Promoted from 'also considered' because the original slot-3 pick (Stratechery) shipped a dead link.",
+      "signal_tags": [],
+      "reading_time": "N/A"
+    }
+  ]
+}

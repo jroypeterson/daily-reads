@@ -1,0 +1,378 @@
+{
+  "period_start": "2026-11-28",
+  "period_end": "2026-12-04",
+  "generated_at": "2026-12-04T20:21:48.581548+00:00",
+  "source_health": {
+    "active_sources": 19,
+    "total_configured": 25,
+    "missing_sources": [
+      "Fierce Biotech",
+      "Fierce Pharma"
+    ],
+    "quiet_slow": [
+      "Consilient Observer",
+      "Howard Marks memos (Brookfield)",
+      "Oaktree Insights"
+    ],
+    "missing_always_read": [],
+    "quiet_slow_always_read": [
+      "Consilient Observer"
+    ],
+    "paused": [
+      "Biotech Primer"
+    ],
+    "total_gmail_items": 665,
+    "total_tier2_items": 506,
+    "days_with_runs": 6,
+    "roster": [
+      [
+        "healthcare_daily",
+        [
+          {
+            "name": "BioSpace",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 16
+          },
+          {
+            "name": "Fierce Biotech",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Fierce Pharma",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "STAT News",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 17
+          }
+        ]
+      ],
+      [
+        "healthcare_weekly",
+        [
+          {
+            "name": "Biotech Primer",
+            "category": "healthcare_weekly",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          }
+        ]
+      ],
+      [
+        "healthcare_policy",
+        [
+          {
+            "name": "KFF Health News",
+            "category": "healthcare_policy",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 9
+          }
+        ]
+      ],
+      [
+        "finance_macro",
+        [
+          {
+            "name": "A Letter a Day",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": true,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "Consilient Observer",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "MBI",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 8
+          },
+          {
+            "name": "Scuttleblurb",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 12
+          },
+          {
+            "name": "The Transcript",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 5
+          },
+          {
+            "name": "Value Investors Insight",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "Apollo Daily Spark (Torsten Slok)",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 46
+          },
+          {
+            "name": "Bloomberg",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 65
+          },
+          {
+            "name": "Bloomberg (subscription notices)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": true,
+            "email_count": 4
+          },
+          {
+            "name": "Howard Marks memos (Brookfield)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Morning Brew",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 7
+          },
+          {
+            "name": "Oaktree Insights",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "WSJ Newsletters",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 18
+          }
+        ]
+      ],
+      [
+        "finance_weekly",
+        [
+          {
+            "name": "Stratechery",
+            "category": "finance_weekly",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          }
+        ]
+      ],
+      [
+        "consulting",
+        [
+          {
+            "name": "BCG",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 3
+          },
+          {
+            "name": "McKinsey",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 20
+          }
+        ]
+      ],
+      [
+        "broad_curious",
+        [
+          {
+            "name": "The Atlantic",
+            "category": "broad_curious",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 24
+          }
+        ]
+      ],
+      [
+        "journals",
+        [
+          {
+            "name": "NEJM",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "NEJM Weekend Briefing",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          }
+        ]
+      ]
+    ]
+  },
+  "selection_quality": {
+    "total_selected": 18,
+    "articles_per_day": [
+      3,
+      2,
+      3,
+      4,
+      4,
+      2
+    ],
+    "avg_articles_per_day": 3.0,
+    "verified_pass": 18,
+    "verified_fail": 33,
+    "fail_reasons": [
+      "The article is a thin weekly roundup of press release-style announcements with no analytical depth, financial data, or investment implications \u2014 it reads as a news aggregation brief rather than substantive coverage, and belongs to Slot 3 (Tech/AI) at best, not Slot 2 (Finance/Macro).",
+      "The article is substantive and relevant but belongs to Slot 3 (Tech/AI) or Slot 1 (Healthcare/Biopharma) given its focus on AI-robotics lab automation in drug discovery \u2014 it has no meaningful Finance/Macro content and does not address markets, earnings, pricing, reimbursement, or macro dynamics.",
+      "This is a Tech/AI article about Claude Code benchmarking and AI safety \u2014 it has real substance and depth, but it belongs in Slot 3 (Tech/AI), not Slot 2 (Finance/Macro), as it contains no macro, earnings, sector rotation, or market policy content.",
+      "The article is paywalled after a brief introduction \u2014 the substantive modeling content (pricing dynamics, impression growth, AI-driven monetization) is locked behind a subscription, so the actual article text contains almost no analytical depth beyond a setup paragraph explaining the author's capex rethink, making it too thin to deliver value to the reader.",
+      "The article is substantially paywalled \u2014 the core 2,400-word analytical update on Google's AI strategy is behind a paywall, leaving only a ~2,200-word memo framed around speculative future events (Jensen Huang resignation, Anthropic IPO, GPT-6.2) with a publication date of November 2026, suggesting either fabricated/fictional context or a dating error that undermines credibility and actionability.",
+      "The article content is almost entirely navigation/boilerplate HTML from Bloomberg's website \u2014 the actual article body was truncated before any substantive analysis appeared, leaving nothing to evaluate beyond the headline and metadata.",
+      "This is a science/wellness feature on therapeutic hyperthermia that fits Slot 4 (Wildcard/Curiosity), not Slot 2 (Finance/Macro), and even for the wildcard slot it lacks investment or strategic relevance \u2014 it reads as general-interest health science with no actionable market angle.",
+      "The article is a thin weekly roundup of press release summaries \u2014 five separate company announcements stitched together with no analytical depth, no investment framing, and no original reporting beyond vendor quotes.",
+      "The article is substantive and accurate to the shortlist summary, but it reads as general science journalism on sauna/heat therapy physiology rather than the kind of cross-domain, investment-relevant, or structurally surprising content the reader profile demands \u2014 it lacks the analytical depth, practitioner edge, or forward-looking investment angle that earns a Wildcard slot for this reader.",
+      "The article is a thin weekly roundup of brief press-release summaries with no analytical depth, no data beyond a single 75% claim, and no investment-relevant insight \u2014 it fails the reader's strong preference for analytical depth and would not pass the 'would I forward this?' test."
+    ],
+    "extraction_tiers": {
+      "trafilatura": 21,
+      "jina": 21,
+      "tavily": 5,
+      "snippet_fallback": 4
+    }
+  },
+  "feedback": {
+    "total_ratings": 0,
+    "score_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "avg_score": null,
+    "prior_week_avg": null,
+    "score_trend": "no data",
+    "new_taste_exemplars": 0
+  },
+  "always_read": {
+    "delivered": {
+      "Scuttleblurb": 6,
+      "The Transcript": 6,
+      "Value Investors Insight": 4,
+      "A Letter a Day": 6,
+      "MBI": 6
+    },
+    "missing": []
+  },
+  "url_validation": {
+    "days_logged": 6,
+    "checked_slots": 398,
+    "total_broken": 6,
+    "surfaces": {
+      "article_warnings": 0,
+      "article_substituted": 3,
+      "triage_dropped": 0,
+      "always_read_dropped": 2,
+      "substack_dropped": 1
+    },
+    "top_warned_sources": [
+      [
+        "MBI",
+        2
+      ],
+      [
+        "Scuttleblurb",
+        1
+      ],
+      [
+        "Fierce Healthcare",
+        1
+      ],
+      [
+        "Stratechery",
+        1
+      ],
+      [
+        "Unknown",
+        1
+      ]
+    ],
+    "dropped_items": [
+      {
+        "surface": "always_read",
+        "source": "MBI",
+        "headline": "Thank you for 6 months of supporting MBI Deep Dives",
+        "url": ""
+      },
+      {
+        "surface": "always_read",
+        "source": "MBI",
+        "headline": "Thank you for 6 months of supporting MBI Deep Dives",
+        "url": ""
+      },
+      {
+        "surface": "substack",
+        "source": "",
+        "headline": "",
+        "url": "https://email.mg2.substack.com/c/eJx00M0OnCAUBeCnkV0NIAguWHQzr0H4uSpVgfDjZN6-cbpp0nR9c8_5cpxpsKXyUT2uIYa6g_9Ru62uhNxCisgr5onkEoEiYpknyhfOEVwmnHqDCMU08Nq0v65STmhXKzNuIk74GQtYqcerk2QhwKizVnqBgqKYzoTiiSyUcz5O44yF4WyWmK8Mr0KM23FnubF7YPja6PjImnHH6NKFQtVrga9EtdIBnWpvLddh-jnQ10Bf7_d7NBeU4Ew84Q6m7SZ-X1OGqFsx7ghx07XnXKBW8ArlbrVL19VjaB8N0dgT_J_43O0ZnHlW0cErQRlmi0BF_Srpk6FBqSkODG-P6FtTu_XpMiGqfxg2pQO1_67eK5SnhLBl5kyiW9HfAQAA___M1ZG0"
+      }
+    ]
+  }
+}

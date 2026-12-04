@@ -16675,5 +16675,86 @@
     "extraction_tier": "jina",
     "passed": false,
     "reason": "The article is paywalled after the introductory paragraph \u2014 there is no substantive content available to evaluate, making it impossible to verify depth, accuracy of the shortlist summary, or fit for any slot."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "BMS unveils $530M AI-enabled hub amid R&D restructure",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWKFqP64zxxvW87lcFr3vm0yYW6YVQGc5Y7YrVN6pj1Xn5nR3bW7Y9pgv6lZ3pDW3hw4H61mQWQ0W44dv9w3PWp4JVzyf4-92Y0ZcW1gzmYW2s3Nr4VskBvM4V3Mb4W6x7JFJ3_mjjbVPG8D24-2LPmW1TjRP76Y8MjsN52yKPsz2v5pW7jBT2F2MT3KdW5NKb1h6Y-bK8VKftlX1y5j0gW5X1p7283jpQVW2BpvlL8bTy_TW1w922h5Khj1xW3qTqlx5S0z0rW81DdqJ676JKcW8XS5pP4xbjCWW8D-8n15xBZb3N11lb6VkVHmfN42DpcmJ59-fW2CK0R91s5lS5W3tPMSJ7ny1xzW7r-7-r1kxHqCVN5VJk8kbj6dVT_pSQ1VSF3gW6605lN13wgjSW3nW0Rp5d6mWrW5l5x-r3sydbqW77nsN0354LhXW2SBSQg79xFkqW7Mr2Cl79rsFKW6x6yp68G85xJW4Nf5yJ8K9Q4GW3y-YXb2K6-r6W12X_Pp8vb9hyVx-Xtt2y8yqLW6ftkVs6y9qK1W52M-Zf8CBwGVW979c5C1fyq9NV271Z15wdh13W1MrqRk4dVCtMf72PVlM04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a thin newsletter digest with minimal depth \u2014 the BMS hub story is a brief paragraph noting a San Diego facility opening amid R&D restructuring, with no substantive analysis of the AI capabilities, strategic implications, patent cliff context, or competitive positioning that would make it actionable."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article content was truncated and lacks substantive depth beyond the headline announcement \u2014 it reads as a thin news brief without trial data, competitive analysis, pricing details, or forward-looking pipeline implications that would make it actionable for a sophisticated healthcare/biopharma reader."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Agent Questions (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AXWXFVDcfCRLGYaJYN8GubOwAaJCOPfpeo-LzLABpS6ADWh0dHBzOi8vc3RyYXRlY2hlcnkuY29tLz9hY2Nlc3NfdG9rZW49ZXlKaGJHY2lPaUpGVXpJMU5pSXNJbXRwWkNJNklreHphbkZSY0Vob01VSlVkbVUwZGpKUVVVVnVlaklpTENKMGVYQWlPaUpLVjFRaWZRLmV5SmhkV1FpT2lKemRISmhkR1ZqYUdWeWVTNXdZWE56Y0c5eWRDNXZibXhwYm1VaUxDSmhlbkFpT2lKSVMweGpVelJFZDFOb2QxQXlXVVJMWW1aUVYwMHhJaXdpWlc1MElqcDdJblZ5YVNJNld5Sm9kSFJ3Y3pvdkwzTjBjbUYwWldOb1pYSjVMbU52YlM4X2NEMHlNVFV5TnlKZGZTd2laWGh3SWpveE56azRPVGs1TXpVNUxDSnBZWFFpT2pFM09UWTBNRGN6TlRrc0ltbHpjeUk2SW1oMGRIQnpPaTh2WVhCd0xuQmhjM053YjNKMExtOXViR2x1WlM5dllYVjBhQ0lzSW5OamIzQmxJam9pWm1WbFpEcHlaV0ZrSUdGeWRHbGpiR1U2Y21WaFpDQmhjM05sZERweVpXRmtJR05oZEdWbmIzSjVPbkpsWVdRZ1pXNTBhWFJzWlcxbGJuUnpJaXdpYzNWaUlqb2lNV1ZsTVRKaE16UXROVGhrWWkwMFkyTTJMVGcyTlRrdFltWTBaamM1TURnNU9EQTNJaXdpZFhObElqb2lZV05qWlhOekluMC40VUdzbmt4RFZ5Q1cwUEtwbTZOVWZ6SkxSMWU3UXNBOFQ5MDBhX0lIQWtfYmVLa3ZoeGNMMGplV053WTdHRjBIWllwTXJFVnJxVm4zMl9nQkxPTU1jZyZwPTIxNTI3.UsZMMcU_Njtokw2r6WrxrQ",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a weekly newsletter table-of-contents digest from Stratechery, not a substantive article \u2014 it contains only brief teasers for other articles and belongs to Slot 3 (Tech/AI) at best, not Slot 1 (Healthcare/Biotech), and even for Slot 3 the content is too thin to meet the depth standard."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "The pharma operations reset: Choosing what matters",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a24206edfdbef0cf6e965fd798/20b21308bd5949130000021ef3a0bcc2/20b21308-bd59-4913-b6c2-874b32a39496",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey's pharma operations framework aligns with the reader's strong preferences for competitive moat analysis, deep business diligence, and structural market insight, and the source quality plus topic depth make it a solid Slot 1 or Slot 4 candidate."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Google deepens clinical AI push with new open model for developers",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a thin news brief about Google's MedGemma 2 launch with limited analytical depth \u2014 it doesn't substantively address the competitive financial implications for EHR incumbents or health SaaS players that the shortlist summary promises, making it too shallow for Slot 2 and better suited as a Slot 3 Tech/AI item if padded with deeper analysis."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "The week in charts: the FDA's revolving door",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article content is largely a newsletter signup wall with minimal extractable substance \u2014 the actual chart analysis and regulatory commentary are not accessible in the truncated text, making it too thin to evaluate as a substantive piece for Slot 2 (Finance/Macro), and it more naturally belongs to Slot 1 (Healthcare/Biopharma) given its FDA regulatory focus rather than macro or market themes."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "source": "The Guardian (via Hacker News)",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is thin, event-driven market noise with no analytical depth \u2014 it reads as a generic news summary of a selloff catalyst, lacks structural insight into AI valuations or capex cycles, and contains several details that appear speculative or inconsistent (e.g., 'GPT-6.2,' Anthropic IPO with a '$1.6bn' market cap alongside a '$1.3tn' valuation), undermining credibility and failing the reader's strong preference for analytical depth over surface-level market reaction pieces."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "3 payers picked for Missouri Medicaid contracts; UnitedHealthcare loses spot",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicaid/3-payers-picked-for-missouri-medicaid-contracts-unitedhealthcare-loses-spot/",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "Directly actionable managed care market share shift with named tickers (UNH, CNC, ELV, MOH) and clear investment implications amid UnitedHealthcare's broader headwinds \u2014 fits Slot 2's healthcare-adjacent finance priority."
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "Agent Questions (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AXWXFVDcfCRLGYaJYN8GubOwAaJCOPfpeo-LzLABpS6ADWh0dHBzOi8vc3RyYXRlY2hlcnkuY29tLz9hY2Nlc3NfdG9rZW49ZXlKaGJHY2lPaUpGVXpJMU5pSXNJbXRwWkNJNklreHphbkZSY0Vob01VSlVkbVUwZGpKUVVVVnVlaklpTENKMGVYQWlPaUpLVjFRaWZRLmV5SmhkV1FpT2lKemRISmhkR1ZqYUdWeWVTNXdZWE56Y0c5eWRDNXZibXhwYm1VaUxDSmhlbkFpT2lKSVMweGpVelJFZDFOb2QxQXlXVVJMWW1aUVYwMHhJaXdpWlc1MElqcDdJblZ5YVNJNld5Sm9kSFJ3Y3pvdkwzTjBjbUYwWldOb1pYSjVMbU52YlM4X2NEMHlNVFV5TnlKZGZTd2laWGh3SWpveE56azRPVGs1TXpVNUxDSnBZWFFpT2pFM09UWTBNRGN6TlRrc0ltbHpjeUk2SW1oMGRIQnpPaTh2WVhCd0xuQmhjM053YjNKMExtOXViR2x1WlM5dllYVjBhQ0lzSW5OamIzQmxJam9pWm1WbFpEcHlaV0ZrSUdGeWRHbGpiR1U2Y21WaFpDQmhjM05sZERweVpXRmtJR05oZEdWbmIzSjVPbkpsWVdRZ1pXNTBhWFJzWlcxbGJuUnpJaXdpYzNWaUlqb2lNV1ZsTVRKaE16UXROVGhrWWkwMFkyTTJMVGcyTlRrdFltWTBaamM1TURnNU9EQTNJaXdpZFhObElqb2lZV05qWlhOekluMC40VUdzbmt4RFZ5Q1cwUEtwbTZOVWZ6SkxSMWU3UXNBOFQ5MDBhX0lIQWtfYmVLa3ZoeGNMMGplV053WTdHRjBIWllwTXJFVnJxVm4zMl9nQkxPTU1jZyZwPTIxNTI3.UsZMMcU_Njtokw2r6WrxrQ",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "This is Stratechery's weekly newsletter roundup \u2014 a priority high-source periodic publication \u2014 covering substantive AI infrastructure and agentic commerce themes with Ben Thompson's analytical depth, directly matching Slot 3 and the reader's strong interests in AI impact and data infrastructure."
   }
 ]

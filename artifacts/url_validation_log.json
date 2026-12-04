@@ -3892,5 +3892,36 @@
     "warned_articles": [],
     "substituted_articles": [],
     "dropped_items": []
+  },
+  {
+    "date": "2026-12-04",
+    "checked_unique": 98,
+    "checked_slots": 100,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 0,
+      "always_read_dropped": 0,
+      "substack_dropped": 1
+    },
+    "warned_articles": [],
+    "substituted_articles": [
+      {
+        "slot": 3,
+        "broken_source": "Stratechery",
+        "broken_url": "https://stratechery.passport.online/c/AXWXFVDcfCRLGYaJYN8GubOwAaJCOPfpeo-LzLABpS6ADWh0dHBzOi8vc3RyYXRlY2hlcnkuY29tLz9hY2Nlc3NfdG9rZW49ZXlKaGJHY2lPaUpGVXpJMU5pSXNJbXRwWkNJNklreHphbkZSY0Vob01VSlVkbVUwZGpKUVVVVnVlaklpTENKMGVYQWlPaUpLVjFRaWZRLmV5SmhkV1FpT2lKemRISmhkR1ZqYUdWeWVTNXdZWE56Y0c5eWRDNXZibXhwYm1VaUxDSmhlbkFpT2lKSVMweGpVelJFZDFOb2QxQXlXVVJMWW1aUVYwMHhJaXdpWlc1MElqcDdJblZ5YVNJNld5Sm9kSFJ3Y3pvdkwzTjBjbUYwWldOb1pYSjVMbU52YlM4X2NEMHlNVFV5TnlKZGZTd2laWGh3SWpveE56azRPVGs1TXpVNUxDSnBZWFFpT2pFM09UWTBNRGN6TlRrc0ltbHpjeUk2SW1oMGRIQnpPaTh2WVhCd0xuQmhjM053YjNKMExtOXViR2x1WlM5dllYVjBhQ0lzSW5OamIzQmxJam9pWm1WbFpEcHlaV0ZrSUdGeWRHbGpiR1U2Y21WaFpDQmhjM05sZERweVpXRmtJR05oZEdWbmIzSjVPbkpsWVdRZ1pXNTBhWFJzWlcxbGJuUnpJaXdpYzNWaUlqb2lNV1ZsTVRKaE16UXROVGhrWWkwMFkyTTJMVGcyTlRrdFltWTBaamM1TURnNU9EQTNJaXdpZFhObElqb2lZV05qWlhOekluMC40VUdzbmt4RFZ5Q1cwUEtwbTZOVWZ6SkxSMWU3UXNBOFQ5MDBhX0lIQWtfYmVLa3ZoeGNMMGplV053WTdHRjBIWllwTXJFVnJxVm4zMl9nQkxPTU1jZyZwPTIxNTI3.UsZMMcU_Njtokw2r6WrxrQ",
+        "substitute_source": "BioSpace",
+        "substitute_headline": "BMS unveils $530M AI-enabled hub amid R&D restructure",
+        "substitute_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWKFqP64zxxvW87lcFr3vm0yYW6YVQGc5Y7YrVN6pj1Xn5nR3bW7Y9pgv6lZ3pDW3hw4H61mQWQ0W44dv9w3PWp4JVzyf4-92Y0ZcW1gzmYW2s3Nr4VskBvM4V3Mb4W6x7JFJ3_mjjbVPG8D24-2LPmW1TjRP76Y8MjsN52yKPsz2v5pW7jBT2F2MT3KdW5NKb1h6Y-bK8VKftlX1y5j0gW5X1p7283jpQVW2BpvlL8bTy_TW1w922h5Khj1xW3qTqlx5S0z0rW81DdqJ676JKcW8XS5pP4xbjCWW8D-8n15xBZb3N11lb6VkVHmfN42DpcmJ59-fW2CK0R91s5lS5W3tPMSJ7ny1xzW7r-7-r1kxHqCVN5VJk8kbj6dVT_pSQ1VSF3gW6605lN13wgjSW3nW0Rp5d6mWrW5l5x-r3sydbqW77nsN0354LhXW2SBSQg79xFkqW7Mr2Cl79rsFKW6x6yp68G85xJW4Nf5yJ8K9Q4GW3y-YXb2K6-r6W12X_Pp8vb9hyVx-Xtt2y8yqLW6ftkVs6y9qK1W52M-Zf8CBwGVW979c5C1fyq9NV271Z15wdh13W1MrqRk4dVCtMf72PVlM04"
+      }
+    ],
+    "dropped_items": [
+      {
+        "surface": "substack",
+        "source": "",
+        "headline": "",
+        "url": "https://email.mg2.substack.com/c/eJx00M0OnCAUBeCnkV0NIAguWHQzr0H4uSpVgfDjZN6-cbpp0nR9c8_5cpxpsKXyUT2uIYa6g_9Ru62uhNxCisgr5onkEoEiYpknyhfOEVwmnHqDCMU08Nq0v65STmhXKzNuIk74GQtYqcerk2QhwKizVnqBgqKYzoTiiSyUcz5O44yF4WyWmK8Mr0KM23FnubF7YPja6PjImnHH6NKFQtVrga9EtdIBnWpvLddh-jnQ10Bf7_d7NBeU4Ew84Q6m7SZ-X1OGqFsx7ghx07XnXKBW8ArlbrVL19VjaB8N0dgT_J_43O0ZnHlW0cErQRlmi0BF_Srpk6FBqSkODG-P6FtTu_XpMiGqfxg2pQO1_67eK5SnhLBl5kyiW9HfAQAA___M1ZG0"
+      }
+    ]
   }
 ]

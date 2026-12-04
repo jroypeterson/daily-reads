@@ -1,18 +1,6 @@
 {
   "delivered": [
     {
-      "id": "af7fdbf49fed104b",
-      "date": "2026-11-19"
-    },
-    {
-      "id": "3c7bd53c0cbae1e5",
-      "date": "2026-11-19"
-    },
-    {
-      "id": "8cef60007d473f96",
-      "date": "2026-11-19"
-    },
-    {
       "id": "329e3665f4d1890d",
       "date": "2026-11-20"
     },
@@ -115,6 +103,18 @@
     {
       "id": "a999a5fa4ca5a9e8",
       "date": "2026-12-03"
+    },
+    {
+      "id": "77f6d46d3e402ba6",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "322d6d8eb483b890",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "bfb97b944ff67782",
+      "date": "2026-12-04"
     }
   ],
   "reader_pushed": {
@@ -399,6 +399,12 @@
     "https://aletteraday.substack.com/p/letter-349-fraser-kelton-and-nabeel?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjcyNDA5NzIsImlhdCI6MTc5NjA5NzcwNCwiZXhwIjoxNzk4Njg5NzA0LCJpc3MiOiJwdWItNjE4MDYiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.O20WXJFfBqFGWTsdT5BxPZgLnUavn5X1-XwMtaW2Vcw": "2026-12-02",
     "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/": "2026-12-03",
     "https://www.mckinsey.com/capabilities/quantumblack/our-insights/ai-economics-in-action-what-four-companies-have-done-and-learned": "2026-12-03",
-    "https://mbideepdives.substack.com/p/there-is-no-next-buffett?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjc1Mjk4MDUsImlhdCI6MTc5NjIyNTIwMCwiZXhwIjoxNzk4ODE3MjAwLCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ._0vA7ueIt0fwxYi6f40GFwOGLf7lK2TplqJLVTPRC38": "2026-12-03"
+    "https://mbideepdives.substack.com/p/there-is-no-next-buffett?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjc1Mjk4MDUsImlhdCI6MTc5NjIyNTIwMCwiZXhwIjoxNzk4ODE3MjAwLCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ._0vA7ueIt0fwxYi6f40GFwOGLf7lK2TplqJLVTPRC38": "2026-12-03",
+    "https://email.mckinsey.com/T/v71000001a24206edfdbef0cf6e965fd798/20b21308bd5949130000021ef3a0bcc2/20b21308-bd59-4913-b6c2-874b32a39496": "2026-12-04",
+    "https://www.beckerspayer.com/payer/medicaid/3-payers-picked-for-missouri-medicaid-contracts-unitedhealthcare-loses-spot/": "2026-12-04",
+    "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWKFqP64zxxvW87lcFr3vm0yYW6YVQGc5Y7YrVN6pj1Xn5nR3bW7Y9pgv6lZ3pDW3hw4H61mQWQ0W44dv9w3PWp4JVzyf4-92Y0ZcW1gzmYW2s3Nr4VskBvM4V3Mb4W6x7JFJ3_mjjbVPG8D24-2LPmW1TjRP76Y8MjsN52yKPsz2v5pW7jBT2F2MT3KdW5NKb1h6Y-bK8VKftlX1y5j0gW5X1p7283jpQVW2BpvlL8bTy_TW1w922h5Khj1xW3qTqlx5S0z0rW81DdqJ676JKcW8XS5pP4xbjCWW8D-8n15xBZb3N11lb6VkVHmfN42DpcmJ59-fW2CK0R91s5lS5W3tPMSJ7ny1xzW7r-7-r1kxHqCVN5VJk8kbj6dVT_pSQ1VSF3gW6605lN13wgjSW3nW0Rp5d6mWrW5l5x-r3sydbqW77nsN0354LhXW2SBSQg79xFkqW7Mr2Cl79rsFKW6x6yp68G85xJW4Nf5yJ8K9Q4GW3y-YXb2K6-r6W12X_Pp8vb9hyVx-Xtt2y8yqLW6ftkVs6y9qK1W52M-Zf8CBwGVW979c5C1fyq9NV271Z15wdh13W1MrqRk4dVCtMf72PVlM04": "2026-12-04",
+    "https://valueinvestorinsight.com/Content_Premium/investor-insight-the-goat-december-2024.aspx": "2026-12-04",
+    "https://mbideepdives.substack.com/p/dollar-general-3q26-a-good-quarter?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjc4MzE2ODcsImlhdCI6MTc5NjQwMTMyMiwiZXhwIjoxNzk4OTkzMzIyLCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.S8reoiMJN2oSriRKxn_3iLPIAT7hkZF2xZXpRAi69FA": "2026-12-04",
+    "https://substack.com/support": "2026-12-04"
   }
 }
