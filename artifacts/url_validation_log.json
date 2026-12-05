@@ -3923,5 +3923,36 @@
         "url": "https://email.mg2.substack.com/c/eJx00M0OnCAUBeCnkV0NIAguWHQzr0H4uSpVgfDjZN6-cbpp0nR9c8_5cpxpsKXyUT2uIYa6g_9Ru62uhNxCisgr5onkEoEiYpknyhfOEVwmnHqDCMU08Nq0v65STmhXKzNuIk74GQtYqcerk2QhwKizVnqBgqKYzoTiiSyUcz5O44yF4WyWmK8Mr0KM23FnubF7YPja6PjImnHH6NKFQtVrga9EtdIBnWpvLddh-jnQ10Bf7_d7NBeU4Ew84Q6m7SZ-X1OGqFsx7ghx07XnXKBW8ArlbrVL19VjaB8N0dgT_J_43O0ZnHlW0cErQRlmi0BF_Srpk6FBqSkODG-P6FtTu_XpMiGqfxg2pQO1_67eK5SnhLBl5kyiW9HfAQAA___M1ZG0"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "checked_unique": 81,
+    "checked_slots": 84,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 1,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [
+      {
+        "slot": 3,
+        "broken_source": "Stratechery",
+        "broken_url": "https://stratechery.com/",
+        "substitute_source": "BioSpace",
+        "substitute_headline": "Biogen\u2019s split lupus results support half of $2B+ market opportunity",
+        "substitute_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWkPMF1z6Bc7W1sk3CP7mH0d-W8tMMP_5Y5PPyN8SvFG45nR3bW8wM7ks6lZ3kBW6ZslGT2T-7-dW2XddTz4rLXY0N38D9l_M1d9bW6GSKKH7vdVXqMGr6sJFvgfBW5MyrZS833jC9W9dCd7Q35CWkxW4_GMj98CHNcZW6623Js2zqyH5Vx_Ksy8DTXXvW158Sf814LBF2W5l49SG7LSK3pW1zr3V35xp0YrW7fyG1c71kjhRW6SYD0565LrvJW37hsV_4f1BG6W4DBKnG5WCpxTW1FkkGh3kSKjpW68jc8p43S4BLW1XLbCf8SB0kSW8DYc0Z72gKnfW8wmj761hnrdlW7vYbvv1_q5MVN88kcr3S1cf0W7Yft-06w1_yDW9b4yJs6s1MvfW8K2dBb7MC4mWW5fPnL86sPkPGW8Yy5KJ3VGRXSW7cXfq36xrGCzW8KC7Gc8v950pW1N-LR-6btkZLW15mSPF9cRxK6W2jjKpT66-02ZW31CwkT17yyffW8z_J5K7RxsbyW5xJZzF6RWMjgW7qTNct66jM8qW3L_f8-3Sq7rqW368t171j4FpmW8WzMv73QWJGRW6Tzq6z8Wm3RQW5lrYSk6J_2t6W3HYg7C5qKprYf2TFGXT04"
+      }
+    ],
+    "dropped_items": [
+      {
+        "surface": "triage",
+        "source": "Hacker News",
+        "headline": "Website where an animated cat generates your password",
+        "url": ""
+      }
+    ]
   }
 ]

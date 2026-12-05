@@ -1,0 +1,64 @@
+{
+  "run_date": "2026-12-05",
+  "generated_at": "2026-12-05T19:56:31Z",
+  "counts": {
+    "gmail_items": 143,
+    "tier2_items": 90,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "77f6d46d3e402ba6",
+      "headline": "The pharma operations reset: Choosing what matters",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a24206edfdbef0cf6e965fd798/20b21308bd5949130000021ef3a0bcc2/20b21308-bd59-4913-b6c2-874b32a39496",
+      "slot": 1,
+      "summary": "McKinsey argues that pharma companies must fundamentally reset their operations strategy in response to cost pressures, supply chain volatility, and margin compression. The piece offers a framework for ops leaders to make explicit trade-offs across manufacturing footprint, outsourcing relationships (CDMOs), and automation/AI-enabled process optimization. It is positioned as a practical pressure-test for executives navigating competing priorities in a tighter operating environment.",
+      "why_it_matters": "For investors in biopharma and CDMO-exposed names, this framework surfaces structural margin and capital allocation dynamics that are often underweighted in traditional financial analysis.",
+      "signal_tags": [
+        "priority:high",
+        "source:mckinsey",
+        "analytical_depth",
+        "investment_relevant",
+        "sector:biopharma_ops",
+        "forward_looking"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "6b1f262a9f5e5b88",
+      "headline": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+      "source": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+      "slot": 2,
+      "summary": "New membership caps on certain Medicare Advantage plans are disrupting enrollment as the December deadline approaches, forcing older Americans to scramble for alternative coverage. This is a structural consequence of CMS rate cuts and benefit changes pressuring MA plans to limit growth and constrain costs. The trend signals continued margin compression in the Medicare Advantage sector heading into 2027 plan year negotiations.",
+      "why_it_matters": "Medicare Advantage structural tightening is directly investable through managed care names like UNH, HUM, and ELV, with the enrollment deadline this month acting as a near-term catalyst for sentiment and guidance revisions.",
+      "signal_tags": [
+        "catalyst_proximity",
+        "novelty",
+        "actionability",
+        "sector:managed_care",
+        "regulatory_affairs",
+        "payer_dynamics"
+      ],
+      "reading_time": "4 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "6d3bce6a6eafa324",
+      "headline": "Biogen\u2019s split lupus results support half of $2B+ market opportunity",
+      "source": "BioSpace",
+      "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWkPMF1z6Bc7W1sk3CP7mH0d-W8tMMP_5Y5PPyN8SvFG45nR3bW8wM7ks6lZ3kBW6ZslGT2T-7-dW2XddTz4rLXY0N38D9l_M1d9bW6GSKKH7vdVXqMGr6sJFvgfBW5MyrZS833jC9W9dCd7Q35CWkxW4_GMj98CHNcZW6623Js2zqyH5Vx_Ksy8DTXXvW158Sf814LBF2W5l49SG7LSK3pW1zr3V35xp0YrW7fyG1c71kjhRW6SYD0565LrvJW37hsV_4f1BG6W4DBKnG5WCpxTW1FkkGh3kSKjpW68jc8p43S4BLW1XLbCf8SB0kSW8DYc0Z72gKnfW8wmj761hnrdlW7vYbvv1_q5MVN88kcr3S1cf0W7Yft-06w1_yDW9b4yJs6s1MvfW8K2dBb7MC4mWW5fPnL86sPkPGW8Yy5KJ3VGRXSW7cXfq36xrGCzW8KC7Gc8v950pW1N-LR-6btkZLW15mSPF9cRxK6W2jjKpT66-02ZW31CwkT17yyffW8z_J5K7RxsbyW5xJZzF6RWMjgW7qTNct66jM8qW3L_f8-3Sq7rqW368t171j4FpmW8WzMv73QWJGRW6Tzq6z8Wm3RQW5lrYSk6J_2t6W3HYg7C5qKprYf2TFGXT04",
+      "slot": 3,
+      "summary": "Plus, Arrowhead&#39;s RNAi drug magnifies Zepbound weight loss \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "why_it_matters": "Promoted from 'also considered' because the original slot-3 pick (Stratechery) shipped a dead link.",
+      "signal_tags": [],
+      "reading_time": "N/A"
+    }
+  ]
+}

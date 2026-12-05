@@ -16756,5 +16756,77 @@
     "extraction_tier": "trafilatura",
     "passed": true,
     "reason": "This is Stratechery's weekly newsletter roundup \u2014 a priority high-source periodic publication \u2014 covering substantive AI infrastructure and agentic commerce themes with Ben Thompson's analytical depth, directly matching Slot 3 and the reader's strong interests in AI impact and data infrastructure."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "The pharma operations reset: Choosing what matters",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a24206edfdbef0cf6e965fd798/20b21308bd5949130000021ef3a0bcc2/20b21308-bd59-4913-b6c2-874b32a39496",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey is a high-priority source and the topic\u2014pharma operations strategy amid cost pressures, CDMO dynamics, and automation\u2014has substantive strategic depth relevant to biopharma investors, even though it fits Slot 4 (Wildcard/Consulting) better than Slot 1."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "CVS' breakup looks to 'get ahead of where the market is going,' CEO says",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/cvs-ceo-david-joyner-offers-additional-color-breakup-plans",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is thin on substance \u2014 it's a brief summit recap of CEO talking points with little analytical depth, no new financial data, and no structural insight beyond what was already announced on November 4th; it doesn't meet the depth standard for Slot 2 and would not satisfy this reader's strong preference for analytical rigor over executive PR."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "23 states planning to delay Medicaid work rules enforcement",
+    "source": "Becker's Hospital Review",
+    "url": "https://www.beckershospitalreview.com/finance/3-states-planning-to-delay-medicaid-work-rules-enforcement/",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is essentially a listicle of states opting into a grace period with minimal analytical depth \u2014 it catalogues decisions without examining the investment implications for managed care or hospital stocks, and Becker's Hospital Review is not a priority Finance/Markets source."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Agent Questions (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a Slot 3 Tech/AI article \u2014 a Stratechery weekly newsletter roundup covering agentic commerce, AWS AI infrastructure, and geopolitical chip dynamics \u2014 with no meaningful Finance/Macro content that would justify placement in Slot 2."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Nonprofit hospitals' neutral outlook nears tipping point: Fitch",
+    "source": "Becker's Hospital Review",
+    "url": "https://www.beckershospitalreview.com/finance/nonprofit-hospitals-neutral-outlook-nears-tipping-point-fitch/",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article has reasonable substance but belongs to Slot 1 (Healthcare/Biopharma) as a hospital sector credit outlook piece, not a finance/macro article \u2014 and it lacks the structural investing depth, ticker specificity, or analytical edge the reader profile demands for Slot 2."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+    "source": "NYT Business",
+    "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "The article covers Medicare Advantage enrollment caps as a direct downstream consequence of CMS policy tightening, with actionable implications for managed care tickers (UNH, HUM, ELV) and a near-term catalyst in the December enrollment deadline."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "Agent Questions (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.com/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "This is a substantive Stratechery weekly roundup with real analytical depth on agentic commerce definitions, AWS's full-stack AI infrastructure strategy, and geopolitical chip dynamics \u2014 all highly relevant to Slot 3 and the reader's strong preferences for AI infrastructure and enterprise adoption."
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "12 payer-provider contract fights heading into 2027",
+    "source": "Becker's Hospital Review",
+    "url": "https://www.beckershospitalreview.com/finance/9-payer-provider-contract-fights-heading-into-2027/",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is a thin tracker/listicle of contract disputes with minimal analytical depth \u2014 it catalogues names, dates, and plan types but offers no structural insight into MLR dynamics, rate negotiation leverage, or investment implications that would satisfy the reader's strong preference for analytical depth and investment-relevant insights."
   }
 ]
