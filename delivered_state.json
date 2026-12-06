@@ -1,10 +1,6 @@
 {
   "delivered": [
     {
-      "id": "cdc71b0e63571d75",
-      "date": "2026-11-21"
-    },
-    {
       "id": "a51e18c97eba5c55",
       "date": "2026-11-22"
     },
@@ -115,6 +111,14 @@
     {
       "id": "6d3bce6a6eafa324",
       "date": "2026-12-05"
+    },
+    {
+      "id": "c6a3ac93ae5acfc3",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "f79da4c161bc527d",
+      "date": "2026-12-06"
     }
   ],
   "reader_pushed": {
@@ -408,6 +412,8 @@
     "https://substack.com/support": "2026-12-04",
     "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html": "2026-12-05",
     "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWkPMF1z6Bc7W1sk3CP7mH0d-W8tMMP_5Y5PPyN8SvFG45nR3bW8wM7ks6lZ3kBW6ZslGT2T-7-dW2XddTz4rLXY0N38D9l_M1d9bW6GSKKH7vdVXqMGr6sJFvgfBW5MyrZS833jC9W9dCd7Q35CWkxW4_GMj98CHNcZW6623Js2zqyH5Vx_Ksy8DTXXvW158Sf814LBF2W5l49SG7LSK3pW1zr3V35xp0YrW7fyG1c71kjhRW6SYD0565LrvJW37hsV_4f1BG6W4DBKnG5WCpxTW1FkkGh3kSKjpW68jc8p43S4BLW1XLbCf8SB0kSW8DYc0Z72gKnfW8wmj761hnrdlW7vYbvv1_q5MVN88kcr3S1cf0W7Yft-06w1_yDW9b4yJs6s1MvfW8K2dBb7MC4mWW5fPnL86sPkPGW8Yy5KJ3VGRXSW7cXfq36xrGCzW8KC7Gc8v950pW1N-LR-6btkZLW15mSPF9cRxK6W2jjKpT66-02ZW31CwkT17yyffW8z_J5K7RxsbyW5xJZzF6RWMjgW7qTNct66jM8qW3L_f8-3Sq7rqW368t171j4FpmW8WzMv73QWJGRW6Tzq6z8Wm3RQW5lrYSk6J_2t6W3HYg7C5qKprYf2TFGXT04": "2026-12-05",
-    "https://aletteraday.substack.com/p/the-teacher-warren-buffett?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjc5MDAzMTEsImlhdCI6MTc5NjQ3OTI5NywiZXhwIjoxNzk5MDcxMjk3LCJpc3MiOiJwdWItNjE4MDYiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.QD0qRoqGFeSAiV6JU-vy3VXITRH77xr8kWoIltavcYc": "2026-12-05"
+    "https://aletteraday.substack.com/p/the-teacher-warren-buffett?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjc5MDAzMTEsImlhdCI6MTc5NjQ3OTI5NywiZXhwIjoxNzk5MDcxMjk3LCJpc3MiOiJwdWItNjE4MDYiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.QD0qRoqGFeSAiV6JU-vy3VXITRH77xr8kWoIltavcYc": "2026-12-05",
+    "https://stratechery.com/2026/agent-questions/": "2026-12-06",
+    "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters": "2026-12-06"
   }
 }

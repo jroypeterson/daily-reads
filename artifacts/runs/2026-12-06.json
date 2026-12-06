@@ -1,0 +1,55 @@
+{
+  "run_date": "2026-12-06",
+  "generated_at": "2026-12-06T19:55:23Z",
+  "counts": {
+    "gmail_items": 139,
+    "tier2_items": 82,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "c6a3ac93ae5acfc3",
+      "headline": "Agent Questions (This Week in Stratechery)",
+      "source": "Stratechery",
+      "url": "https://stratechery.com/2026/agent-questions/",
+      "slot": 3,
+      "summary": "Ben Thompson's weekly Stratechery digest argues that 'agentic commerce' is widely misunderstood \u2014 the real opportunity lies in AI assistants that solve consumer problems and construct shopping carts, not merely automate checkout, with Meta identified as a key beneficiary. The digest also covers an interview with AWS CEO Matt Garman and Amazon's surprise release of Ergo, an open-weights model, framing AWS as executing a coherent full-stack agentic infrastructure play analogous to its cloud dominance. A Sharp China segment adds geopolitical texture, covering CCP political purges, Jensen Huang's Congressional testimony, and bipartisan chip export pressure as AI investor risk overlays.",
+      "why_it_matters": "Stratechery's framing of agentic commerce as a platform-layer shift \u2014 with Amazon actively blocking external agents and AWS commoditizing agentic compute the same way it commoditized cloud infrastructure \u2014 has direct implications for identifying which AI infrastructure and e-commerce moats will compound over the next decade.",
+      "signal_tags": [
+        "priority:high",
+        "source:stratechery",
+        "AI_impact",
+        "agentic_commerce",
+        "data_infrastructure",
+        "competitive_moat_analysis",
+        "analytical_depth"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "f79da4c161bc527d",
+      "headline": "The pharma operations reset: Choosing what matters",
+      "source": "McKinsey",
+      "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
+      "slot": 4,
+      "summary": "McKinsey's 2026 Life Science Operations Strategy Survey (n=117 pharma operations leaders) surfaces four simultaneous pressures: a launch-speed gap (66% target \u22646-year development cycles but only 42% achieve them), a capacity paradox (median site utilization 38\u201356% despite $500B+ in announced investment), a shifting cost benchmark driven by Indian and Chinese manufacturing, and an AI scaling failure (fewer than 15% of pilots reach multisite deployment). The article argues that longer priority lists correlate with weaker operating-margin improvement in a top-20 pharma analysis, and proposes three portfolio archetypes \u2014 Launch Engine, Cost to Serve, and Five-Star Deliverer \u2014 to force deliberate trade-offs. The core thesis is that concentrated agendas, shaped by time-to-LOE, pipeline strength, and portfolio mix, outperform diffuse transformation programs.",
+      "why_it_matters": "For investors in CDMOs, CROs, and large-cap biopharma, the quantified execution gaps and the correlation between priority concentration and margin improvement offer a diligence lens for identifying which operators are structurally positioned to outperform as the industry navigates patent cliffs, tariff-driven regionalization, and AI integration pressure.",
+      "signal_tags": [
+        "priority:high",
+        "source:mckinsey",
+        "deep_business_diligence",
+        "analytical_depth",
+        "forward_looking",
+        "subsector:CDMO",
+        "subsector:CRO"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    }
+  ]
+}

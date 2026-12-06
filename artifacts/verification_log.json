@@ -16828,5 +16828,95 @@
     "extraction_tier": "tavily",
     "passed": false,
     "reason": "The article is a thin tracker/listicle of contract disputes with minimal analytical depth \u2014 it catalogues names, dates, and plan types but offers no structural insight into MLR dynamics, rate negotiation leverage, or investment implications that would satisfy the reader's strong preference for analytical depth and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Agent Questions (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.com/2026/agent-questions/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a Stratechery weekly digest roundup covering agentic commerce, AWS infrastructure, and China geopolitics \u2014 it has no relevance to the Healthcare/Biotech slot and belongs to Tech/AI."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "CVS' breakup looks to 'get ahead of where the market is going,' CEO says",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/cvs-ceo-david-joyner-offers-additional-color-breakup-plans",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is thin corporate PR coverage of a CEO speaking at a conference, offering surface-level platitudes ('big bold moves') with no new structural detail, financial analysis, or investment-actionable information beyond what was already announced on November 4."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "For psychedelic treatments, FDA approval is just the first hurdle",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "While the article is substantive and covers a real near-term FDA catalyst (Compass Pathways COMP360 NDA), it focuses heavily on systemic infrastructure and reimbursement challenges post-approval rather than actionable investment signals, and the topic (psychedelic therapy payer dynamics) skews toward niche therapeutics and policy narrative \u2014 patterns the reader profile explicitly flags as avoid, with weak relevance to the reader's strong preferences for data infrastructure, AI/biology intersection, and deep business diligence."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "The pharma operations reset: Choosing what matters",
+    "source": "McKinsey",
+    "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is a McKinsey consulting framework piece on pharma operations strategy \u2014 substantive and well-sourced with survey data, but it belongs in Slot 4 (Wildcard/Consulting Insights) rather than Slot 1 (Healthcare/Biopharma), which requires FDA decisions, clinical trial data, M&A, or pipeline news with near-term investment implications."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Dollar General 3Q'26: A Good Quarter, but Is Delivery Eroding the Rural Moat?",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/dollar-general-3q26-a-good-quarter",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "Despite a creative healthcare adjacency argument in the shortlist, this article is fundamentally a retail/consumer earnings analysis of Dollar General and does not belong in the Healthcare/Biotech slot \u2014 and the actual article text is a stub with minimal substance beyond the introduction."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Industry Voices\u2014Who is accountable when AI states a price?",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/regulatory/industry-voices-who-accountable-when-ai-states-price",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "While substantive and intersecting health data infrastructure with AI liability \u2014 themes the reader values \u2014 this is an opinion/advocacy piece from an industry insider (Fierce Healthcare 'Industry Voices' column) that is too regulatory-wonky and lacks near-term investment catalysts or ticker relevance required for Slot 1; it also doesn't fit the reader's preference for analytical depth with investment-actionable insight."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Exclusive: Inside Judy Faulkner's relentless Epic leadership",
+    "source": "STAT News",
+    "url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/VVyFgt3fytP4W5_4VXC3J4PJQW3hB9jJ5Y1-48N3X6VHv3qgz0W7lCdLW6lZ3n6W8SZ9pp1sQCBbW2VS7cd4s7R8cN6ZMsT334KPLW23w1zr7DhhggN5zxMTK7VXmlVDqdTx30PmPFW5-Yt733HqcsNW6vTl279bbntKW248hdl91nC-rW2N7XxG5BQZpHW2VFGZC738SN5W1x-Mx_1b_JN9W4X71ZD265mbgW6y4_sV4yV3FBW6pwhhF1RbngYW3mMqxs3cxghYW10tf2K4MgFqNW1KZ6Mv2MGsGwW2TJX9_466WqnW5PmDL53_kGntW4fQ0tt2zgpM8N7mDjtdphL6LW4tdzdZ3Kmr8XVnQz3S8Sv06Cf5MG9wF04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The full article text is entirely a paywall/subscription page with no substantive content accessible \u2014 only pricing tiers and subscription benefits are visible, making it impossible to verify the depth or accuracy of the shortlist summary."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Dollar General 3Q'26: A Good Quarter, but Is Delivery Eroding the Rural Moat?",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/dollar-general-3q26-a-good-quarter",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article text provided is essentially just a teaser/intro paragraph \u2014 it lacks the substantive analysis, financial model discussion, and moat-erosion argument described in the shortlist summary, making it impossible to verify depth or confirm the article merits selection."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Agent Questions (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.com/2026/agent-questions/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "Stratechery's weekly digest offers substantive, analytical framing of agentic commerce as a platform-layer shift, with specific coverage of Amazon's full-stack AI infrastructure strategy and geopolitical risk overlays \u2014 matching Slot 3 and the reader's strong preferences for analytical depth, competitive moat analysis, and AI impact."
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "The pharma operations reset: Choosing what matters",
+    "source": "McKinsey",
+    "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters",
+    "extraction_tier": "tavily",
+    "passed": true,
+    "reason": "The article has genuine analytical depth \u2014 survey data, utilization statistics, the pilot-to-scale failure rate, and the portfolio archetype framework give it enough substance to meet the Wildcard slot's 'would I forward this?' bar, particularly given the reader's strong preferences for competitive moat analysis, deep business diligence, and structural market insight relevant to CDMOs and biopharma operations."
   }
 ]
