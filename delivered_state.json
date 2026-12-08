@@ -1,18 +1,6 @@
 {
   "delivered": [
     {
-      "id": "a51e18c97eba5c55",
-      "date": "2026-11-22"
-    },
-    {
-      "id": "b5b776202e688310",
-      "date": "2026-11-23"
-    },
-    {
-      "id": "28895338672e1c18",
-      "date": "2026-11-23"
-    },
-    {
       "id": "6465354aeb225c98",
       "date": "2026-11-24"
     },
@@ -119,6 +107,14 @@
     {
       "id": "f79da4c161bc527d",
       "date": "2026-12-06"
+    },
+    {
+      "id": "9f61260ab4501ab8",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "0f25d59309b8288b",
+      "date": "2026-12-08"
     }
   ],
   "reader_pushed": {
@@ -414,6 +410,10 @@
     "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWkPMF1z6Bc7W1sk3CP7mH0d-W8tMMP_5Y5PPyN8SvFG45nR3bW8wM7ks6lZ3kBW6ZslGT2T-7-dW2XddTz4rLXY0N38D9l_M1d9bW6GSKKH7vdVXqMGr6sJFvgfBW5MyrZS833jC9W9dCd7Q35CWkxW4_GMj98CHNcZW6623Js2zqyH5Vx_Ksy8DTXXvW158Sf814LBF2W5l49SG7LSK3pW1zr3V35xp0YrW7fyG1c71kjhRW6SYD0565LrvJW37hsV_4f1BG6W4DBKnG5WCpxTW1FkkGh3kSKjpW68jc8p43S4BLW1XLbCf8SB0kSW8DYc0Z72gKnfW8wmj761hnrdlW7vYbvv1_q5MVN88kcr3S1cf0W7Yft-06w1_yDW9b4yJs6s1MvfW8K2dBb7MC4mWW5fPnL86sPkPGW8Yy5KJ3VGRXSW7cXfq36xrGCzW8KC7Gc8v950pW1N-LR-6btkZLW15mSPF9cRxK6W2jjKpT66-02ZW31CwkT17yyffW8z_J5K7RxsbyW5xJZzF6RWMjgW7qTNct66jM8qW3L_f8-3Sq7rqW368t171j4FpmW8WzMv73QWJGRW6Tzq6z8Wm3RQW5lrYSk6J_2t6W3HYg7C5qKprYf2TFGXT04": "2026-12-05",
     "https://aletteraday.substack.com/p/the-teacher-warren-buffett?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjc5MDAzMTEsImlhdCI6MTc5NjQ3OTI5NywiZXhwIjoxNzk5MDcxMjk3LCJpc3MiOiJwdWItNjE4MDYiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.QD0qRoqGFeSAiV6JU-vy3VXITRH77xr8kWoIltavcYc": "2026-12-05",
     "https://stratechery.com/2026/agent-questions/": "2026-12-06",
-    "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters": "2026-12-06"
+    "https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters": "2026-12-06",
+    "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/": "2026-12-08",
+    "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows": "2026-12-08",
+    "https://mbideepdives.substack.com/p/muse-charm-and-metas-model-gap?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjgxODQ2MDgsImlhdCI6MTc5NjY1MjIxNiwiZXhwIjoxNzk5MjQ0MjE2LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.Iy8pzu-5KCq62t0nUkvZKapodYg6JopvVqzLawWY9Yc": "2026-12-08",
+    "https://thetranscript.substack.com/p/12-07-2026-farewell-to-the-oracle?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjgyMjYyNTMsImlhdCI6MTc5NjY0NDg5MSwiZXhwIjoxNzk5MjM2ODkxLCJpc3MiOiJwdWItMzI0NTEiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.8Y4fTNoZMn3Yfr0x9hqr7rH8mNOin09tQ8Cifc0beZ0": "2026-12-08"
   }
 }

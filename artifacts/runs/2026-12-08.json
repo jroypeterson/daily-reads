@@ -1,0 +1,50 @@
+{
+  "run_date": "2026-12-08",
+  "generated_at": "2026-12-08T01:12:10Z",
+  "counts": {
+    "gmail_items": 131,
+    "tier2_items": 87,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "9f61260ab4501ab8",
+      "headline": "Lilly's 'triple-G' obesity drug beats Zepbound in head-to-head trial",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "slot": 1,
+      "summary": "Eli Lilly's retatrutide ('triple-G' agonist targeting GLP-1, GIP, and glucagon receptors) demonstrated superior weight loss versus Zepbound (tirzepatide) in a head-to-head Phase 3 trial, with participants losing more than a quarter of their body weight. The efficacy advantage came with a higher rate of gastrointestinal side effects compared to tirzepatide. Lilly plans to submit retatrutide for regulatory approval in early 2027, positioning it as a next-generation successor in the already dominant GLP-1 obesity market.",
+      "why_it_matters": "Head-to-head superiority data over Lilly's own blockbuster Zepbound confirms retatrutide as a potential best-in-class obesity asset with direct implications for LLY valuation, competitive dynamics against Novo Nordisk's semaglutide franchise, and the broader GLP-1 investment landscape.",
+      "signal_tags": [
+        "ticker_match:DRUG",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "0f25d59309b8288b",
+      "headline": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+      "source": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+      "slot": 3,
+      "summary": "Epic is launching Model Context Protocol (MCP) server capabilities in Q1 2027, initially enabling read-only access to clinical data via existing FHIR APIs so third-party AI agents can retrieve patient encounters and notes without leaving Epic's environment. Simultaneously, Epic's own AI agents (Emmie, Art, Penny) are gaining outbound 'connectors' to interact with external databases, clearinghouses, and third-party apps \u2014 positioning Epic's Agent Factory as the orchestration layer for clinical AI workflows. The company will monetize via a developer marketplace (Epic Showroom) launching March 2027, while maintaining control through OAuth authentication and customer-level connector approval.",
+      "why_it_matters": "Epic's platform opening is a structural inflection point for health IT competitive dynamics \u2014 it determines whether third-party AI vendors become tools subordinated to Epic's orchestration layer or retain independent workflow ownership, with direct implications for investment theses around clinical AI vendors, data infrastructure plays, and Epic-adjacent health software companies.",
+      "signal_tags": [
+        "ticker_match:HCAT",
+        "ai_and_biology_intersection",
+        "data_infrastructure",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    }
+  ]
+}

@@ -16918,5 +16918,77 @@
     "extraction_tier": "tavily",
     "passed": true,
     "reason": "The article has genuine analytical depth \u2014 survey data, utilization statistics, the pilot-to-scale failure rate, and the portfolio archetype framework give it enough substance to meet the Wildcard slot's 'would I forward this?' bar, particularly given the reader's strong preferences for competitive moat analysis, deep business diligence, and structural market insight relevant to CDMOs and biopharma operations."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Lilly's 'triple-G' obesity drug beats Zepbound in head-to-head trial",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article reports substantive head-to-head Phase 3 trial data showing retatrutide's superiority over tirzepatide with >25% body weight loss, includes specific efficacy and safety data points, competitive context, and a clear regulatory timeline (filing early 2027), making it a high-quality clinical catalyst article for Slot 1."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a Slot 1 Healthcare/investigative journalism piece about clinical safety and regulatory risk at GLP-1 telehealth platforms \u2014 not a Finance/Macro article \u2014 and the article is paywalled beyond the header, limiting verifiable substance."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a substantive Tech/AI or Healthcare IT article about Epic's MCP/agentic strategy, not a Finance/Macro piece \u2014 it lacks earnings data, pricing dynamics, payer/reimbursement angles, or macro relevance needed for Slot 2."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Agent Questions (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a Tech/AI article about agentic commerce and AWS infrastructure strategy \u2014 it belongs in Slot 3, not Slot 2 Finance/Macro, and contains no meaningful macro, earnings, or market-structure content."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "16 payer-provider contract fights heading into 2027",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/contracting/9-payer-provider-contract-fights-heading-into-2027/",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is a listicle of brief contract dispute summaries with no analytical depth, structural insight, or investment-grade commentary on margin dynamics \u2014 it reads as a news tracker rather than substantive finance/macro analysis."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "McKinsey Quarterly \u2014 Available Now",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a252ce20ee9c58586e96c566a0/e18fb4459aef4b6c0000021ef3a0bcc2/e18fb445-9aef-4b6c-a34a-ab22b34cdcc2",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "The article content is essentially a generic announcement that the McKinsey Quarterly is available, with no actual substance, specific topics, or insights to evaluate \u2014 it's a placeholder headline with no retrievable content."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "24 states planning to delay Medicaid work rules enforcement",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicaid/3-states-planning-to-delay-medicaid-work-rules-enforcement/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is essentially a news brief listing 24 states opting into the Medicaid work requirement grace period \u2014 it's a useful data point but lacks analytical depth on MCO financial exposure, disenrollment modeling, or investment implications that would satisfy this reader's strong preference for analytical depth and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article has substantive depth covering Epic's specific MCP server strategy, technical implementation details (OAuth, FHIR APIs, read/write roadmap), competitive positioning, and timeline milestones \u2014 directly relevant to AI-in-healthcare data infrastructure themes that score highest in the reader's taste profile."
   }
 ]
