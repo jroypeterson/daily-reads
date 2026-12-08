@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-08",
-  "generated_at": "2026-12-08T01:12:10Z",
+  "generated_at": "2026-12-08T23:03:04Z",
   "triage_queue": [
     {
       "candidate_id": "bfb97b944ff67782",
@@ -142,20 +142,20 @@
       "triage_score": 11
     },
     {
-      "candidate_id": "46e7b20b143fa9b0",
+      "candidate_id": "e660c9e2eeed0c4a",
       "run_date": "2026-12-08",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
-      "snippet": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
-      "primary_url": "https://arxiv.org/abs/2612.07426",
+      "headline": "Security Update Regarding HashiCorp CI Systems",
+      "snippet": "Security Update Regarding HashiCorp CI Systems",
+      "primary_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "urls": [
-        "https://arxiv.org/abs/2612.07426"
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 150,
+      "score": 738,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -163,9 +163,10 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:150",
+        "hn_score:738",
         "category:tech_ai",
-        "ticker:GPCR"
+        "ticker:CI",
+        "subsector:Mgd Care"
       ],
       "triage_score": 5
     },

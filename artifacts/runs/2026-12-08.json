@@ -1,10 +1,10 @@
 {
   "run_date": "2026-12-08",
-  "generated_at": "2026-12-08T01:12:10Z",
+  "generated_at": "2026-12-08T23:03:04Z",
   "counts": {
-    "gmail_items": 131,
-    "tier2_items": 87,
-    "selected_articles": 2
+    "gmail_items": 148,
+    "tier2_items": 88,
+    "selected_articles": 3
   },
   "feedback_summary": {
     "low_score_count": 0,
@@ -12,38 +12,59 @@
   },
   "articles": [
     {
-      "article_id": "9f61260ab4501ab8",
-      "headline": "Lilly's 'triple-G' obesity drug beats Zepbound in head-to-head trial",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "article_id": "5d3803d2b5fc8430",
+      "headline": "2026 Predictions Recap \u2013 What a Time to Be Alive",
+      "source": "Life Sciences VC (LifeSciVC)",
+      "url": "https://lifescivc.com/2026/12/2026-predictions-recap-what-a-time-to-be-alive/",
       "slot": 1,
-      "summary": "Eli Lilly's retatrutide ('triple-G' agonist targeting GLP-1, GIP, and glucagon receptors) demonstrated superior weight loss versus Zepbound (tirzepatide) in a head-to-head Phase 3 trial, with participants losing more than a quarter of their body weight. The efficacy advantage came with a higher rate of gastrointestinal side effects compared to tirzepatide. Lilly plans to submit retatrutide for regulatory approval in early 2027, positioning it as a next-generation successor in the already dominant GLP-1 obesity market.",
-      "why_it_matters": "Head-to-head superiority data over Lilly's own blockbuster Zepbound confirms retatrutide as a potential best-in-class obesity asset with direct implications for LLY valuation, competitive dynamics against Novo Nordisk's semaglutide franchise, and the broader GLP-1 investment landscape.",
+      "summary": "Atlas Venture Principal Aimee Raleigh scores her January 2026 biotech predictions, grading herself a B overall. The piece covers GLP-1 efficacy expansions into immunology and alcohol use disorder, precision kidney disease advances (APOL1 inhibitors, IgAN approvals), and Denali's first FDA-approved BBB shuttle therapy \u2014 all with forward-looking commentary on 2027 catalysts. It also touches on biotech capital markets performance, M&A activity, and regulatory dynamics throughout the year.",
+      "why_it_matters": "Year-end structured retrospectives from inside a top-tier life sciences VC firm like Atlas are rare and high-signal \u2014 they reveal where institutional biotech capital has been validated and where it is likely to flow next, making this directly relevant for portfolio construction heading into 2027.",
       "signal_tags": [
-        "ticker_match:DRUG",
-        "catalyst_proximity",
-        "novelty",
-        "actionability"
+        "high_priority_source",
+        "top_tier_vc_firm",
+        "venture_capital_insights",
+        "forward_looking_perspective",
+        "investment_relevant_insights"
       ],
-      "reading_time": "3 min",
+      "reading_time": "8 min",
       "snippet_only": false
     },
     {
-      "article_id": "0f25d59309b8288b",
-      "headline": "Epic opens the door to third-party AI agents as competition over clinical workflows grows",
-      "source": "Fierce Healthcare",
-      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/epic-opens-door-third-party-ai-agents-competition-over-clinical-workflows",
-      "slot": 3,
-      "summary": "Epic is launching Model Context Protocol (MCP) server capabilities in Q1 2027, initially enabling read-only access to clinical data via existing FHIR APIs so third-party AI agents can retrieve patient encounters and notes without leaving Epic's environment. Simultaneously, Epic's own AI agents (Emmie, Art, Penny) are gaining outbound 'connectors' to interact with external databases, clearinghouses, and third-party apps \u2014 positioning Epic's Agent Factory as the orchestration layer for clinical AI workflows. The company will monetize via a developer marketplace (Epic Showroom) launching March 2027, while maintaining control through OAuth authentication and customer-level connector approval.",
-      "why_it_matters": "Epic's platform opening is a structural inflection point for health IT competitive dynamics \u2014 it determines whether third-party AI vendors become tools subordinated to Epic's orchestration layer or retain independent workflow ownership, with direct implications for investment theses around clinical AI vendors, data infrastructure plays, and Epic-adjacent health software companies.",
+      "article_id": "c25a51c38223d2f0",
+      "headline": "Centene, Tenet face network split at 66 hospitals across five states",
+      "source": "Becker's Payer Issues",
+      "url": "https://www.beckerspayer.com/contracting/centene-tenet-face-network-split-at-66-hospitals-across-five-states/",
+      "slot": 2,
+      "summary": "Centene (CNC) and Tenet Healthcare are in a contract standoff that would pull 66 Tenet hospitals out of Centene's ACA, Medicare Advantage, and Medicaid networks starting January 1, 2027. The dispute spans five states and carries direct implications for member access disruption, Tenet's hospital volumes, and both companies' forward guidance. The Jan. 1 effective date creates a live negotiating pressure point ahead of 2027 open enrollment.",
+      "why_it_matters": "This is an actionable, ticker-specific catalyst illustrating the broader managed care / hospital system contract stress \u2014 network disruption at this scale affects CNC's medical loss ratio and Tenet's revenue outlook, making it directly relevant for positioning in payer and hospital names heading into 2027.",
       "signal_tags": [
-        "ticker_match:HCAT",
-        "ai_and_biology_intersection",
-        "data_infrastructure",
-        "novelty",
-        "actionability"
+        "ticker_match:CNC",
+        "catalyst_proximity",
+        "regulatory_affairs",
+        "payer_dynamics",
+        "actionability",
+        "investment_relevant_insights"
       ],
-      "reading_time": "5 min",
+      "reading_time": "3 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "813d0ecb4bb7189f",
+      "headline": "Muse Charm and Meta's Model Gap",
+      "source": "MBI Deep Dives",
+      "url": "https://mbideepdives.substack.com/p/muse-charm-and-metas-model-gap",
+      "slot": 3,
+      "summary": "MBI Deep Dives author reviews the Muse Charm device firsthand while using it as a lens to examine Meta's broader AI strategy: the thesis that an agent-native hardware ecosystem (glasses + Charm + Muse) can bypass the traditional two-sided app developer marketplace. The piece surfaces a critical vulnerability \u2014 Meta's in-house Llama-based Muse underperforms frontier models like Claude on even simple tasks, raising the question of whether vertical integration can compensate for a widening model capability gap. The author argues Meta's distribution moat and agent 'memory + connectors' flywheel may matter more than raw model quality, but flags this as the key risk to monitor.",
+      "why_it_matters": "For investors assessing Meta's multi-hundred-billion-dollar AI capex cycle, the model gap question is existential: if Muse can't close the quality gap with Anthropic or OpenAI, Meta's hardware distribution advantage may be insufficient to retain users as agent switching costs remain low.",
+      "signal_tags": [
+        "ticker_match:META",
+        "high_priority_source",
+        "AI_impact",
+        "competitive_moat_analysis",
+        "data_infrastructure",
+        "analytical_depth"
+      ],
+      "reading_time": "9 min",
       "snippet_only": false
     }
   ]

@@ -16990,5 +16990,77 @@
     "extraction_tier": "trafilatura",
     "passed": true,
     "reason": "The article has substantive depth covering Epic's specific MCP server strategy, technical implementation details (OAuth, FHIR APIs, read/write roadmap), competitive positioning, and timeline milestones \u2014 directly relevant to AI-in-healthcare data infrastructure themes that score highest in the reader's taste profile."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Veeva 3Q'26: The Unglamorous Choke Point",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantially paywalled \u2014 the actual content visible is only a brief intro paragraph with top-line revenue figures, with all competitive dynamics and AI analysis locked behind a subscription, making it too thin to evaluate as a substantive deep-dive for the digest."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "2026 Predictions Recap \u2013 What a Time to Be Alive",
+    "source": "Life Sciences VC (LifeSciVC)",
+    "url": "https://lifescivc.com/2026/12/2026-predictions-recap-what-a-time-to-be-alive/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "This is a substantive, analytically rich year-end retrospective from an Atlas Venture principal that covers GLP-1 expanded indications, kidney disease pipeline, BBB shuttle approvals, and biotech capital markets \u2014 directly actionable for portfolio construction in healthcare/biotech."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "FDA demands safeguards before approving Cogent drug for rare disease",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a Slot 1 healthcare/FDA catalyst story, not a finance/macro article \u2014 it belongs in the biotech/regulatory slot, and the article text is largely truncated/paywalled, leaving insufficient substance to justify placement in any finance-focused slot."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Muse Charm and Meta's Model Gap",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/muse-charm-and-metas-model-gap",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "Despite coming from a credible long-form investment source, the article is primarily a first-person product review of Meta's Muse Charm device with anecdotal usage observations, not a finance/macro analysis \u2014 it lacks the analytical depth on Meta's model gap, capex cycle, or moat durability that the shortlist summary promised."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Lilly's retatrutide tops Zepbound in head-to-head trial",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVW1Xp1ThQCsW4C2mW77J7CGYW8pQGPD5Ygp_XN3kz7DR5nR3bW7Y9pgv6lZ3ksN1klxHZN7zksW6BFWdg357K8TW7prdVX6qJvTWW8ZlXkP3MV8qlW2_SfBF1YGNqTW1Ff_tB82Cyb5N13M4HkD_LstW42jZ-s1xyBlwW23VJmx1vTPZzW1Pw1JH2R8zNCW5zly8l266cRBW2896D94Zc4H7VyRdqD6xGVqDVL7ZRt8h6w-7W5WfY1f333656W4RNLSG1jMplTW8K049r8N76l1W87MPtt3Fs-VjW2y0pJ429Y58WW3knl3M2JdL7KVDtFzk4TxN23W5dsD-c4XvySZW45Zm5b6KpxYjN5SHBptBMTg5W4bympX53FwVhN2wBjPxkZfBGW5G2cVG1jvZ8jW33YBTG2JtwKwN74N9Q1_gc1qW4J8_F96KD1jtW9j3tCy6HLxJHW4ZdpxC3bmQT8W8Bv_Nf1Nptr9W5dMw41190kD_V8k1rx2J6cTkW1VVFVw63b72VW3tcx-S4LN4snW5dRhjT8M0WJZW7gB-VL1Yj1XFW4_lkZk36CL7wW2Gp7gL6MSXP-W3zYwf865XL-gd4b7VP04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a biopharma clinical data article that belongs in Slot 1 (Healthcare/Biotech), not Slot 2 (Finance/Macro), and the article itself is a thin newsletter digest with minimal depth \u2014 it surfaces headlines rather than providing analytical substance on market implications, competitive dynamics, or investment positioning."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Centene, Tenet face network split at 66 hospitals across five states",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/contracting/centene-tenet-face-network-split-at-66-hospitals-across-five-states/",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "The article covers a concrete, named contract dispute between two ticker-matched companies (CNC and Tenet) with a specific effective date, scale (66 hospitals, five states), and cross-program scope (ACA, MA, Medicaid) \u2014 substantive enough for Slot 2 given payer/provider dynamics fit the reader's interest in managed care stress and investment-relevant catalysts."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Muse Charm and Meta's Model Gap",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/muse-charm-and-metas-model-gap",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article is a substantive practitioner-level analysis of Meta's AI hardware-software integration strategy, grounded in first-hand product experience and a pointed critique of Meta's model gap versus frontier AI \u2014 directly relevant to the AI infrastructure and competitive moat themes the reader values."
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Medical boards group calls for tighter oversight, accountability for autonomous clinical AI",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/state-medical-boards-call-physician-level-standards-autonomous-clinical-ai",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "While the article covers a genuinely important regulatory development with structural implications for clinical AI companies, it is a news summary of a draft report still open for public comment until 2027, lacks analytical depth on investment implications, and doesn't meet the 'would I forward this?' bar for the Wildcard slot given the reader's strong preference for analytical, practitioner-level content over regulatory news summaries."
   }
 ]
