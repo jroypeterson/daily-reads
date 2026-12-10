@@ -1,0 +1,69 @@
+{
+  "run_date": "2026-12-10",
+  "generated_at": "2026-12-10T02:11:42Z",
+  "counts": {
+    "gmail_items": 131,
+    "tier2_items": 89,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "3c577395bf14e976",
+      "headline": "Sanofi cuts down drug pipeline in an 'R&D reset'",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+      "slot": 1,
+      "summary": "Sanofi CEO Bel\u00e9n Garijo announced a sweeping R&D reset, cutting 16 of 77 clinical assets and exiting oncology and non-rare neurology entirely to concentrate ~80% of investment on immunology, rare diseases, and vaccines. The company plans a 'four-to-five-fold increase' in assets sourced from China and aims to redeploy up to \u20ac800M annually by 2029 through the pipeline rationalization. The reset follows the $41B Insmed acquisition and signals an aggressive external business development posture in the company's chosen focus areas.",
+      "why_it_matters": "Sanofi's exit from oncology and common neurology reduces competitive pressure on specialists in those spaces while simultaneously raising M&A signal for bolt-on rare disease and immunology targets \u2014 directly relevant for assessing competitive moat and pipeline risk across the coverage universe.",
+      "signal_tags": [
+        "ticker_match:SNY",
+        "ticker_match:SANOFI",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "09162bc068c95915",
+      "headline": "Ro secures $2B financing commitment from General Catalyst to fuel growth",
+      "source": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth",
+      "slot": 2,
+      "summary": "Ro has secured up to $2 billion in financing from General Catalyst's Customer Value Fund \u2014 a structure where GC pre-funds Ro's sales and marketing spend (covering ~80% of monthly marketing for ~2 years, primarily for GLP-1 customer acquisition) and is repaid via a capped revenue share from acquired cohorts, avoiding equity dilution. Ro, now claiming to be the largest GLP-1 provider in the U.S. with $3B+ in annualized revenue growing 100%+ for three consecutive years, will use its own equity capital for technology, clinical infrastructure, and pharmacy logistics instead. The CVF model is positioned as a broader financial innovation in venture, with General Catalyst having deployed similar structures at Function Health, Heidi, and Commure.",
+      "why_it_matters": "The CVF structure represents a meaningful financial innovation in healthcare venture capital \u2014 effectively separating growth capital from platform capital \u2014 with direct implications for how digital health companies with proven unit economics can scale GLP-1 distribution without dilution, and signals General Catalyst's systematic bet on consumer health infrastructure at scale.",
+      "signal_tags": [
+        "novelty",
+        "venture_capital_insights",
+        "GLP1_platform",
+        "actionability",
+        "forward_looking"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "e507d66d1d4bd59a",
+      "headline": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "source": "Hacker News / Weight Space Labs",
+      "url": "https://weightspacelabs.ai/theta/",
+      "slot": 3,
+      "summary": "Weight Space Labs released Theta, a 3B-parameter MIT-licensed foundation model trained on 50,000 open-weight neural networks (~170B tokens of model weights), treating neural network weights themselves as a data modality rather than text or images. Theta encodes arbitrary networks into a compact variational latent space from which weights can be reconstructed, optimized, or potentially generated \u2014 demonstrating 2.8x fewer training steps than Adam to reach a target accuracy by optimizing in latent space. The team positions this as the 'GPT-1 moment for weight-space learning,' releasing the model and code publicly on Hugging Face and GitHub.",
+      "why_it_matters": "If weight-space learning scales as language modeling did, Theta represents a potential paradigm shift in AI infrastructure economics \u2014 enabling faster model adaptation, compression, and generation without full retraining, with downstream implications for the cost and feasibility of deploying specialized AI in healthcare, drug discovery, and clinical settings.",
+      "signal_tags": [
+        "high_hn_score:486",
+        "novelty",
+        "AI_biology_intersection",
+        "data_infrastructure",
+        "AI_impact"
+      ],
+      "reading_time": "8 min",
+      "snippet_only": false
+    }
+  ]
+}

@@ -1,22 +1,6 @@
 {
   "delivered": [
     {
-      "id": "6465354aeb225c98",
-      "date": "2026-11-24"
-    },
-    {
-      "id": "2c9550a89ff2f710",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "8794234ff45a15a8",
-      "date": "2026-11-25"
-    },
-    {
-      "id": "4e3e24b6b8ff2536",
-      "date": "2026-11-25"
-    },
-    {
       "id": "c29a8eb7ad7c3b01",
       "date": "2026-11-26"
     },
@@ -127,6 +111,18 @@
     {
       "id": "813d0ecb4bb7189f",
       "date": "2026-12-08"
+    },
+    {
+      "id": "3c577395bf14e976",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "09162bc068c95915",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "3d15a8df8b96f10d",
+      "date": "2026-12-10"
     }
   ],
   "reader_pushed": {
@@ -431,6 +427,10 @@
     "https://www.beckerspayer.com/contracting/centene-tenet-face-network-split-at-66-hospitals-across-five-states/": "2026-12-08",
     "https://mbideepdives.substack.com/p/muse-charm-and-metas-model-gap": "2026-12-08",
     "https://thetranscript.substack.com/p/12-08-2026-catalyst-watch?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjg0NjUwMzYsImlhdCI6MTc5Njc2MzY5NiwiZXhwIjoxNzk5MzU1Njk2LCJpc3MiOiJwdWItMzI0NTEiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.WbIZYgLR-hiYgmCpyDc1Aq9HpAxpBFZ4gVbC6Z5YcQo": "2026-12-08",
-    "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjgzMjUxNTYsImlhdCI6MTc5Njc0NjYyOCwiZXhwIjoxNzk5MzM4NjI4LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.6DgrhGZCVTVRmgQ939D9mmT_iQnxDajNW4t1WLyq9Bc": "2026-12-08"
+    "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjgzMjUxNTYsImlhdCI6MTc5Njc0NjYyOCwiZXhwIjoxNzk5MzM4NjI4LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.6DgrhGZCVTVRmgQ939D9mmT_iQnxDajNW4t1WLyq9Bc": "2026-12-08",
+    "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/": "2026-12-10",
+    "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth": "2026-12-10",
+    "https://weightspacelabs.ai/theta/": "2026-12-10",
+    "https://mbideepdives.substack.com/p/search-is-no-longer-on-easy-mode?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjg1NjYzNTQsImlhdCI6MTc5NjgzNTQ4OSwiZXhwIjoxNzk5NDI3NDg5LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.xnGbGlmlPzGg8FBC6WHTOmvvMKNhnCjmewpmhBUnnLs": "2026-12-10"
   }
 }

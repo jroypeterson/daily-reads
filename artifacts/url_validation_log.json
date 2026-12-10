@@ -4006,5 +4006,20 @@
         "url": "https://email.mg-d0.substack.com/c/eJxskUuO3CAURVdTzLCAh8EeMMikt2HxebjpKgMBnErtPopLkXqQ8fvco3PtOcphRyp5w8Omx5aCUXIVwNeVeuSRSi4UXVXkVEQLgOBimCX5dpiC4V6sMwNFLWpNpUBJLfOCulWiDC66GIF4O3Av7WVCS5V6e1Sb9kyvXBKMAhvnQNBwvSrNhFCcvJl2zNjswLDZ8W2qQZBPsyAsC_DoNeCCoB0Hy2cZxQKBR1AkGcGE4oItDGYt-QSTgqC99175KBVwO8HX-MlE-X2T7NhpYFM_XR_W3ydfDpL6FhteLGa0E8nDfI5R-w1-3MTHTXw8n89pfGKs13ouI8Xk33LGq6I5bLvjSHknpWLeRrP-nvK-9bPWhr1jMKSebvPlOM6cxmvDbN0Dwzuunu7x718KRigGUpNmvlp5VRzYesk3yfa_gBdBP10oh03ZONvSE1PvZPxX-9mxXQXKVc1yIb-M-BMAAP__fDmwMQ"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "checked_unique": 44,
+    "checked_slots": 45,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 0,
+      "triage_dropped": 0,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [],
+    "dropped_items": []
   }
 ]

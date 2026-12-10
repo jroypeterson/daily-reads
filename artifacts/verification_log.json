@@ -17062,5 +17062,86 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "While the article covers a genuinely important regulatory development with structural implications for clinical AI companies, it is a news summary of a draft report still open for public comment until 2027, lacks analytical depth on investment implications, and doesn't meet the 'would I forward this?' bar for the Wildcard slot given the reader's strong preference for analytical, practitioner-level content over regulatory news summaries."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Sanofi cuts down drug pipeline in an 'R&D reset'",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article has substantive depth covering a major strategic restructuring at Sanofi (SNY) with specific pipeline cuts (16 of 77 assets), full therapeutic area exits, quantified capital redeployment (\u20ac800M/year by 2029), and a notable China sourcing pivot, all with direct implications for competitive dynamics in immunology and rare diseases."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Veeva 3Q'26: The Unglamorous Choke Point",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantially paywalled \u2014 the visible content is only a brief earnings summary paragraph plus subscription pitch, with the actual competitive dynamics and AI analysis locked behind the paywall, making it too thin to evaluate as substantive depth."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Democrats plan to highlight health insurers' flaws as they press for 'Medicare for All'",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantive on the political/policy angle but is primarily a healthcare policy story about Medicare for All legislative positioning \u2014 it fits Slot 1 (Healthcare/Policy) better than Slot 2 (Finance/Macro), and even then the reader taste profile flags regulatory affairs as only moderate interest while the AVOID patterns include short-term trading focus; more importantly, the article lacks the financial depth, payer earnings analysis, or macro market framing needed for a true Slot 2 selection."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Theta \u2013 A foundation model trained on neural network weights directly",
+    "source": "Hacker News / Weight Space Labs",
+    "url": "https://weightspacelabs.ai/theta/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a substantive technical AI article but belongs firmly in Slot 3 (Tech/AI), not Slot 2 (Finance/Macro) \u2014 it contains no macro, earnings, market, or finance content whatsoever."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Search Is No Longer on 'Easy' Mode",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/search-is-no-longer-on-easy-mode",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is paywalled \u2014 the actual substantive content (academic paper analysis, search query data, ad revenue implications) is locked behind a subscription, leaving only a brief teaser that lacks the depth needed to evaluate or summarize the piece meaningfully."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantive and topically relevant, but it belongs to Slot 3 (Tech/AI) or Slot 1 (Healthcare/Biopharma) given its focus on health AI regulatory frameworks \u2014 not Slot 2 Finance/Macro, which requires macro moves, earnings, sector rotation, or payer/reimbursement dynamics."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "McKinsey: Fixing the AI bottleneck: Get more value from the compute you already have",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a25b52e99c90b123969125ccc4/dea69a97c4e147fd0000021ef3a0bcc2/dea69a97-c4e1-47fd-8489-9c03ddf971b4",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The URL resolves to McKinsey's generic homepage rather than the actual article on AI compute optimization, so there is no substantive content to evaluate \u2014 just site navigation and promotional snippets."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Ro secures $2B financing commitment from General Catalyst to fuel growth",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article has substantive depth on a novel financing structure (General Catalyst's Customer Value Fund) with real investment implications for digital health capital formation, GLP-1 distribution infrastructure, and venture innovation \u2014 fitting Slot 2's finance/macro theme and the reader's strong interest in VC insights and competitive moat analysis."
+  },
+  {
+    "date": "2026-12-10",
+    "headline": "Theta \u2013 A foundation model trained on neural network weights directly",
+    "source": "Hacker News / Weight Space Labs",
+    "url": "https://weightspacelabs.ai/theta/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "Theta is a substantive, technically deep research release \u2014 a 3B-parameter foundation model trained on 50,000 open-weight neural networks that treats model weights as a data modality, with concrete benchmark results and clear infrastructure implications for AI efficiency and deployment at scale."
   }
 ]
