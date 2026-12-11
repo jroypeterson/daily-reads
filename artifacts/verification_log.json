@@ -17143,5 +17143,77 @@
     "extraction_tier": "trafilatura",
     "passed": true,
     "reason": "Theta is a substantive, technically deep research release \u2014 a 3B-parameter foundation model trained on 50,000 open-weight neural networks that treats model weights as a data modality, with concrete benchmark results and clear infrastructure implications for AI efficiency and deployment at scale."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Veeva 3Q'26: The Unglamorous Choke Point",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantially paywalled \u2014 the actual substance on competitive dynamics and AI risk is locked behind a subscription, leaving only a brief earnings summary paragraph with no analytical depth accessible for the digest."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Humana forecasts 2027 earnings above estimates, targets double-digit growth after 2028",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article contains substantive investor day guidance with specific EPS targets and growth drivers, constituting a genuine near-term catalyst with direct managed care sector implications."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a thin 'Dive Brief' news item with limited analytical depth \u2014 it covers the BMS/Halia deal at a surface level without meaningful pipeline analysis, valuation context, or competitive dynamics, and belongs more naturally in Slot 1 (Healthcare/Biopharma M&A) than Slot 2 (Finance/Macro), where the reader expects structural market insight or macro-relevant finance content."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is paywalled (STAT+) with no substantive content visible beyond navigation chrome and truncated metadata, making it impossible to verify depth or accuracy of the shortlist summary."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "source": "Hacker News / DeepMind",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a substantive AI/biology article but belongs in Slot 3 (Tech/AI) or Slot 1 (Healthcare/Biotech), not Slot 2 (Finance/Macro), as it contains no macro, earnings, pricing, or market dynamics content."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Everyone Wants to Control Their Own Destiny",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "MBI Deep Dives is a high-quality long-form investment writing source that matches the reader's strong preferences for analytical depth, investment-relevant insights, and competitive moat analysis \u2014 the article provides substantive earnings call analysis of Broadcom's custom ASIC trajectory with specific data points (245% YoY AI revenue growth, XPU customer roadmap to FY28, 60x revenue expansion from FY23) and a thoughtful framework around hyperscaler silicon independence that is directly actionable for AI infrastructure allocation."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "source": "Hacker News / DeepMind",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article has substantial technical depth on AlphaFold Kinome's methodology, validation benchmarks, and cross-species generalization, directly hitting the reader's strong AI-biology intersection preference and fitting Slot 3's AI-applied-to-healthcare theme."
+  },
+  {
+    "date": "2026-12-11",
+    "headline": "Industrializing AI at a health plan: Lessons from 175 production deployments \u2014 5 takeaways",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/industrializing-ai-at-a-health-plan-lessons-from-175-production-deployments-5-takeaways/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a lightly edited conference session recap sponsored by PwC, offering surface-level practitioner quotes without the analytical depth, data, or structural insight the reader profile demands \u2014 it reads as promotional content dressed up as takeaways rather than genuine deep-dive analysis."
   }
 ]

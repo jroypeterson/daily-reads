@@ -1,0 +1,71 @@
+{
+  "run_date": "2026-12-11",
+  "generated_at": "2026-12-11T05:12:21Z",
+  "counts": {
+    "gmail_items": 130,
+    "tier2_items": 89,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "998d5d31b9347979",
+      "headline": "Humana forecasts 2027 earnings above estimates, targets double-digit growth after 2028",
+      "source": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond",
+      "slot": 1,
+      "summary": "At its annual investor day, Humana projected 2027 adjusted EPS of at least $20 (vs. analyst consensus of $19.29), targeting $42 for 2028 and 11-15% annual growth beyond \u2014 driven primarily by Medicare Advantage recovery, CenterWell expansion, and Medicaid growth. CFO Celeste Mellet cited no meaningful headwinds heading into 2027, while CEO Jim Rechtin emphasized MA's resilience and membership growth discipline. Star Ratings outperformance for bonus year 2028 provides an additional near-term tailwind, though management flagged it as likely one-time.",
+      "why_it_matters": "Humana's investor day guidance resets the MA recovery timeline upward and sets a sector-wide valuation anchor for comparable managed care payers including ELV, CVS, and CI \u2014 directly actionable for investors positioning in the space.",
+      "signal_tags": [
+        "ticker_match:HUM",
+        "catalyst_proximity",
+        "actionability",
+        "payer_dynamics",
+        "managed_care",
+        "novelty"
+      ],
+      "reading_time": "4 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "7368cd0a3fb55b2a",
+      "headline": "Everyone Wants to Control Their Own Destiny",
+      "source": "MBI Deep Dives",
+      "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+      "slot": 2,
+      "summary": "MBI Deep Dives analyzes Broadcom's blowout AI semiconductor results (245% YoY growth, ~$230B AI revenue guided for FY28) in the context of Nvidia's simultaneous governance crisis \u2014 material weakness disclosures, export control reviews, and senior management tone-at-the-top failures. The piece dissects Hock Tan's methodology for guiding two years out via data center site tracking, the XPU customer roadmap expanding from 1 to 5+ frontier AI labs by FY28, and why the Nvidia saga makes diversification into custom ASICs structurally rational. The author also highlights the paradox of Broadcom's stock lagging the S&P 500 despite EPS estimates rising 60-80% across each of the next three years.",
+      "why_it_matters": "Broadcom's custom ASIC trajectory \u2014 with 5 frontier model builders on the roadmap and XPUs already 75% of AI revenue \u2014 is the clearest articulation of the merchant-chip-vs-custom-silicon dynamic that determines how AI infrastructure capex flows, making this essential reading for sizing exposure between NVDA and AVGO.",
+      "signal_tags": [
+        "high_priority_source",
+        "ticker_match:AVGO",
+        "AI_impact",
+        "competitive_moat_analysis",
+        "data_infrastructure",
+        "analytical_depth"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "b6632b4d3f9c6084",
+      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "source": "Hacker News / DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "slot": 3,
+      "summary": "DeepMind has released AlphaFold Kinome, a model built on AlphaFold 3 that predicts how kinases \u2014 the most drug-targeted protein class \u2014 phosphorylate specific sites on full-length proteins across six species, generating over 150 million signaling predictions. The model outperforms both wet-lab peptide screens and sequence-based models, reducing the candidate kinase shortlist biologists must test by nearly two-thirds, and includes calibrated confidence scores (pairwise interaction probability and site trust score) to guide experimental prioritization. Despite training only on human and mouse data, AlphaFold Kinome generalizes to evolutionarily distant organisms like fission yeast, demonstrating that it has learned the underlying 3D physics of kinase recognition rather than memorizing sequence patterns.",
+      "why_it_matters": "By computationally mapping the kinome's wiring diagram at scale \u2014 covering >95% of protein phosphorylation sites previously without known kinase assignments \u2014 AlphaFold Kinome lowers structural biology barriers for AI-first drug discovery companies and could reshape competitive dynamics in kinase-focused oncology and rare disease programs.",
+      "signal_tags": [
+        "AI_biology_intersection",
+        "AI_drug_discovery",
+        "data_infrastructure",
+        "novelty",
+        "forward_looking"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    }
+  ]
+}

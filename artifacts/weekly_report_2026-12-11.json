@@ -1,0 +1,363 @@
+{
+  "period_start": "2026-12-05",
+  "period_end": "2026-12-11",
+  "generated_at": "2026-12-11T05:12:23.609497+00:00",
+  "source_health": {
+    "active_sources": 19,
+    "total_configured": 25,
+    "missing_sources": [
+      "Fierce Biotech",
+      "Fierce Pharma"
+    ],
+    "quiet_slow": [
+      "Consilient Observer",
+      "Howard Marks memos (Brookfield)",
+      "Oaktree Insights"
+    ],
+    "missing_always_read": [],
+    "quiet_slow_always_read": [
+      "Consilient Observer"
+    ],
+    "paused": [
+      "Biotech Primer"
+    ],
+    "total_gmail_items": 691,
+    "total_tier2_items": 438,
+    "days_with_runs": 5,
+    "roster": [
+      [
+        "healthcare_daily",
+        [
+          {
+            "name": "BioSpace",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 17
+          },
+          {
+            "name": "Fierce Biotech",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Fierce Pharma",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "STAT News",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 18
+          }
+        ]
+      ],
+      [
+        "healthcare_weekly",
+        [
+          {
+            "name": "Biotech Primer",
+            "category": "healthcare_weekly",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          }
+        ]
+      ],
+      [
+        "healthcare_policy",
+        [
+          {
+            "name": "KFF Health News",
+            "category": "healthcare_policy",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 14
+          }
+        ]
+      ],
+      [
+        "finance_macro",
+        [
+          {
+            "name": "A Letter a Day",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": true,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "Consilient Observer",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "MBI",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 8
+          },
+          {
+            "name": "Scuttleblurb",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 11
+          },
+          {
+            "name": "The Transcript",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 5
+          },
+          {
+            "name": "Value Investors Insight",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "Apollo Daily Spark (Torsten Slok)",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 38
+          },
+          {
+            "name": "Bloomberg",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 69
+          },
+          {
+            "name": "Bloomberg (subscription notices)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": true,
+            "email_count": 6
+          },
+          {
+            "name": "Howard Marks memos (Brookfield)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Morning Brew",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 8
+          },
+          {
+            "name": "Oaktree Insights",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "WSJ Newsletters",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 19
+          }
+        ]
+      ],
+      [
+        "finance_weekly",
+        [
+          {
+            "name": "Stratechery",
+            "category": "finance_weekly",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          }
+        ]
+      ],
+      [
+        "consulting",
+        [
+          {
+            "name": "BCG",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "McKinsey",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 21
+          }
+        ]
+      ],
+      [
+        "broad_curious",
+        [
+          {
+            "name": "The Atlantic",
+            "category": "broad_curious",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 21
+          }
+        ]
+      ],
+      [
+        "journals",
+        [
+          {
+            "name": "NEJM",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "NEJM Weekend Briefing",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          }
+        ]
+      ]
+    ]
+  },
+  "selection_quality": {
+    "total_selected": 14,
+    "articles_per_day": [
+      3,
+      3,
+      3,
+      2,
+      3
+    ],
+    "avg_articles_per_day": 2.8,
+    "verified_pass": 16,
+    "verified_fail": 35,
+    "fail_reasons": [
+      "The article is thin on substance \u2014 it's a brief summit recap of CEO talking points with little analytical depth, no new financial data, and no structural insight beyond what was already announced on November 4th; it doesn't meet the depth standard for Slot 2 and would not satisfy this reader's strong preference for analytical rigor over executive PR.",
+      "The article is essentially a listicle of states opting into a grace period with minimal analytical depth \u2014 it catalogues decisions without examining the investment implications for managed care or hospital stocks, and Becker's Hospital Review is not a priority Finance/Markets source.",
+      "This is a Slot 3 Tech/AI article \u2014 a Stratechery weekly newsletter roundup covering agentic commerce, AWS AI infrastructure, and geopolitical chip dynamics \u2014 with no meaningful Finance/Macro content that would justify placement in Slot 2.",
+      "The article has reasonable substance but belongs to Slot 1 (Healthcare/Biopharma) as a hospital sector credit outlook piece, not a finance/macro article \u2014 and it lacks the structural investing depth, ticker specificity, or analytical edge the reader profile demands for Slot 2.",
+      "The article is a thin tracker/listicle of contract disputes with minimal analytical depth \u2014 it catalogues names, dates, and plan types but offers no structural insight into MLR dynamics, rate negotiation leverage, or investment implications that would satisfy the reader's strong preference for analytical depth and investment-relevant insights.",
+      "This is a Stratechery weekly digest roundup covering agentic commerce, AWS infrastructure, and China geopolitics \u2014 it has no relevance to the Healthcare/Biotech slot and belongs to Tech/AI.",
+      "The article is thin corporate PR coverage of a CEO speaking at a conference, offering surface-level platitudes ('big bold moves') with no new structural detail, financial analysis, or investment-actionable information beyond what was already announced on November 4.",
+      "While the article is substantive and covers a real near-term FDA catalyst (Compass Pathways COMP360 NDA), it focuses heavily on systemic infrastructure and reimbursement challenges post-approval rather than actionable investment signals, and the topic (psychedelic therapy payer dynamics) skews toward niche therapeutics and policy narrative \u2014 patterns the reader profile explicitly flags as avoid, with weak relevance to the reader's strong preferences for data infrastructure, AI/biology intersection, and deep business diligence.",
+      "The article is a McKinsey consulting framework piece on pharma operations strategy \u2014 substantive and well-sourced with survey data, but it belongs in Slot 4 (Wildcard/Consulting Insights) rather than Slot 1 (Healthcare/Biopharma), which requires FDA decisions, clinical trial data, M&A, or pipeline news with near-term investment implications.",
+      "Despite a creative healthcare adjacency argument in the shortlist, this article is fundamentally a retail/consumer earnings analysis of Dollar General and does not belong in the Healthcare/Biotech slot \u2014 and the actual article text is a stub with minimal substance beyond the introduction."
+    ],
+    "extraction_tiers": {
+      "trafilatura": 18,
+      "jina": 22,
+      "tavily": 7,
+      "snippet_fallback": 4
+    }
+  },
+  "feedback": {
+    "total_ratings": 0,
+    "score_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "avg_score": null,
+    "prior_week_avg": null,
+    "score_trend": "no data",
+    "new_taste_exemplars": 0
+  },
+  "always_read": {
+    "delivered": {
+      "MBI": 5,
+      "The Transcript": 5,
+      "Scuttleblurb": 5,
+      "Value Investors Insight": 5,
+      "A Letter a Day": 5
+    },
+    "missing": []
+  },
+  "url_validation": {
+    "days_logged": 6,
+    "checked_slots": 394,
+    "total_broken": 3,
+    "surfaces": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 1,
+      "always_read_dropped": 0,
+      "substack_dropped": 1
+    },
+    "top_warned_sources": [
+      [
+        "Stratechery",
+        1
+      ],
+      [
+        "Hacker News",
+        1
+      ],
+      [
+        "Unknown",
+        1
+      ]
+    ],
+    "dropped_items": [
+      {
+        "surface": "triage",
+        "source": "Hacker News",
+        "headline": "Website where an animated cat generates your password",
+        "url": ""
+      },
+      {
+        "surface": "substack",
+        "source": "",
+        "headline": "",
+        "url": "https://email.mg-d0.substack.com/c/eJxskUuO3CAURVdTzLCAh8EeMMikt2HxebjpKgMBnErtPopLkXqQ8fvco3PtOcphRyp5w8Omx5aCUXIVwNeVeuSRSi4UXVXkVEQLgOBimCX5dpiC4V6sMwNFLWpNpUBJLfOCulWiDC66GIF4O3Av7WVCS5V6e1Sb9kyvXBKMAhvnQNBwvSrNhFCcvJl2zNjswLDZ8W2qQZBPsyAsC_DoNeCCoB0Hy2cZxQKBR1AkGcGE4oItDGYt-QSTgqC99175KBVwO8HX-MlE-X2T7NhpYFM_XR_W3ydfDpL6FhteLGa0E8nDfI5R-w1-3MTHTXw8n89pfGKs13ouI8Xk33LGq6I5bLvjSHknpWLeRrP-nvK-9bPWhr1jMKSebvPlOM6cxmvDbN0Dwzuunu7x718KRigGUpNmvlp5VRzYesk3yfa_gBdBP10oh03ZONvSE1PvZPxX-9mxXQXKVc1yIb-M-BMAAP__fDmwMQ"
+      }
+    ]
+  }
+}
