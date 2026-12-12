@@ -17215,5 +17215,95 @@
     "extraction_tier": "jina",
     "passed": false,
     "reason": "The article is a lightly edited conference session recap sponsored by PwC, offering surface-level practitioner quotes without the analytical depth, data, or structural insight the reader profile demands \u2014 it reads as promotional content dressed up as takeaways rather than genuine deep-dive analysis."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "source": "Artificial Analysis (via Hacker News)",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a Tech/AI benchmarking article about frontier LLM model comparisons and has no relevance to Healthcare/Biotech (Slot 1); it belongs in Slot 3."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "Veeva 3Q'26: The Unglamorous Choke Point",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is paywalled \u2014 the full analysis is behind a subscription gate, leaving only a brief teaser with surface-level earnings figures and no substantive content on competitive moat, AI risk/opportunity, or Salesforce migration dynamics."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "Everyone Wants to Control Their Own Destiny",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article is a substantive deep-dive on Broadcom's custom AI silicon strategy (XPUs) and the competitive dynamics with Nvidia \u2014 firmly a Tech/AI story with no meaningful healthcare or biopharma content."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "Warning Signs Flash Red for America's AI Bet",
+    "source": "WSJ (The 10-Point)",
+    "url": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51?mod=djem10point",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "This article clearly belongs to Tech/AI or Finance/Macro \u2014 it covers AI capex and credit market dynamics \u2014 not Healthcare/Biotech, which is the target slot."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "source": "Hacker News (impidev Substack)",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article is substantive but belongs to Tech/AI (Slot 3), not Healthcare/Biotech (Slot 1) \u2014 it investigates the TRACE Act's potential ban on open-source LLMs and Anthropic's alleged regulatory capture, with no meaningful healthcare or biopharma content."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "Six in 10 Hospitals Surveyed in 2025 Used AI for Billing or Claims Purposes",
+    "source": "KFF Health News",
+    "url": "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/VX9BJ94TCg6KW7VlN016dmVg7V1-ywc5YqL2WN7bK2_s5nR3bW7Y9pgv6lZ3nCW7ylt1Q5cLmdQW53Vkzd5qLL-pW4xVvGl12DGhsW4SRKt56NQDn7VlsShm4QHW6LW7hzQ0T1G16QJN7-7yTnMjk7fW89TGyV5GN65KW4gN6-D70PXvGW8wGxh08B9_34W4BxC8V97lbyWN6RcMcMS_-xDW1pGMW73V79hGW8dpm454G041FW1v-L_x3HZ_GCW8QlwWk4pBWywW26hsX74kXF6BW7g-27y5M3HzvW7pb76k7MB9fkW2srkjS3t3hdzW3nqqGK6nLYWGVTYz-B3Z_c6WN6TswX2qxtFwW2Zf_JR6wXfclW3sH4nc3skFf9W1G59Zd6z83ykW5snqLJ1K_022W5Tfczj3-g6hwW6gkVfC4hB5r6N7vTlRZyLZylW8n3CmZ7ygPsHW7nBX_X1yVV0mW5sl5f98-4MfSW1w7BYW2HDspvW7RGfXs8jnrXzW26_p9H2WQN5pVJtHXY5XctTBW4mdYGB40FJ18W4dGl6s1r0d4NW4vwDv35qkMPjW8l0yLy5yThqrW8P40H82nMj3Xf3rDVxn04",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "The article covers AI adoption in hospital revenue cycle management with quantitative data and meaningful implications for payer-provider dynamics and health IT competitive positioning, aligning well with the reader's strong interest in health technology, data infrastructure, and AI impact \u2014 though it sits better in the AI/health-tech intersection than pure biopharma."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "BioNTech's deal with founders' new startup falls apart",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "This is a Slot 1 (Healthcare/Biopharma) story about a specific corporate/pipeline development at BioNTech, not a Slot 2 Finance/Macro piece \u2014 and even for Slot 1, the content appears thin given the paywalled full article is unavailable and the summary lacks analytical depth on mRNA competitive dynamics."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "30 States Planning to Delay Medicaid Work Rules Enforcement",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicaid/3-states-planning-to-delay-medicaid-work-rules-enforcement/",
+    "extraction_tier": "tavily",
+    "passed": true,
+    "reason": "The article provides substantive, actionable detail on the 30-state Medicaid work requirement grace period opt-in, with direct near-term earnings implications for managed care and hospital stocks that fit Slot 2's healthcare-adjacent finance mandate."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "source": "Artificial Analysis (via Hacker News)",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a thin benchmark scorecard with bullet-point metrics and no analytical depth, strategic framing, or investment insight \u2014 it reads as a product announcement summary rather than the deep analysis the reader profile requires."
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "Everyone Wants to Control Their Own Destiny",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article delivers genuine analytical depth on the custom silicon vs. GPU structural shift, grounding Broadcom's AI revenue trajectory in specific XPU customer counts, architectural reasoning (sparse cores, KV cache), and a bottom-up site-counting methodology \u2014 exactly the kind of investment-relevant AI infrastructure insight the reader profile prizes."
   }
 ]

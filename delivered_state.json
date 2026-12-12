@@ -1,14 +1,6 @@
 {
   "delivered": [
     {
-      "id": "2e330f958ebef0bd",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "7e22b3bb93f4e353",
-      "date": "2026-11-27"
-    },
-    {
       "id": "e063dca887fa3639",
       "date": "2026-11-29"
     },
@@ -123,6 +115,14 @@
     {
       "id": "b29139f3c371f661",
       "date": "2026-12-11"
+    },
+    {
+      "id": "709d30c0db7bf58e",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "0de523e9669dc807",
+      "date": "2026-12-12"
     }
   ],
   "reader_pushed": {
@@ -435,6 +435,9 @@
     "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond": "2026-12-11",
     "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own": "2026-12-11",
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": "2026-12-11",
-    "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjg3MjEwMzEsImlhdCI6MTc5NjkyMTg2OSwiZXhwIjoxNzk5NTEzODY5LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.HWDNWXfEOJYiqSSRAQQ3VHWAzVsBNTGmasg7Bjb6AS8": "2026-12-11"
+    "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjg3MjEwMzEsImlhdCI6MTc5NjkyMTg2OSwiZXhwIjoxNzk5NTEzODY5LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.HWDNWXfEOJYiqSSRAQQ3VHWAzVsBNTGmasg7Bjb6AS8": "2026-12-11",
+    "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/VX9BJ94TCg6KW7VlN016dmVg7V1-ywc5YqL2WN7bK2_s5nR3bW7Y9pgv6lZ3nCW7ylt1Q5cLmdQW53Vkzd5qLL-pW4xVvGl12DGhsW4SRKt56NQDn7VlsShm4QHW6LW7hzQ0T1G16QJN7-7yTnMjk7fW89TGyV5GN65KW4gN6-D70PXvGW8wGxh08B9_34W4BxC8V97lbyWN6RcMcMS_-xDW1pGMW73V79hGW8dpm454G041FW1v-L_x3HZ_GCW8QlwWk4pBWywW26hsX74kXF6BW7g-27y5M3HzvW7pb76k7MB9fkW2srkjS3t3hdzW3nqqGK6nLYWGVTYz-B3Z_c6WN6TswX2qxtFwW2Zf_JR6wXfclW3sH4nc3skFf9W1G59Zd6z83ykW5snqLJ1K_022W5Tfczj3-g6hwW6gkVfC4hB5r6N7vTlRZyLZylW8n3CmZ7ygPsHW7nBX_X1yVV0mW5sl5f98-4MfSW1w7BYW2HDspvW7RGfXs8jnrXzW26_p9H2WQN5pVJtHXY5XctTBW4mdYGB40FJ18W4dGl6s1r0d4NW4vwDv35qkMPjW8l0yLy5yThqrW8P40H82nMj3Xf3rDVxn04": "2026-12-12",
+    "https://www.beckerspayer.com/payer/medicaid/3-states-planning-to-delay-medicaid-work-rules-enforcement/": "2026-12-12",
+    "https://mbideepdives.substack.com/p/the-case-against-my-own-portfolio?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjg4NzYwNDAsImlhdCI6MTc5NzAwNzA2OSwiZXhwIjoxNzk5NTk5MDY5LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.-8NA0jf7zBYgPlFgqNjtLf3MqKc4EBDuX08UZAR3ELU": "2026-12-12"
   }
 }

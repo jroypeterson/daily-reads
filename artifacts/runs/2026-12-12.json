@@ -1,0 +1,70 @@
+{
+  "run_date": "2026-12-12",
+  "generated_at": "2026-12-12T05:02:41Z",
+  "counts": {
+    "gmail_items": 129,
+    "tier2_items": 89,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "709d30c0db7bf58e",
+      "headline": "Six in 10 Hospitals Surveyed in 2025 Used AI for Billing or Claims Purposes",
+      "source": "KFF Health News",
+      "url": "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/VX9BJ94TCg6KW7VlN016dmVg7V1-ywc5YqL2WN7bK2_s5nR3bW7Y9pgv6lZ3nCW7ylt1Q5cLmdQW53Vkzd5qLL-pW4xVvGl12DGhsW4SRKt56NQDn7VlsShm4QHW6LW7hzQ0T1G16QJN7-7yTnMjk7fW89TGyV5GN65KW4gN6-D70PXvGW8wGxh08B9_34W4BxC8V97lbyWN6RcMcMS_-xDW1pGMW73V79hGW8dpm454G041FW1v-L_x3HZ_GCW8QlwWk4pBWywW26hsX74kXF6BW7g-27y5M3HzvW7pb76k7MB9fkW2srkjS3t3hdzW3nqqGK6nLYWGVTYz-B3Z_c6WN6TswX2qxtFwW2Zf_JR6wXfclW3sH4nc3skFf9W1G59Zd6z83ykW5snqLJ1K_022W5Tfczj3-g6hwW6gkVfC4hB5r6N7vTlRZyLZylW8n3CmZ7ygPsHW7nBX_X1yVV0mW5sl5f98-4MfSW1w7BYW2HDspvW7RGfXs8jnrXzW26_p9H2WQN5pVJtHXY5XctTBW4mdYGB40FJ18W4dGl6s1r0d4NW4vwDv35qkMPjW8l0yLy5yThqrW8P40H82nMj3Xf3rDVxn04",
+      "slot": 1,
+      "summary": "KFF Health News reports that 60% of hospitals surveyed in 2025 are using AI for billing and claims processing, marking a significant inflection in revenue cycle management adoption. The analysis raises dual concerns: whether AI is driving genuine administrative cost savings or enabling more aggressive claims optimization that inflates payer costs. The piece contextualizes this shift against upcoming 2027 payer-provider contract cycles, where AI-driven billing practices could reshape negotiation leverage.",
+      "why_it_matters": "AI penetration into hospital revenue cycle directly pressures managed care MLRs and benefits health IT vendors with RCM capabilities, making this a cross-cutting signal for long/short positioning across payers, hospital systems, and health software names.",
+      "signal_tags": [
+        "ticker_match:HCAT",
+        "ticker_match:PINC",
+        "health_technology_datasets",
+        "ai_impact",
+        "regulatory_affairs",
+        "actionability"
+      ],
+      "reading_time": "4 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "0de523e9669dc807",
+      "headline": "30 States Planning to Delay Medicaid Work Rules Enforcement",
+      "source": "Becker's Payer Issues",
+      "url": "https://www.beckerspayer.com/payer/medicaid/3-states-planning-to-delay-medicaid-work-rules-enforcement/",
+      "slot": 2,
+      "summary": "CMS offered states a six-month 'hold harmless' grace period through June 30, 2027 on enforcing Medicaid work requirements under HR 1, and approximately 30 states plus DC are opting in \u2014 delaying the disenrollment wave that managed care organizations and hospital systems had been modeling for early 2027. States like Nebraska and Indiana are bypassing the grace period, while 25 states and DC have also filed suit challenging the rules, and a Massachusetts federal judge has already struck down part of the medically frail exemption definition. The compressed and fragmented enforcement timeline materially shifts Medicaid revenue and membership assumptions across the coverage universe.",
+      "why_it_matters": "A six-month enforcement delay across ~30 states pushes out the Medicaid disenrollment headwind for managed care organizations (e.g., Centene, Molina, UnitedHealth) and safety-net hospitals, making this a direct positive earnings catalyst revision for 2027 Medicaid revenue estimates.",
+      "signal_tags": [
+        "regulatory_affairs",
+        "actionability",
+        "catalyst_proximity",
+        "forward_looking_perspective",
+        "payer_dynamics"
+      ],
+      "reading_time": "4 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "7368cd0a3fb55b2a",
+      "headline": "Everyone Wants to Control Their Own Destiny",
+      "source": "MBI Deep Dives",
+      "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+      "slot": 3,
+      "summary": "MBI Deep Dives dissects Broadcom's blowout AI semiconductor quarter \u2014 245% YoY AI revenue growth, XPU count scaling from 1 customer in FY24 to 5+ by FY28 \u2014 while Nvidia simultaneously disclosed material weaknesses and an ongoing board investigation. The piece uses Hock Tan's own words to explain why custom silicon (sparse cores, tailored KV cache memory) is architecturally superior to general-purpose GPUs for frontier model workloads, making the case that hyperscaler and lab dependence on Nvidia is structurally untenable. It frames the custom chip buildout as a 'control your own compute destiny' imperative that is accelerating, not plateauing.",
+      "why_it_matters": "The XPU adoption curve Broadcom is tracing \u2014 with all five frontier model builders on the roadmap by 2029 \u2014 is the clearest forward signal for how AI infrastructure capex will be allocated away from NVDA and toward custom silicon, with direct portfolio implications for anyone positioned in AI infrastructure names.",
+      "signal_tags": [
+        "high_priority_source",
+        "ai_impact",
+        "data_infrastructure",
+        "structural_market_insight",
+        "analytical_depth"
+      ],
+      "reading_time": "7 min",
+      "snippet_only": false
+    }
+  ]
+}
