@@ -1,0 +1,50 @@
+{
+  "run_date": "2026-12-13",
+  "generated_at": "2026-12-13T03:47:07Z",
+  "counts": {
+    "gmail_items": 130,
+    "tier2_items": 87,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "91eeeadabfae4165",
+      "headline": "Beam Therapeutics' CRISPR therapy for sickle cell disease posts strong results at ASH",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+      "slot": 1,
+      "summary": "Beam Therapeutics presented BEACON Phase 1/2 trial data at ASH showing its base-editing therapy risto-cel eliminated severe vaso-occlusive pain crises in all 49 treated sickle cell disease patients, with fetal hemoglobin levels sustained above 60% \u2014 a key efficacy threshold. The company plans to file a BLA with the FDA by year-end 2026, which would position risto-cel as the third approved gene therapy for sickle cell disease after Vertex/CRISPR Therapeutics' Casgevy and bluebird bio's Lyfgenia. Beam argues its base-editing approach offers manufacturing and dosing advantages that could differentiate it commercially despite entering a crowded market.",
+      "why_it_matters": "An imminent BLA filing backed by clean Phase 1/2 data creates a well-defined regulatory catalyst for BEAM shares, while the competitive differentiation narrative (manufacturing simplicity, administration profile) is the core due diligence question for sizing a position ahead of approval.",
+      "signal_tags": [
+        "ticker_match:BEAM",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "4 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "7368cd0a3fb55b2a",
+      "headline": "Everyone Wants to Control Their Own Destiny",
+      "source": "MBI Deep Dives",
+      "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+      "slot": 3,
+      "summary": "MBI Deep Dives uses Broadcom's blowout earnings (245% YoY AI revenue growth, ~60x expansion from FY23 to FY28) as a lens to examine how the five frontier AI labs are each designing custom XPUs with Broadcom, reducing dependence on Nvidia \u2014 whose own quarter was marred by delayed filings, material weaknesses, and export control reviews. The piece traces Broadcom's customer roadmap (Alphabet, Meta, Anthropic, OpenAI, and a speculated fifth), explains Hock Tan's methodology for guiding two years out via data center site tracking, and argues that vertical integration into custom silicon is now a defining competitive dynamic reshaping moats across the AI stack. It also reflects on the paradox of Broadcom's stock lagging the S&P 500 despite massive upward EPS revisions, as a broader lesson against short-term price targets.",
+      "why_it_matters": "For investors trying to map AI infrastructure choke points, this piece offers a concrete framework for understanding which suppliers (Broadcom vs. Nvidia) gain or lose as hyperscalers vertically integrate silicon \u2014 with direct portfolio implications for anyone with tech/AI exposure.",
+      "signal_tags": [
+        "analytical_depth",
+        "competitive_moat_analysis",
+        "AI_impact",
+        "data_infrastructure",
+        "long_form_investment_writing"
+      ],
+      "reading_time": "7 min",
+      "snippet_only": false
+    }
+  ]
+}

@@ -17305,5 +17305,95 @@
     "extraction_tier": "trafilatura",
     "passed": true,
     "reason": "The article delivers genuine analytical depth on the custom silicon vs. GPU structural shift, grounding Broadcom's AI revenue trajectory in specific XPU customer counts, architectural reasoning (sparse cores, KV cache), and a bottom-up site-counting methodology \u2014 exactly the kind of investment-relevant AI infrastructure insight the reader profile prizes."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Beam Therapeutics' CRISPR therapy for sickle cell disease posts strong results at ASH",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article provides substantive Phase 1/2 clinical trial data from ASH for Beam Therapeutics' risto-cel, with specific efficacy metrics (zero vaso-occlusive episodes in 49 patients, >60% fetal hemoglobin), a clear regulatory timeline (BLA filing by end of 2026), and competitive context versus approved rivals Casgevy and Lyfgenia \u2014 making it a genuine catalyst article for a coverage-universe ticker."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Credit Is Signaling an AI Capex Slowdown",
+    "source": "Apollo Daily Spark (Torsten Slok)",
+    "url": "https://www.apollo.com/insights-news",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The actual article content is extremely thin \u2014 the December 11 entry is only two sentences summarizing a chart-based observation about data center spreads, far below the depth required for Slot 2, and the shortlist summary substantially overstates the article's substance by attributing six converging signals and a macro thesis that do not appear in the retrieved text."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Veeva 3Q'26: The Unglamorous Choke Point",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantially paywalled \u2014 the actual published content visible is only a brief earnings summary intro paragraph plus a teaser, with the competitive dynamics, AI analysis, and key takeaways explicitly locked 'behind the paywall,' making it too thin to evaluate for substance or select for the digest."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "The abc conjecture [pdf] \u2014 OpenAI posts 12 preprints claiming abc, Schanuel, and Extended Riemann Hypothesis proofs",
+    "source": "Hacker News / OpenAI GitHub",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article content is essentially a GitHub repository file browser showing a PDF file \u2014 there is no substantive readable text, analysis, or depth, and it does not fit the Finance/Macro slot regardless of the story's potential interest."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Everyone Wants to Control Their Own Destiny",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "Despite strong analytical depth and reader-aligned style, this article is fundamentally a Tech/AI infrastructure piece about AI chip competitive dynamics (Broadcom vs. Nvidia, custom silicon/XPU trends) rather than a Finance/Macro piece \u2014 it belongs in Slot 3, not Slot 2."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a thin weekly roundup of press release summaries with no analytical depth, financial analysis, or investment-relevant insight \u2014 it reads as a news aggregator brief rather than substantive coverage, and belongs more to Slot 3 (Tech/AI in healthcare) than Slot 2 (Finance/Macro), but lacks the depth required for any slot given the reader's strong preference for analytical content."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Individual Market Enrollment Fell 21% in 2026 with More Declines Likely for 2027",
+    "source": "KFF Health News",
+    "url": "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWTrX0BD0hxW1x4g3x56j7CgVDyhz95YnY1CN6klYXj5nR3bW8wM7ks6lZ3lQW7zWLZz7ky_zqW1YGYtL87-yJ0W7nZF3s3kktP5W22ZVK-7YcBJkVw0f2087V-6bW8ZGD2R6wFFGNVl6g6C1N5CbdW5GJffX1qWfcnW1RKVHT1CZvchW8dyCGT1hSX_tW3FpmSt1vQQ5fW1KgPTC7hgCpQW2Dg_C925LKM0W5dGlmv5H0T9GW9khbh-6cm1RMW7RH5YH8P4YbNW10QPxt1Djz1TW5wx1cc2n0R42W1dMDp_2cjNcwW29pzn61ylglqW5hjxK58Hnb3cW8N12LX6s-jwjN1_VX8fHxW1cN7t8DqLN6sRkW2YxBsQ5KtkBLW44KlJZ3x4c-zW1hMbJW2PtjSnW7w3Vly4gxQhVW5Q9l6Q86n3tMVNqjcn1qJDlYV3xjpD8_Kb95N4x33pqk8QNkW2xfXRw7lsBHNW13j0vZ8cx12SW70TGdb1MbrBxN8CQcykbJMCFW8sdh4J2lmSw8W5kdVcn8C4ClDW8xMmtL2DxGywW8-frFL6w2tq1N3trSwL4kzH5W6n-RRp6_kyCRW46_Rl51BS2M8W6v946N7vtR73f34txLz04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is thin \u2014 essentially a data release summary with three paragraphs of high-level enrollment figures and policy commentary, lacking the analytical depth on payer financials, sector positioning, or investment implications that the reader profile demands."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Apple, Apps, and AI (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaJmRjHedDWN-fVy3vedrmhfHtGtq_g_-40LmPqiYU0.Op0BH52OfBFdfvEBSYjT6Q",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a weekly newsletter index/roundup from Stratechery \u2014 it lists article titles and brief teaser blurbs but contains no substantive analysis itself, making it too thin for any digest slot despite the strong underlying topic (Apple/AI platform dynamics) fitting Slot 3."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "The abc conjecture [pdf] \u2014 OpenAI posts 12 preprints claiming abc, Schanuel, and Extended Riemann Hypothesis proofs",
+    "source": "Hacker News / OpenAI GitHub",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article content is essentially an empty GitHub repository file viewer for a PDF \u2014 there is no readable text, analysis, or substance to evaluate beyond the filename and file size, making it impossible to assess depth or accuracy of the claims."
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Everyone Wants to Control Their Own Destiny",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/everyone-wants-to-control-their-own",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article delivers substantive, practitioner-level analysis of Broadcom's AI chip trajectory and the structural trend of hyperscalers internalizing custom silicon design, directly matching Slot 3 and the reader's strong preferences for competitive moat analysis, data infrastructure, and investment-relevant analytical depth."
   }
 ]
