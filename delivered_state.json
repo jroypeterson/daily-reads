@@ -1,14 +1,6 @@
 {
   "delivered": [
     {
-      "id": "e063dca887fa3639",
-      "date": "2026-11-29"
-    },
-    {
-      "id": "ef8d0c02ec9e671c",
-      "date": "2026-11-29"
-    },
-    {
       "id": "a3d9c379d7e8b853",
       "date": "2026-12-01"
     },
@@ -127,6 +119,14 @@
     {
       "id": "91eeeadabfae4165",
       "date": "2026-12-13"
+    },
+    {
+      "id": "7e2fcf3bae6d10ac",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "468a60be38f0d3cf",
+      "date": "2026-12-14"
     }
   ],
   "reader_pushed": {
@@ -443,6 +443,8 @@
     "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/VX9BJ94TCg6KW7VlN016dmVg7V1-ywc5YqL2WN7bK2_s5nR3bW7Y9pgv6lZ3nCW7ylt1Q5cLmdQW53Vkzd5qLL-pW4xVvGl12DGhsW4SRKt56NQDn7VlsShm4QHW6LW7hzQ0T1G16QJN7-7yTnMjk7fW89TGyV5GN65KW4gN6-D70PXvGW8wGxh08B9_34W4BxC8V97lbyWN6RcMcMS_-xDW1pGMW73V79hGW8dpm454G041FW1v-L_x3HZ_GCW8QlwWk4pBWywW26hsX74kXF6BW7g-27y5M3HzvW7pb76k7MB9fkW2srkjS3t3hdzW3nqqGK6nLYWGVTYz-B3Z_c6WN6TswX2qxtFwW2Zf_JR6wXfclW3sH4nc3skFf9W1G59Zd6z83ykW5snqLJ1K_022W5Tfczj3-g6hwW6gkVfC4hB5r6N7vTlRZyLZylW8n3CmZ7ygPsHW7nBX_X1yVV0mW5sl5f98-4MfSW1w7BYW2HDspvW7RGfXs8jnrXzW26_p9H2WQN5pVJtHXY5XctTBW4mdYGB40FJ18W4dGl6s1r0d4NW4vwDv35qkMPjW8l0yLy5yThqrW8P40H82nMj3Xf3rDVxn04": "2026-12-12",
     "https://www.beckerspayer.com/payer/medicaid/3-states-planning-to-delay-medicaid-work-rules-enforcement/": "2026-12-12",
     "https://mbideepdives.substack.com/p/the-case-against-my-own-portfolio?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjg4NzYwNDAsImlhdCI6MTc5NzAwNzA2OSwiZXhwIjoxNzk5NTk5MDY5LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.-8NA0jf7zBYgPlFgqNjtLf3MqKc4EBDuX08UZAR3ELU": "2026-12-12",
-    "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/": "2026-12-13"
+    "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/": "2026-12-13",
+    "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVW1Xp1ThQCsW4C2mW77J7CGYW8pQGPD5Ygp_XN3kz7DR5nR3bW7Y9pgv6lZ3ksN1klxHZN7zksW6BFWdg357K8TW7prdVX6qJvTWW8ZlXkP3MV8qlW2_SfBF1YGNqTW1Ff_tB82Cyb5N13M4HkD_LstW42jZ-s1xyBlwW23VJmx1vTPZzW1Pw1JH2R8zNCW5zly8l266cRBW2896D94Zc4H7VyRdqD6xGVqDVL7ZRt8h6w-7W5WfY1f333656W4RNLSG1jMplTW8K049r8N76l1W87MPtt3Fs-VjW2y0pJ429Y58WW3knl3M2JdL7KVDtFzk4TxN23W5dsD-c4XvySZW45Zm5b6KpxYjN5SHBptBMTg5W4bympX53FwVhN2wBjPxkZfBGW5G2cVG1jvZ8jW33YBTG2JtwKwN74N9Q1_gc1qW4J8_F96KD1jtW9j3tCy6HLxJHW4ZdpxC3bmQT8W8Bv_Nf1Nptr9W5dMw41190kD_V8k1rx2J6cTkW1VVFVw63b72VW3tcx-S4LN4snW5dRhjT8M0WJZW7gB-VL1Yj1XFW4_lkZk36CL7wW2Gp7gL6MSXP-W3zYwf865XL-gd4b7VP04": "2026-12-14",
+    "https://email.mckinsey.com/T/v71000001a26b07e8b0a1d467369ff04b84/429f1181a35f4c3a0000021ef3a0bcc2/429f1181-a35f-4c3a-9a32-0f85099d6310": "2026-12-14"
   }
 }

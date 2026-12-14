@@ -17395,5 +17395,95 @@
     "extraction_tier": "jina",
     "passed": true,
     "reason": "The article delivers substantive, practitioner-level analysis of Broadcom's AI chip trajectory and the structural trend of hyperscalers internalizing custom silicon design, directly matching Slot 3 and the reader's strong preferences for competitive moat analysis, data infrastructure, and investment-relevant analytical depth."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Veeva 3Q'26: The Unglamorous Choke Point",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The substantive analysis is entirely behind a paywall \u2014 the visible content is only a brief earnings snapshot (beat, margin ATH, raised guide) with no actual depth on competitive dynamics, AI risk/opportunity, or moat analysis, making it too thin to evaluate or recommend."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Lilly's retatrutide tops Zepbound in head-to-head trial",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVW1Xp1ThQCsW4C2mW77J7CGYW8pQGPD5Ygp_XN3kz7DR5nR3bW7Y9pgv6lZ3ksN1klxHZN7zksW6BFWdg357K8TW7prdVX6qJvTWW8ZlXkP3MV8qlW2_SfBF1YGNqTW1Ff_tB82Cyb5N13M4HkD_LstW42jZ-s1xyBlwW23VJmx1vTPZzW1Pw1JH2R8zNCW5zly8l266cRBW2896D94Zc4H7VyRdqD6xGVqDVL7ZRt8h6w-7W5WfY1f333656W4RNLSG1jMplTW8K049r8N76l1W87MPtt3Fs-VjW2y0pJ429Y58WW3knl3M2JdL7KVDtFzk4TxN23W5dsD-c4XvySZW45Zm5b6KpxYjN5SHBptBMTg5W4bympX53FwVhN2wBjPxkZfBGW5G2cVG1jvZ8jW33YBTG2JtwKwN74N9Q1_gc1qW4J8_F96KD1jtW9j3tCy6HLxJHW4ZdpxC3bmQT8W8Bv_Nf1Nptr9W5dMw41190kD_V8k1rx2J6cTkW1VVFVw63b72VW3tcx-S4LN4snW5dRhjT8M0WJZW7gB-VL1Yj1XFW4_lkZk36CL7wW2Gp7gL6MSXP-W3zYwf865XL-gd4b7VP04",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article reports substantive Phase 3 head-to-head trial data showing retatrutide achieved 28.9% weight loss vs 23.5% for tirzepatide (Zepbound) over 80 weeks, a landmark clinical result with direct competitive and investment implications for LLY and NVO in the GLP-1 obesity space."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a thin weekly news roundup of press release summaries with no analytical depth, macro implications, or investment-grade insight \u2014 it lacks the structural analysis and actionability required for Slot 2 Finance/Macro, and the DGX ticker mention is incidental rather than substantive."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Individual Market Enrollment Fell 21% in 2026 with More Declines Likely for 2027",
+    "source": "KFF Health News",
+    "url": "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWTrX0BD0hxW1x4g3x56j7CgVDyhz95YnY1CN6klYXj5nR3bW8wM7ks6lZ3lQW7zWLZz7ky_zqW1YGYtL87-yJ0W7nZF3s3kktP5W22ZVK-7YcBJkVw0f2087V-6bW8ZGD2R6wFFGNVl6g6C1N5CbdW5GJffX1qWfcnW1RKVHT1CZvchW8dyCGT1hSX_tW3FpmSt1vQQ5fW1KgPTC7hgCpQW2Dg_C925LKM0W5dGlmv5H0T9GW9khbh-6cm1RMW7RH5YH8P4YbNW10QPxt1Djz1TW5wx1cc2n0R42W1dMDp_2cjNcwW29pzn61ylglqW5hjxK58Hnb3cW8N12LX6s-jwjN1_VX8fHxW1cN7t8DqLN6sRkW2YxBsQ5KtkBLW44KlJZ3x4c-zW1hMbJW2PtjSnW7w3Vly4gxQhVW5Q9l6Q86n3tMVNqjcn1qJDlYV3xjpD8_Kb95N4x33pqk8QNkW2xfXRw7lsBHNW13j0vZ8cx12SW70TGdb1MbrBxN8CQcykbJMCFW8sdh4J2lmSw8W5kdVcn8C4ClDW8xMmtL2DxGywW8-frFL6w2tq1N3trSwL4kzH5W6n-RRp6_kyCRW46_Rl51BS2M8W6v946N7vtR73f34txLz04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is thin \u2014 essentially a data release summary with three paragraphs of content \u2014 and while the payer dynamic angle is real, it lacks the analytical depth, investment framework, or structural market insight the reader profile strongly demands."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "How AI Could Reshape IVF Treatments",
+    "source": "STAT News",
+    "url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/VX5qlH8DXrknW5hf4h77tk0vlW1TDTHt5YnjgmN7dHCvl3qgz0W7lCdLW6lZ3pdW1CXlzR5wBc-jW91G-XM40Jw4GW2Fb2rs3qyvJlW41Jktk3Nx4pmN1y7GqPDbMmSW88XWXj96qQlTW3yCGwB8y55vjW8Bxr1P3VSWHxW5nS7Qs6mclnHW66lBL17JJ_tFV9cG0L30QGG8W56qNPR5vRTGZW1kv4tH8K3KS7W5M5HZ396f7_XW7NPTgl7msM9bW6t_Pqg8YmxqpW62QM2R6Lvn4YVpMhRh4tXYPDW78jVCv6dCZktW8trYn110vPpFW4DZlHm6WGS4cVlNLXS6XgRRsVqBvhx6r1cCcMN2JzRTBVY2f3jJ1m204",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is fully paywalled \u2014 the actual content is inaccessible and only a STAT+ subscription paywall page was retrieved, providing zero substantive information about AI and IVF."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "The Ideas That Shaped the CTO and CIO Agenda in 2026",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a26b07e8b0a1d467369ff04b84/429f1181a35f4c3a0000021ef3a0bcc2/429f1181-a35f-4c3a-9a32-0f85099d6310",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "This is a McKinsey retrospective on CTO/CIO priorities that fits Slot 3 (Tech/AI) better than Slot 2 (Finance/Macro), and while the topic aligns with the reader's strong interest in data infrastructure and AI impact, the full article is paywalled with no substantive content available to verify depth beyond the generic-sounding headline \u2014 'ideas that shaped the agenda' is a classic thin listicle format from consulting firms."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Heart Attack and Stroke Risk Can Be Detected Up to 30 Years in Advance",
+    "source": "Nautilus",
+    "url": "https://nautil.us/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-1287575/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a science popularization piece from Nautilus about cardiovascular biomarker research \u2014 it has no Finance/Macro content and belongs to Slot 4 (Wildcard) at best, but lacks sufficient investment depth or analytical edge to pass the 'would I forward this?' test for a reader with strong preferences for analytical depth and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Weekly Rundown: ChatGPT integrates with Quest Diagnostics, Labcorp; Atlantic Health cuts call wait times in half with Hyro's AI",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/health-tech/weekly-rundown-zocdoc-integrates-chatgpt-healthcare-bookings-atlantic-health-hyro-share",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a thin weekly roundup of press release summaries with no analytical depth, structural insight, or investment-relevant analysis \u2014 it reads as a news aggregation bulletin rather than substantive coverage of AI adoption in healthcare."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "The Ideas That Shaped the CTO and CIO Agenda in 2026",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a26b07e8b0a1d467369ff04b84/429f1181a35f4c3a0000021ef3a0bcc2/429f1181-a35f-4c3a-9a32-0f85099d6310",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey is a high-priority consulting source, the topic aligns strongly with the reader's documented preferences for data infrastructure and AI impact, and a year-end CTO/CIO agenda synthesis from this source is likely to offer structural enterprise tech insight relevant to 2027 investment positioning."
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Heart Attack and Stroke Risk Can Be Detected Up to 30 Years in Advance",
+    "source": "Nautilus",
+    "url": "https://nautil.us/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-1287575/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a readable but surface-level science popularization piece \u2014 it summarizes a single study and an AHA calculator without analytical depth, investment framing, or the 'would I forward this?' quality the wildcard slot demands given the reader's strong preference for analytical depth and investment-relevant insights."
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "run_date": "2026-12-14",
+  "generated_at": "2026-12-14T03:12:36Z",
+  "counts": {
+    "gmail_items": 128,
+    "tier2_items": 76,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "7e2fcf3bae6d10ac",
+      "headline": "Lilly's retatrutide tops Zepbound in head-to-head trial",
+      "source": "BioSpace",
+      "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VVW1Xp1ThQCsW4C2mW77J7CGYW8pQGPD5Ygp_XN3kz7DR5nR3bW7Y9pgv6lZ3ksN1klxHZN7zksW6BFWdg357K8TW7prdVX6qJvTWW8ZlXkP3MV8qlW2_SfBF1YGNqTW1Ff_tB82Cyb5N13M4HkD_LstW42jZ-s1xyBlwW23VJmx1vTPZzW1Pw1JH2R8zNCW5zly8l266cRBW2896D94Zc4H7VyRdqD6xGVqDVL7ZRt8h6w-7W5WfY1f333656W4RNLSG1jMplTW8K049r8N76l1W87MPtt3Fs-VjW2y0pJ429Y58WW3knl3M2JdL7KVDtFzk4TxN23W5dsD-c4XvySZW45Zm5b6KpxYjN5SHBptBMTg5W4bympX53FwVhN2wBjPxkZfBGW5G2cVG1jvZ8jW33YBTG2JtwKwN74N9Q1_gc1qW4J8_F96KD1jtW9j3tCy6HLxJHW4ZdpxC3bmQT8W8Bv_Nf1Nptr9W5dMw41190kD_V8k1rx2J6cTkW1VVFVw63b72VW3tcx-S4LN4snW5dRhjT8M0WJZW7gB-VL1Yj1XFW4_lkZk36CL7wW2Gp7gL6MSXP-W3zYwf865XL-gd4b7VP04",
+      "slot": 1,
+      "summary": "Eli Lilly's retatrutide, a next-generation triple agonist (GIP/GLP-1/glucagon), beat Zepbound (tirzepatide) in a late-stage head-to-head trial, delivering 28.9% average weight loss versus 23.5% over 80 weeks in non-diabetic patients. The newsletter also covers AbbVie and Genmab delaying their Epkinly first-line lymphoma filing after the FDA requested a data re-read, and Denali Therapeutics planning a 2027 filing for its Sanfilippo syndrome enzyme replacement therapy following a positive pivotal readout. Lilly's CEO simultaneously framed the company's $91B revenue as a new baseline, with 2028 projections reaching $118B driven by obesity, Alzheimer's, and oncology.",
+      "why_it_matters": "A head-to-head efficacy win for retatrutide over the already-dominant Zepbound reshapes the obesity drug competitive landscape and has direct near-term implications for LLY's pipeline valuation, NVO's Wegovy market share outlook, and downstream plays in obesity devices and diagnostics.",
+      "signal_tags": [
+        "catalyst_proximity",
+        "clinical_trial_data",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "468a60be38f0d3cf",
+      "headline": "The Ideas That Shaped the CTO and CIO Agenda in 2026",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a26b07e8b0a1d467369ff04b84/429f1181a35f4c3a0000021ef3a0bcc2/429f1181-a35f-4c3a-9a32-0f85099d6310",
+      "slot": 3,
+      "summary": "McKinsey's annual retrospective synthesizes the key ideas that shaped CTO and CIO decision-making in 2026, with a focus on AI adoption patterns, data infrastructure investments, and enterprise technology priorities. The piece draws on McKinsey's consulting work across industries to identify structural shifts in how large organizations are allocating technology budgets. It serves as a forward-looking framework for understanding which enterprise tech categories are positioned for sustained investment in 2027.",
+      "why_it_matters": "For investors tracking enterprise software and health-tech, understanding which CTO/CIO priorities dominated 2026 \u2014 particularly AI and data infrastructure \u2014 helps identify categories likely to see durable budget allocation and competitive differentiation heading into 2027.",
+      "signal_tags": [
+        "high_priority_source",
+        "data_infrastructure",
+        "AI_impact",
+        "structural_market_insight",
+        "analytical_depth"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": true
+    }
+  ]
+}
