@@ -1,0 +1,50 @@
+{
+  "run_date": "2026-12-15",
+  "generated_at": "2026-12-15T09:22:17Z",
+  "counts": {
+    "gmail_items": 132,
+    "tier2_items": 90,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "09a27adad8be2d7b",
+      "headline": "UnitedHealth beats Justice Department in long-running Medicare Advantage fraud case",
+      "source": "Becker's Hospital Review",
+      "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/unitedhealth-beats-justice-department-in-long-running-medicare-advantage-fraud-case/",
+      "slot": 1,
+      "summary": "A federal judge dismissed with prejudice a 15-year DOJ lawsuit alleging UnitedHealth Group retained over $2 billion in Medicare Advantage overpayments, delivering a significant legal victory for UNH. The ruling sets a favorable precedent for managed care companies using risk adjustment coding models and reduces a major tail-risk liability. The decision arrives amid heightened political scrutiny of Medicare Advantage profitability and ongoing Congressional debate over MA payment reform.",
+      "why_it_matters": "This ruling reduces legal and regulatory tail risk for UNH and sector peers (HUM, CVS/Aetna, CI) at a critical moment, potentially reshaping how aggressively MA payers pursue risk adjustment coding going forward.",
+      "signal_tags": [
+        "ticker_match:UNH",
+        "regulatory_affairs",
+        "actionability",
+        "novelty"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "674f939a53f18fae",
+      "headline": "Insurers' 2026 formula: shed risk, cut staff, restore margins",
+      "source": "Becker's Payer Issues",
+      "url": "https://www.beckerspayer.com/payer/insurers-2026-formula-shed-risk-cut-staff-restore-margins/",
+      "slot": 2,
+      "summary": "The largest publicly traded health insurers responded to 2024-2025 margin compression by exiting unprofitable Medicare Advantage markets, shrinking membership, cutting headcount, and tightening benefit designs to restore MLRs. The piece synthesizes the common playbook across UNH, Humana, CVS/Aetna, and Cigna, noting that most emerge from 2026 financially stronger but structurally smaller. This sets up an important read-through for 2027 benefit year repricing dynamics across the managed care ecosystem.",
+      "why_it_matters": "Understanding the sector-wide MA retreat and margin restoration strategy is directly actionable for investors with exposure to managed care, hospital systems, PBMs, or specialty pharmacy heading into 2027.",
+      "signal_tags": [
+        "ticker_match:UNH",
+        "structural_market_insight",
+        "actionability",
+        "novelty",
+        "subsector:Mgd Care"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": true
+    }
+  ]
+}

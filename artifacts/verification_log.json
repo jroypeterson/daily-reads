@@ -17485,5 +17485,95 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "The article is a readable but surface-level science popularization piece \u2014 it summarizes a single study and an AHA calculator without analytical depth, investment framing, or the 'would I forward this?' quality the wildcard slot demands given the reader's strong preference for analytical depth and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Lilly's GLP-1 pill wins another FDA approval",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article text was truncated and lacks substantive content beyond the headline and navigation chrome \u2014 there is no actual reportable depth to evaluate, making it too thin to include despite the strong headline catalyst."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "DeepSeek-v4.1-Flash-1214",
+    "source": "Hacker News / DeepSeek",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a DeepSeek AI model changelog/release notes article that belongs to the Tech/AI slot at best, and has zero relevance to Healthcare/Biotech (Slot 1)."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "A basic accounting concept could upend 2027: How depreciation threatens AI earnings",
+    "source": "Bloomberg Opinion",
+    "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-15/2027-forecasts-a-basic-accounting-concept-could-upend-ai",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This article belongs to the Tech/AI or Finance/Macro slot, not Healthcare/Biotech \u2014 it covers depreciation accounting risks for hyperscalers and AI infrastructure investors broadly, with no meaningful healthcare or biopharma angle."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Veeva 3Q'26: The Unglamorous Choke Point",
+    "source": "MBI Deep Dives (Substack)",
+    "url": "https://mbideepdives.substack.com/p/veeva-3q26-the-unglamorous-choke",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantively paywalled \u2014 the actual analytical content on competitive dynamics and AI risk/opportunity is behind a paywall, leaving only a brief earnings summary (revenue beat, margin ATH, raised guide) with no meaningful depth accessible for evaluation or reader use."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "ASH '26: Carvykti's edge, Disc's second act and a Jakafi successor",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/ash-2026-results-gilead-disc-incyte-myeloma-myelofibrosis/877171/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article's full text was not successfully retrieved \u2014 the page content is dominated by newsletter signup prompts, cookie consent UI, and navigation chrome with the actual article body truncated, leaving no substantive content to evaluate beyond the headline and shortlist summary."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "UnitedHealth beats Justice Department in long-running Medicare Advantage fraud case",
+    "source": "Becker's Hospital Review",
+    "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/unitedhealth-beats-justice-department-in-long-running-medicare-advantage-fraud-case/",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "The article covers a major, precedent-setting legal ruling directly affecting UNH and the broader Medicare Advantage sector, with clear investment implications for multiple tickers under congressional and regulatory scrutiny."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Notes from TransDigm's Operations Day",
+    "source": "MBI Deep Dives (Substack)",
+    "url": "https://mbideepdives.substack.com/p/notes-from-transdigms-operations",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is paywalled \u2014 the full content is locked behind a subscription, leaving only a brief intro that confirms substance exists but makes it inaccessible to the reader."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "Insurers' 2026 formula: shed risk, cut staff, restore margins",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/insurers-2026-formula-shed-risk-cut-staff-restore-margins/",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "Substantive structural synthesis of managed care margin dynamics across UNH, Humana, CVS/Aetna, and Cigna with direct investment implications for 2027 repricing \u2014 fits Slot 2's healthcare-adjacent finance priority."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "DeepSeek-v4.1-Flash-1214",
+    "source": "Hacker News / DeepSeek",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a Chinese-language technical changelog for DeepSeek model updates \u2014 it has factual depth as a release log but lacks analytical commentary, investment framing, or the structural insight the reader profile demands; it is also dated 2026, raising authenticity concerns."
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "A basic accounting concept could upend 2027: How depreciation threatens AI earnings",
+    "source": "Bloomberg Opinion",
+    "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-15/2027-forecasts-a-basic-accounting-concept-could-upend-ai",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article content is effectively inaccessible \u2014 the full text is truncated to Bloomberg navigation/menu boilerplate with no substantive body, so depth and accuracy cannot be verified, and it is likely paywalled Bloomberg Opinion content which matches the 'paywalled content' avoid pattern."
   }
 ]
