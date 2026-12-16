@@ -1,6 +1,6 @@
 {
   "run_date": "2026-12-16",
-  "generated_at": "2026-12-16T05:41:23Z",
+  "generated_at": "2026-12-16T20:51:20Z",
   "triage_queue": [
     {
       "candidate_id": "1795fae88e14db6a",
@@ -147,20 +147,20 @@
       "triage_score": 13
     },
     {
-      "candidate_id": "1cfa95debc62cef9",
+      "candidate_id": "649591921317c11a",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Researcher releases iOS zero-day after no response from Apple",
-      "snippet": "Researcher releases iOS zero-day after no response from Apple",
-      "primary_url": "https://github.com/lostfnm/hotd0g",
+      "headline": "AI attack tools are making margin calls on tech debt",
+      "snippet": "AI attack tools are making margin calls on tech debt",
+      "primary_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "urls": [
-        "https://github.com/lostfnm/hotd0g"
+        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 1964,
+      "score": 480,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -168,10 +168,11 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:1964",
+        "hn_score:480",
         "category:tech_ai",
-        "ticker:DAY",
-        "ticker:AAPL"
+        "ticker:ARE",
+        "ticker:TECH",
+        "subsector:Tools"
       ],
       "triage_score": 7
     },
@@ -207,6 +208,42 @@
         "ticker:HR",
         "ticker:PFE",
         "ticker:RYTM",
+        "subsector:HIT"
+      ],
+      "triage_score": 15
+    },
+    {
+      "candidate_id": "bc049f84636c5ad3",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "BioSpace",
+      "headline": "FDA rebuffs Praxis epilepsy drug, investors eye tremor decision",
+      "snippet": "Plus, Novartis stock up even after brutal year \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "primary_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxLH5nR3bW8wM7ks6lZ3pxW6KqP316V0BLrW1YVfs664TSsCW7Qc2151dx2JvW69Bzld5qQ5sgW5NbVlF7jgyKFW8SrXXB2KHBq1N8vXYXzl0RXnW8X6SW04NdjV9W5cPm6X3FB71-W93MMS56nF-z8N3GKxb0s8TVFW4K3RmR2NvMSSW6gjxR34Zmv8MW2sNDl74sxj83W48bKvD8zGT_DW4yWW459jzSCKW4-7mGH4G-9ZQW1YLFhD821sKmW6ct6sZ8CBvDVW6bfTnz4l6z4xW806XGw27qC8nMyW0DtwNpv9W6YYmXm8YwRQzW3tQbgb7y9LZNW557y5P3H2vmfN5RdKZcRsZVvN7gdjJNf2fxWMszs8p9ZF_HW5HV8qY4M6XSTW7p5H_z4Z3VNrW1sDz1q4Pl9YvW8_ly8W2JXTl6VzVkKG8gG2-kW5bpk271_l4q7N4DP-r_DzfVGW16D9C-1qpqFBW2M_lZK3zMt_bVn8ZwN7N4dbgW9fGhdn1B3k_vW1Zxb0151zqbWW6z0nvT4539pSW7PLTpC39W9PkW703lCz28b8J3W2bhX-31Y93RBf1TMH4s04",
+      "urls": [
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxLH5nR3bW8wM7ks6lZ3pxW6KqP316V0BLrW1YVfs664TSsCW7Qc2151dx2JvW69Bzld5qQ5sgW5NbVlF7jgyKFW8SrXXB2KHBq1N8vXYXzl0RXnW8X6SW04NdjV9W5cPm6X3FB71-W93MMS56nF-z8N3GKxb0s8TVFW4K3RmR2NvMSSW6gjxR34Zmv8MW2sNDl74sxj83W48bKvD8zGT_DW4yWW459jzSCKW4-7mGH4G-9ZQW1YLFhD821sKmW6ct6sZ8CBvDVW6bfTnz4l6z4xW806XGw27qC8nMyW0DtwNpv9W6YYmXm8YwRQzW3tQbgb7y9LZNW557y5P3H2vmfN5RdKZcRsZVvN7gdjJNf2fxWMszs8p9ZF_HW5HV8qY4M6XSTW7p5H_z4Z3VNrW1sDz1q4Pl9YvW8_ly8W2JXTl6VzVkKG8gG2-kW5bpk271_l4q7N4DP-r_DzfVGW16D9C-1qpqFBW2M_lZK3zMt_bVn8ZwN7N4dbgW9fGhdn1B3k_vW1Zxb0151zqbWW6z0nvT4539pSW7PLTpC39W9PkW703lCz28b8J3W2bhX-31Y93RBf1TMH4s04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxKv5nR3bW69t95C6lZ3nDV6PhHn3P0BrsVr248448VzG7W2P_QPb6WRkK0N4-pZJsQZ1zLW2nc57b77gP62W4tb4NR3x4cB7W1pH3X66Vgr-CW8Y5Vr97Hg_jcW1QlpdX52RF7fW2fpjzB8gx5ffW76ySBF4sfqrhW5BTrK22fBtnhW1FtFCG91M8FSW3Q0Sk63XQCFYVXzjJd5rnRDjW9fBvsR7BKspSW81FXwX5mJ-l4W2FJkSC4ckcbkW4G39Br5GtZ7PW2CcYHc22Vlj9W3xTnM_8VlWVvW7YjTws6k0HVgVf3RDr5S3Pm7W8_N15_6kZ7xXW33BTZG3DNpH1W8YVHwK8QBsMtVvy9nn1xVMwjN7gz3rxCtlT7N6qgWZH-hkrFVzFgKz5sVzhSN1t1Mnkq5LwWV59pBY9c6BTWW1GgBsv2KFrr_W3trnCc3LtmHlW4q23YY6D5FtKW64vPcn2kfsFhf5kYlFR04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxKv5nR3bW69t95C6lZ3nQW6rJQMS6YG2Y3W3gv2nT85S_rTW7B_rJD6D-CZzW8kgXBl6zSzcpW7khQJp95lhq7N9k2054c0_-rW2H8JzH4-42xZW6pC5BC89hPxTW41_PkJ11vbmTW6MGQX41rRlJhW59_75Z61QdB7W54vY_C6CnVptW8lyXHj641R1wW3v1yPc7vgYmCW89lNnH571N_BW5p8dqY8czjCWW38NrhF3Ph9QsW22cZWr7G-BvdVvbsyZ30mjDdW5fWr0t3Yb-6MW5pgxJ75M36tjW3s_jBQ5kY4lNW1pfMtg6JH69TVx9Y5f67zZh7W9157-b5K-5CPW7JsH5g9kW4H2W64tVjh1G0_VpN8C1j_S4FNqXN3xJFH19ZrjVW8SyCGx7NryK7W1qgpXj1LbxBzW7S-HcY3HSnmbVkBKnK45FNbJW7849ww2-VvrVW6qjF538sZPYMW3BZyyX1lCG1tf8KBpMn04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxKb5nR3bW5BWr2F6lZ3nBW780S0Q38m9kyW1p-Wjd2F0LtfN3nrh2QbGtRYW3_KCTf35xy13W2TV0Gv12dqv4W85pz_V6Nr63gVG75DK8JGVjGW2Jq-wx624G4zW2c_2CZ4dGHc5W3mQNkf9b_Q8BW8vTNpV81jJHgW85sRvK61N437W3klpfF8ZXTSBN4H7NyXcc_W4V43nt58lCkljW6bynjd5lfzF7N1q9cNNJCKnCVVvvJZ6s5csFW8xyqkL1MTy4vW5fV3gW6T6GYHN14xRbRv8vW-VCpQhQ5p4j8rW5CF0QH6kKTZYW3Hl36l687P-ZW2JFfjC6_zkL_W8kXNTL5fcbyZW25R3vg3WNHR4N2NDSbNZSFPsW1YfyH78KzczfW5gRJGZ5HcTYlW3Y6cwG5wsqXGW2ppdCf16bp-7W4C338_7xzY4bW2K2xJV6_3TvKf7hGWcq04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxJW5nR3bW50kH_H6lZ3lpW99sSDb1KkbK5W401RPd8llmm5W2tmMyT6pTJJrW2Psnjk8Kggp9W6X6sfJ7nglrZVqmJ8z3X55R0W6580Cf2NS43_W4YHMZP8b502FN74Rpk9rQrNjW3k07nd956k9kVN1w4x7pry34VGq5S55KYMdtW6Lcr0Y3sGW8LN1pxgDbtwC8_W4JtslR3N2sp3W5-6QbM6YQrX7V_K5Kk903JwVW96_ln87Kj9n7N28j6c-2Q3XyN62LWH8jkJ4sW3SK4-h3YmCymW66xMkX1g4Q0cW3PcdtK6B05zJW9f5p2D1STr_mW1fmQvP11B3gGW4DJFWy3zYLh_W6dsgl764FkNqW1z0VYp6yDYNgW94JL317lSKMbW99zxDX2hwZTFW8pggJb3CHJgfW3M3HWJ1jTLTbf2nWHcz04"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "newsletters@biospace.com",
+      "sender": "\"GenePool | BioSpace\" <newsletters@biospace.com>",
+      "published_at": "Wed, 16 Dec 2026 10:36:15 -0600",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:NVS",
+        "ticker:PRAX",
         "subsector:HIT"
       ],
       "triage_score": 15
@@ -314,41 +351,6 @@
         "category:healthcare_daily",
         "ticker:GEN",
         "ticker:CABA",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ],
-      "triage_score": 13
-    },
-    {
-      "candidate_id": "c3989095bad0e42a",
-      "run_date": "2026-12-16",
-      "source_type": "gmail",
-      "source_name": "BioSpace",
-      "headline": "Multiple myeloma in focus at ASH as Gilead CAR T verdict looms",
-      "snippet": "Plus, rare epilepsy pipeline shines at AES \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
-      "primary_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWsb6k9cDqcTW4ZP6-P34kvxcW35KrPN5YxD6xN3fD2DM5nR3bW8wM7ks6lZ3mgN3L9l5p3xBSvW1S9gpl8fjXQwW381hKj3FqKvlW2ZVzX04JymSwW1HJ7V57Q12ksW6rfbkv5vLTJ3W4P-TfZ74vp1SW3CsmSz2NBgbBW58hxBW66fc1sW1-H1tv1RfND7W1fNs6L1m1SBlW6wdKGw4_08BKW7HQ4yc43wLbnMy9hL1C9pCfN3y55VJskV6nW5xMJSR8qRJkpW9kmckj6yySZ0W6GXSv42VdsKMVZXzQm8p-nMgW298t6G1zp5g8W92Nx-v6vVs-5W6xf10C8-4Q3hW7GtN8F557R4DW97hZSK7NPGKMMhT7x19hwk3W3SVCNd7pr0TgW1C1KKN1JWQp8W4dpKZM3-hKZyW27L1QF2h1z3kVRG3vB76TbNJW1_V8L324fhcNW97qGT28STpM2W66bYp-9h_sDFW3XspHn4hBbj-W5NFfp_8vK4BpW7Y23Gr3GRTWfW5Gh3bl8pYfvBW7tJ6Zx16-F8JW4Nqg4s6BvLQWVQHQ6z6vPWq_W66QhW75rc98jW1rqkCd2LfQ7mW111K4Y2D7l17W1859P11-pMC_f6h73g804",
-      "urls": [
-        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWsb6k9cDqcTW4ZP6-P34kvxcW35KrPN5YxD6xN3fD2DM5nR3bW8wM7ks6lZ3mgN3L9l5p3xBSvW1S9gpl8fjXQwW381hKj3FqKvlW2ZVzX04JymSwW1HJ7V57Q12ksW6rfbkv5vLTJ3W4P-TfZ74vp1SW3CsmSz2NBgbBW58hxBW66fc1sW1-H1tv1RfND7W1fNs6L1m1SBlW6wdKGw4_08BKW7HQ4yc43wLbnMy9hL1C9pCfN3y55VJskV6nW5xMJSR8qRJkpW9kmckj6yySZ0W6GXSv42VdsKMVZXzQm8p-nMgW298t6G1zp5g8W92Nx-v6vVs-5W6xf10C8-4Q3hW7GtN8F557R4DW97hZSK7NPGKMMhT7x19hwk3W3SVCNd7pr0TgW1C1KKN1JWQp8W4dpKZM3-hKZyW27L1QF2h1z3kVRG3vB76TbNJW1_V8L324fhcNW97qGT28STpM2W66bYp-9h_sDFW3XspHn4hBbj-W5NFfp_8vK4BpW7Y23Gr3GRTWfW5Gh3bl8pYfvBW7tJ6Zx16-F8JW4Nqg4s6BvLQWVQHQ6z6vPWq_W66QhW75rc98jW1rqkCd2LfQ7mW111K4Y2D7l17W1859P11-pMC_f6h73g804",
-        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWsb6k9cDqcTW4ZP6-P34kvxcW35KrPN5YxD6xN3fD2Cz5nR3bW69t95C6lZ3n5W8NtS6V1gjqpDW5B4fCT7jbwjKVfXyz71wln18W39NK588XFnTQW8_58Hn8FP9NpW54FKlJ3wYtT6VXQLJz1f2XYKVtPVrR1g50W9W2yvRD76B89HDW3DrW3m5x6WLkW4MVfYD8lDY7gW7Y2T44529FdZW8H2vqf8m4RV1W2lphqn5fV8jzVz0L802sZk4QW3WtW8v2hTPqzN58bjHXxtp49W92vSTv4GvBwfN6md5pShVMCgW2qJD9c6j3xZhW88tzpb1LzWPSW2nCzMk3Xkd4XW12TL0M64dnvvW5HMw4z5mF_rmW1TbXyL6pFrzMVThM2X8bLWc7W90lN-V3qjrkFW1Kl_df4jv0zQW8RrK8S6fDQdrN72NLJy9NTPlN4wbfyZgMH0mW2SVnkP5jn9YzW3b-cXC5xkLNnW75WxBS8nQ7P5W8nP71H66y0zBW3FkGvF3wdJxJf7mx_wP04",
-        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWsb6k9cDqcTW4ZP6-P34kvxcW35KrPN5YxD6xN3fD2Cz5nR3bW69t95C6lZ3pFW2-gYDf22v-5HW5ZsM7z1RvjBtW94zk7S8r0BjxVGdGm318ZWZ5W3K3zy454xkWXW1dPfxM4w0lpsW1bf92w8RDmTGW4sGjP64KrFmyW24954V1MkQZ0W7Dq6012Z7TPqW1RnTxn2tBq4QW8q_qWt3b1Nv8N74JnKdQTTrKN8yDpgCxCB_TW6jQPCJ1wjYxYW3pCWnB5cRQsjW7MS5_j3pNT4DW13bpzH2wC9_QW6060k75bYHCvW94LxXq3ytNktW15Jh5Z75X8Q3W5R20pL5fGK3VN70nZJ_PNx1jW5CllDQ2VR--HW1CFHGR5BLyrNW2zmW2K8n8clFW4CW3QH4MtmTpW84lP_n8mFcHsW2_T0-Z3tG1NGW96w5Fv99KF0NV2Hn2K4zSRKpW5gvM8T5cl8SmW2ZM5GY6BvllKW5QN1X_2TJmTNW8mq4773t-6vcW17WZzb4F9JBWf3YSsW804",
-        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWsb6k9cDqcTW4ZP6-P34kvxcW35KrPN5YxD6xN3fD2B-5nR3bW50kH_H6lZ3l-N4qjv7SrkyyqW72cxLp5l3MMhW3hZmZ31Wt-X9W8gbYQ378ljbYW3btlL0279CyQW8tVMDT3jWc1sN7Zc0xnMWgKcW7cm60765ksv_W6TGn4Q5dX2d7W1-hD4V408gncW2wvWrX5f5bgMW2DFFZT6hg4qkW1kz8mJ6vbZNWW3-NS3q2Qp5z9N4s_DT7nlQklW1bZ6T88ZBPmNVhvzsY3_9K2jW3vTnHr5qWmtQW6Rdc5M7m-G0kW5WHN_z7KwkRHW4Dzb1q5GytYrW2-pN1c8sQ2JdW3hjPLD35CwXyW7RkvnZ1PnSn4N7Q27KVgHGvNW1pJst_7Y1TRJW2kG_1H3rpDg0W5sRZR469c6sWN60tvD_D41NDW8rSm369bwLdGW5WPyXX8xbVHKW5YYpqK8L6v--f7xRy5z04",
-        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWsb6k9cDqcTW4ZP6-P34kvxcW35KrPN5YxD6xN3fD2Cz5nR3bW69t95C6lZ3mfV6Qs8b5BlphfW77FXBh8Jr6C_W3dFYGV3bLl8tN8j3NWTMYGghVwxn-26633kXW4B7GZ41_gNgKW7sb09h2bmZ-yW258s5X3Z_gzNN1Wrb_CKQPXHN1g-4wtBy9NvW7DgYLG2-CdnHW1wf0Lr60ll6NW51hGZg3h53f5W8yJ7JH96tbcSW5HbGTc3d1fPFW3Rfw375Bsk0-W5DDYXt6qdg_JW869VBV76dFbZW6qX3Tc6lgc9WW3MG7XM8-7-j6V8B3K_2d6RTNW6h_M2h95VWgZW2rP7p08xQtKRW4Ch6_95sjWR_W6Djpks6H4rwjW5QmqQK6pl4PJW5bb4s83__znNW7_2Jsb9lqX_gW9djJ1k6wDVzqW5QDpxl4Jz6sgW1vV_2y1Lj-YGW5VrTLJ3t674YW4YQc2V7jfWGDW72rpkQ4vXyxQVxhtmp1jbDZ4W6SWZnJ8s6Wyxf5Y4t8R04"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 1,
-      "score": null,
-      "sender_email": "newsletters@biospace.com",
-      "sender": "\"ClinicaSpace | BioSpace\" <newsletters@biospace.com>",
-      "published_at": "Mon, 14 Dec 2026 02:03:42 -0600",
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:gmail",
-        "category:healthcare_daily",
-        "ticker:RARE",
-        "ticker:GILD",
         "ticker:HCAT",
         "ticker:HR",
         "subsector:HIT"

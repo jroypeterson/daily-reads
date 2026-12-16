@@ -17638,5 +17638,68 @@
     "extraction_tier": "jina",
     "passed": false,
     "reason": "The article is paywalled after the introductory paragraphs \u2014 the actual analytical substance (where growth went, AI vulnerability analysis, the competitive moat framework) is behind a subscriber wall, leaving only a thin teaser with ARR figures and a cliffhanger, insufficient depth for selection."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Grail's Galleri gains FDA approval as first multi-cancer detection test",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article covers a landmark FDA approval for Grail's Galleri multi-cancer early detection test with substantive clinical data, market sizing, volume guidance, and analyst commentary, making it a well-sourced and investment-relevant piece squarely in the healthcare/biotech slot."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "UnitedHealth to reorganize Optum pharmacy assets, projects no Medicare Advantage growth in 2027",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/unitedhealth-to-reorganize-optum-pharmacy-business-projects-no-medicare-advantage-growth-in-2027/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article delivers substantive, data-rich investor day disclosures from UNH \u2014 zero MA membership growth, PBM margin compression, $3.6B AI spend with $8B projected return, and acquisition targets \u2014 with direct implications for the managed care sector and adjacent healthcare services companies."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "STAT+: Medicare's obesity drug pilot is taking off, but unequally",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a healthcare policy/pharma article about Medicare GLP-1 coverage data \u2014 it belongs in Slot 1 (Healthcare/Biopharma), not Slot 3 (Tech/AI), and has no meaningful technology or AI component."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Breaking: Nobel laureate's work questioned after AI detects fabricated data",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The actual article content is a brief holiday sign-off note from a newsletter author writing from the beach, with no substantive reporting on the AI-detects-fabricated-data topic suggested by the headline \u2014 the shortlist summary is entirely fabricated and does not reflect the article text."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Call to Arms: Stop Disastrous Expansion of the Inflation Reduction Act Before It's Too Late",
+    "source": "Life Sciences VC",
+    "url": "https://lifescivc.com/2026/12/call-to-arms-stop-disastrous-expansion-of-the-inflation-reduction-act-before-its-too-late/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a healthcare policy/biotech advocacy piece about IRA drug pricing expansion \u2014 it has real substance but belongs firmly in Slot 1 (Healthcare/Biopharma), not Slot 3 (Tech/AI), which requires AI breakthroughs, infrastructure, or enterprise AI adoption content."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "Adobe FY 4Q'26: Deceleration Ahead of Schedule",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/adobe-fy-4q26-deceleration-ahead",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a teaser stub \u2014 the substantive analysis (where growth went, AI vulnerability deep dive) is locked behind a paywall, leaving only a brief intro and high-level ARR numbers visible, which is insufficient depth for the digest."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+    "source": "KFF Health News",
+    "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a healthcare policy/regulatory article about Indiana hospital price controls \u2014 it has real substance and depth, but belongs firmly in Slot 1 (Healthcare) or possibly Slot 4 (Wildcard), not Slot 3 (Tech/AI), which requires AI breakthroughs, infrastructure, or enterprise adoption content."
   }
 ]

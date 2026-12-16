@@ -622,5 +622,27 @@
       "extracted_at": "2026-10-03T15:27:04Z"
     },
     "created_at": "2026-10-03T15:27:04Z"
+  },
+  {
+    "id": "ev_aca18a548c99d67f",
+    "kind": "positive_exemplar",
+    "source_channel": "readwise",
+    "title": "Do You Want to Outperform or Not?",
+    "url": "https://www.linkedin.com/pulse/do-you-want-outperform-acadian-asset-management-fsxkc?utm_source=share&utm_medium=member_mobile_web&utm_campaign=copy",
+    "local_path": "",
+    "note": "",
+    "score": null,
+    "content_status": "extracted",
+    "metadata": {
+      "readwise_user_book_id": 66032776,
+      "readwise_category": "articles",
+      "readwise_source": "reader",
+      "author": "Acadian Asset Management",
+      "highlight_count": 3,
+      "latest_highlighted_at": "2026-12-16T20:29:15.725Z",
+      "extracted_text_preview": "![](https://media.licdn.com/dms/image/v2/D5612AQHr2P058lGh8g/article-inline_image-shrink_400_744/B56aJ7BG0eKcAM-/0/1797360217641?e=2147483647&v=beta&t=qvusdZOGWMft8pvHt1VRLUwm705W4ZzndByi0aQfCgo) [\u2026] Generic factors can help explain the returns of a skilled investor without explaining the source of that investor\u2019s skill. [\u2026] If there is a true ideal investment strategy out there, a Platonic form of alpha, then as different investors approach this ideal, their portfolios will become increasingly correlated. Crowding is of course a concern, but in this case, correlated holdings or returns have nothing to do with shared reliance on generic signals.[2]",
+      "extracted_at": "2026-12-16T20:37:47Z"
+    },
+    "created_at": "2026-12-16T20:37:47Z"
   }
 ]

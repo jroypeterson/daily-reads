@@ -1,12 +1,378 @@
 {
   "run_date": "2026-12-16",
-  "generated_at": "2026-12-16T05:41:22Z",
+  "generated_at": "2026-12-16T20:51:19Z",
   "counts": {
-    "gmail_candidates": 135,
-    "tier2_candidates": 88,
-    "total_candidates": 223
+    "gmail_candidates": 147,
+    "tier2_candidates": 90,
+    "total_candidates": 237
   },
   "gmail_candidates": [
+    {
+      "candidate_id": "6ce8549bb47ee324",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "Bloomberg",
+      "headline": "Money Stuff: Who Controls Vail Resorts?",
+      "snippet": "Email, insurance, gold, affairs. \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c",
+      "primary_url": "https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts",
+      "urls": [
+        "https://www.bloomberg.com/opinion/newsletters/2026-12-16/who-controls-vail-resorts",
+        "https://www.bloomberg.com/opinion",
+        "https://www.ishares.com/us/products/347943/ishares-total-usd-fixed-income-market-etf?li_did=2e653501-123c-3ac3-b730-e9a5c5b10941",
+        "https://www.ishares.com/us/products/347943/ishares-total-usd-fixed-income-market-etf?li_did=2e653501-123c-3ac3-b730-e9a5c5b10941",
+        "https://www.bloomberg.com/opinion/authors/ARbTQlRLRjE/matthew-s-levine"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "noreply@news.bloomberg.com",
+      "sender": "Matt Levine at Bloomberg Opinion <noreply@news.bloomberg.com>",
+      "published_at": "Wed, 16 Dec 2026 19:37:28 +0000",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:finance_macro"
+      ]
+    },
+    {
+      "candidate_id": "8311112eb2026c75",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "MBI",
+      "headline": "Counting the Wrong Heads",
+      "snippet": "Send the gift of MBI Deep Dives this holiday season \u2014 Send a gift \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "primary_url": "https://mbideepdives.substack.com/p/counting-the-wrong-heads?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk1MTk3NDcsImlhdCI6MTc5NzQ0MzY3NCwiZXhwIjoxODAwMDM1Njc0LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.yDKhA946Xc-BvjDOqV7qJuW98abXQQ5dc82W42Q9o2s",
+      "urls": [
+        "https://mbideepdives.substack.com/p/counting-the-wrong-heads?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk1MTk3NDcsImlhdCI6MTc5NzQ0MzY3NCwiZXhwIjoxODAwMDM1Njc0LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.yDKhA946Xc-BvjDOqV7qJuW98abXQQ5dc82W42Q9o2s",
+        "https://substack.com/@mbideepdives",
+        "https://open.substack.com/pub/mbideepdives/p/counting-the-wrong-heads?action=restack-comment&r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk1MTk3NDcsImlhdCI6MTc5NzQ0MzY3NCwiZXhwIjoxODAwMDM1Njc0LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.yDKhA946Xc-BvjDOqV7qJuW98abXQQ5dc82W42Q9o2s",
+        "https://open.substack.com/pub/mbideepdives/p/counting-the-wrong-heads?redirect=app-store-no-desktop&inbox=true",
+        "https://substack.com/redirect/510f0885-9fa5-4aff-b338-5527b574ea78?j=eyJ1IjoidzJxcyJ9.YkAgp7Xzytu_zDhK5XZyTjZgswfpo3RSdb8K4dKh1aQ"
+      ],
+      "category": "finance_macro",
+      "priority": "high",
+      "tier": 1,
+      "score": null,
+      "sender_email": "mbideepdives@substack.com",
+      "sender": "MBI Deep Dives <mbideepdives@substack.com>",
+      "published_at": "Wed, 16 Dec 2026 17:54:29 +0000",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "priority:high",
+        "source_type:gmail",
+        "category:finance_macro"
+      ]
+    },
+    {
+      "candidate_id": "668089055858cb43",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "Morning Brew",
+      "headline": "\u2615 Warehouse and home",
+      "snippet": "Amazon tests new brick-and-mortar concept. December 16, 2026 View Online | Sign Up | Shop Newsletter Logo Presented By Sponsor Logo: impact.com Hey there. Kraft Singles this week rolled out the Bun",
+      "primary_url": "https://www.retailbrew.com/issues/warehouse-and-home1?mbcid=48939452.54076&mbuuid=5AcKKGVra9K4U1zaWuCRDaQ8&mid=3af1b8d55084da630b7f4a7b9a9edf17",
+      "urls": [
+        "https://www.retailbrew.com/issues/warehouse-and-home1?mbcid=48939452.54076&mbuuid=5AcKKGVra9K4U1zaWuCRDaQ8&mid=3af1b8d55084da630b7f4a7b9a9edf17",
+        "https://www.retailbrew.com/subscribe?kid=357c21&mbcid=48939452.54076&mbuuid=5AcKKGVra9K4U1zaWuCRDaQ8&mid=3af1b8d55084da630b7f4a7b9a9edf17",
+        "https://impact.com/affiliate/hill-house-home-success-story",
+        "https://www.retailbrew.com/stories/2026/02/03/mazon-s-bid-for-big-box-glory-has-some-locals-concerned-it-s-just-another-warehouse?mbcid=48939452.54076&mblid=2f9f95464e81&mbuuid=5AcKKGVra9K4U1zaWuCRDaQ8&mid=3af1b8d55084da630b7f4a7b9a9edf17",
+        "https://www.retailbrew.com/stories/how-deloitte-is-helping-retailers-untangle-value-and-price?mbcid=48939452.54076&mblid=286bc25254a6&mbuuid=5AcKKGVra9K4U1zaWuCRDaQ8&mid=3af1b8d55084da630b7f4a7b9a9edf17"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "retailbrew@morningbrew.com",
+      "sender": "Retail Brew <retailbrew@morningbrew.com>",
+      "published_at": "Wed, 16 Dec 2026 12:15:21 -0500 (EST)",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:finance_macro",
+        "ticker:SHOP"
+      ]
+    },
+    {
+      "candidate_id": "bc049f84636c5ad3",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "BioSpace",
+      "headline": "FDA rebuffs Praxis epilepsy drug, investors eye tremor decision",
+      "snippet": "Plus, Novartis stock up even after brutal year \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "primary_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxLH5nR3bW8wM7ks6lZ3pxW6KqP316V0BLrW1YVfs664TSsCW7Qc2151dx2JvW69Bzld5qQ5sgW5NbVlF7jgyKFW8SrXXB2KHBq1N8vXYXzl0RXnW8X6SW04NdjV9W5cPm6X3FB71-W93MMS56nF-z8N3GKxb0s8TVFW4K3RmR2NvMSSW6gjxR34Zmv8MW2sNDl74sxj83W48bKvD8zGT_DW4yWW459jzSCKW4-7mGH4G-9ZQW1YLFhD821sKmW6ct6sZ8CBvDVW6bfTnz4l6z4xW806XGw27qC8nMyW0DtwNpv9W6YYmXm8YwRQzW3tQbgb7y9LZNW557y5P3H2vmfN5RdKZcRsZVvN7gdjJNf2fxWMszs8p9ZF_HW5HV8qY4M6XSTW7p5H_z4Z3VNrW1sDz1q4Pl9YvW8_ly8W2JXTl6VzVkKG8gG2-kW5bpk271_l4q7N4DP-r_DzfVGW16D9C-1qpqFBW2M_lZK3zMt_bVn8ZwN7N4dbgW9fGhdn1B3k_vW1Zxb0151zqbWW6z0nvT4539pSW7PLTpC39W9PkW703lCz28b8J3W2bhX-31Y93RBf1TMH4s04",
+      "urls": [
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxLH5nR3bW8wM7ks6lZ3pxW6KqP316V0BLrW1YVfs664TSsCW7Qc2151dx2JvW69Bzld5qQ5sgW5NbVlF7jgyKFW8SrXXB2KHBq1N8vXYXzl0RXnW8X6SW04NdjV9W5cPm6X3FB71-W93MMS56nF-z8N3GKxb0s8TVFW4K3RmR2NvMSSW6gjxR34Zmv8MW2sNDl74sxj83W48bKvD8zGT_DW4yWW459jzSCKW4-7mGH4G-9ZQW1YLFhD821sKmW6ct6sZ8CBvDVW6bfTnz4l6z4xW806XGw27qC8nMyW0DtwNpv9W6YYmXm8YwRQzW3tQbgb7y9LZNW557y5P3H2vmfN5RdKZcRsZVvN7gdjJNf2fxWMszs8p9ZF_HW5HV8qY4M6XSTW7p5H_z4Z3VNrW1sDz1q4Pl9YvW8_ly8W2JXTl6VzVkKG8gG2-kW5bpk271_l4q7N4DP-r_DzfVGW16D9C-1qpqFBW2M_lZK3zMt_bVn8ZwN7N4dbgW9fGhdn1B3k_vW1Zxb0151zqbWW6z0nvT4539pSW7PLTpC39W9PkW703lCz28b8J3W2bhX-31Y93RBf1TMH4s04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxKv5nR3bW69t95C6lZ3nDV6PhHn3P0BrsVr248448VzG7W2P_QPb6WRkK0N4-pZJsQZ1zLW2nc57b77gP62W4tb4NR3x4cB7W1pH3X66Vgr-CW8Y5Vr97Hg_jcW1QlpdX52RF7fW2fpjzB8gx5ffW76ySBF4sfqrhW5BTrK22fBtnhW1FtFCG91M8FSW3Q0Sk63XQCFYVXzjJd5rnRDjW9fBvsR7BKspSW81FXwX5mJ-l4W2FJkSC4ckcbkW4G39Br5GtZ7PW2CcYHc22Vlj9W3xTnM_8VlWVvW7YjTws6k0HVgVf3RDr5S3Pm7W8_N15_6kZ7xXW33BTZG3DNpH1W8YVHwK8QBsMtVvy9nn1xVMwjN7gz3rxCtlT7N6qgWZH-hkrFVzFgKz5sVzhSN1t1Mnkq5LwWV59pBY9c6BTWW1GgBsv2KFrr_W3trnCc3LtmHlW4q23YY6D5FtKW64vPcn2kfsFhf5kYlFR04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxKv5nR3bW69t95C6lZ3nQW6rJQMS6YG2Y3W3gv2nT85S_rTW7B_rJD6D-CZzW8kgXBl6zSzcpW7khQJp95lhq7N9k2054c0_-rW2H8JzH4-42xZW6pC5BC89hPxTW41_PkJ11vbmTW6MGQX41rRlJhW59_75Z61QdB7W54vY_C6CnVptW8lyXHj641R1wW3v1yPc7vgYmCW89lNnH571N_BW5p8dqY8czjCWW38NrhF3Ph9QsW22cZWr7G-BvdVvbsyZ30mjDdW5fWr0t3Yb-6MW5pgxJ75M36tjW3s_jBQ5kY4lNW1pfMtg6JH69TVx9Y5f67zZh7W9157-b5K-5CPW7JsH5g9kW4H2W64tVjh1G0_VpN8C1j_S4FNqXN3xJFH19ZrjVW8SyCGx7NryK7W1qgpXj1LbxBzW7S-HcY3HSnmbVkBKnK45FNbJW7849ww2-VvrVW6qjF538sZPYMW3BZyyX1lCG1tf8KBpMn04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxKb5nR3bW5BWr2F6lZ3nBW780S0Q38m9kyW1p-Wjd2F0LtfN3nrh2QbGtRYW3_KCTf35xy13W2TV0Gv12dqv4W85pz_V6Nr63gVG75DK8JGVjGW2Jq-wx624G4zW2c_2CZ4dGHc5W3mQNkf9b_Q8BW8vTNpV81jJHgW85sRvK61N437W3klpfF8ZXTSBN4H7NyXcc_W4V43nt58lCkljW6bynjd5lfzF7N1q9cNNJCKnCVVvvJZ6s5csFW8xyqkL1MTy4vW5fV3gW6T6GYHN14xRbRv8vW-VCpQhQ5p4j8rW5CF0QH6kKTZYW3Hl36l687P-ZW2JFfjC6_zkL_W8kXNTL5fcbyZW25R3vg3WNHR4N2NDSbNZSFPsW1YfyH78KzczfW5gRJGZ5HcTYlW3Y6cwG5wsqXGW2ppdCf16bp-7W4C338_7xzY4bW2K2xJV6_3TvKf7hGWcq04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VXjqZ16cXKwZN2X98YlgMsJTW4TqGZG5YDGtNN4qMxJW5nR3bW50kH_H6lZ3lpW99sSDb1KkbK5W401RPd8llmm5W2tmMyT6pTJJrW2Psnjk8Kggp9W6X6sfJ7nglrZVqmJ8z3X55R0W6580Cf2NS43_W4YHMZP8b502FN74Rpk9rQrNjW3k07nd956k9kVN1w4x7pry34VGq5S55KYMdtW6Lcr0Y3sGW8LN1pxgDbtwC8_W4JtslR3N2sp3W5-6QbM6YQrX7V_K5Kk903JwVW96_ln87Kj9n7N28j6c-2Q3XyN62LWH8jkJ4sW3SK4-h3YmCymW66xMkX1g4Q0cW3PcdtK6B05zJW9f5p2D1STr_mW1fmQvP11B3gGW4DJFWy3zYLh_W6dsgl764FkNqW1z0VYp6yDYNgW94JL317lSKMbW99zxDX2hwZTFW8pggJb3CHJgfW3M3HWJ1jTLTbf2nWHcz04"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "newsletters@biospace.com",
+      "sender": "\"GenePool | BioSpace\" <newsletters@biospace.com>",
+      "published_at": "Wed, 16 Dec 2026 10:36:15 -0600",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:NVS",
+        "ticker:PRAX",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "a336394d5f5189f4",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "KFF Health News",
+      "headline": "[Virtual Event Tomorrow] What Congress May Do on Health Care in 2027",
+      "snippet": "RSVP to join a 12/17 discussion with four former congressional staffers on what Congress may take up on health care in 2027. \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "primary_url": "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWx2vmzwzg_Vr6rRH1p-C6wW2jjqKJ5YDrLQN2bpc0P5nR3bW7lCGcx6lZ3kDVVp-pQ1Ycjj6W3w9LRB3rZPvqW67TQ318R7pzxW3Vb5h88CPzFlW8wRr2q7STM2dW6_yz4v8zRcQVN6XkgQBddyV_W7NmSqy4ffbSQW2M3Bdf3V69mnN7QXS6KBkV2kN1_2lfxksszsW7vsQ7Q5rKq-ZN9721L7vsGSsW6j7_xg6yM1TPW8PTcQz90HKnnW6wVJ7d7qZbhGW11njYn4TPXltW9739CL3LnQxwW5xr91k6cyKn2N5Vst6hqvyM9W510M283QrNDsW2c4fNw46W633W90PrTJ2cYDfgW3RQ7QV4yPKvzW3M2mZk5DJSJDW1dpnhS7fDBMYN5k90zK3GNljW8Wh08Y7_HdyzW3bhzy04TtYydVrGcqB3ZHbn1VKYtHj7kbP3DW35kcQ58_j1WzW9jqVRd8J9rYXW3NPBWf4mRNNSW3_Hq6-8QqB4sW7mYGMQ3Z4WnrW670frT2J72X_W8Nz8bh1Gb7DYW8fNLqQ88gC_KW53PvyX2nVKjgf8w4ckg04",
+      "urls": [
+        "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWx2vmzwzg_Vr6rRH1p-C6wW2jjqKJ5YDrLQN2bpc0P5nR3bW7lCGcx6lZ3kDVVp-pQ1Ycjj6W3w9LRB3rZPvqW67TQ318R7pzxW3Vb5h88CPzFlW8wRr2q7STM2dW6_yz4v8zRcQVN6XkgQBddyV_W7NmSqy4ffbSQW2M3Bdf3V69mnN7QXS6KBkV2kN1_2lfxksszsW7vsQ7Q5rKq-ZN9721L7vsGSsW6j7_xg6yM1TPW8PTcQz90HKnnW6wVJ7d7qZbhGW11njYn4TPXltW9739CL3LnQxwW5xr91k6cyKn2N5Vst6hqvyM9W510M283QrNDsW2c4fNw46W633W90PrTJ2cYDfgW3RQ7QV4yPKvzW3M2mZk5DJSJDW1dpnhS7fDBMYN5k90zK3GNljW8Wh08Y7_HdyzW3bhzy04TtYydVrGcqB3ZHbn1VKYtHj7kbP3DW35kcQ58_j1WzW9jqVRd8J9rYXW3NPBWf4mRNNSW3_Hq6-8QqB4sW7mYGMQ3Z4WnrW670frT2J72X_W8Nz8bh1Gb7DYW8fNLqQ88gC_KW53PvyX2nVKjgf8w4ckg04",
+        "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWx2vmzwzg_Vr6rRH1p-C6wW2jjqKJ5YDrLQN2bpc0v3qgz0W6N1vHY6lZ3k-W30Nbvx3b_NtzW178w3k3QycWnW328X_T84vmngN15cp4XzNs4bW5mvPLJ6H1_9VW8fFVd66l11jYW2phKcN4B7BHmW5KNpHM7D3SpDW6d0jGY1MfznyW5JpYSy1m8Cs1W77Hr635ZplmNW1QqpRW7lg2V6W1PDDS_7dBKMTW6RGzth8f1Jz2W8VMSWW29wBqtM_LLLg6lb50W2Y8BCF5p8x0cW45-rY79ln3x-N4x0zgJBdjXSW2z2Dkw1zG7KfW5sLncy3bzcDTW3kFJWd9fH5KDf5lHdCW04",
+        "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWx2vmzwzg_Vr6rRH1p-C6wW2jjqKJ5YDrLQN2bpc1n3qgz0W8wLKSR6lZ3p4V89KGf5f_wqpW2mnRYG8DFd1zW1dvyYC4cxvZMW3ykDG19hkR-lW2WvY7N84hw5WW4vSpJV4CYrKFW4zF3Tl9dbSDNW4c1tL22_FmS5W1vdSwV4gCtrCW3SctqL11GXWmW4FCxQX41HJFmVzXFjh5gSY65W5t6DnN2B88xyV9--tM45Q3z7W7fbg567bXtCSVBFHBS3gs9hGW6kKHm83PW0k-W77T4nP7QvVgdW2Nrm6X73Zg-QW44j_-Q1H703tMWzwYPHDL-YW1hnm9g4-M_JcW7l7tHq6QBfQXW87RSHc8RP3XjW8CxD4Y8XBvrqW2qJg6831QVQ-W28zZsz2Vmwv-W16rw-F3_dHKYf68Ll7q04",
+        "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWx2vmzwzg_Vr6rRH1p-C6wW2jjqKJ5YDrLQN2bpc1n3qgz0W8wLKSR6lZ3lvW1VfP6g3f_r7pW36qGM_8pTDFHN58-DN7WXGQ4W4QzSWY7f-M1rW61jStG1bzymlW8dBNfp1-0vVSW8DzhH68Ly-7tW5t4qs149X936W35q_YD1VtMbDW3n_ydF6KC6hkW5TsP9H4nxtx3VGFVSm3rDD1MW6fbLvB6jdzKGN7Wrpzdh7xccW34d1Pq42LjtqVglFPJ1NDDkhW5zT61h48zBbvW22gfcW6w87BrW6XgS8k7YFN31W87Ft9l6BRCdFW13-k-q2v6JxKW6QvvH88nwKL2W40rLcT4l6tM4W21MpTy29cD3YMhlzxpqTYx7W80HH7t7xj1sJW9gCjZ25tRDCGW6Yyq7P30Nl35f46vRGz04",
+        "https://connect.kff.org/e3t/Ctc/RB+113/c1ThL04/MWx2vmzwzg_Vr6rRH1p-C6wW2jjqKJ5YDrLQN2bpc0P3qgz0W7lCdLW6lZ3ppW33LsKj4g0YBxW3KGBHD8rndNJW75lps67shXV1W4C6dZB2MPQhFW3VF8Rj8QSBTvW4rnVp_638VLfW7-yWD92Y_P0tW36WGZJ83plvhW2wD1Wp4QbzT0W5hg6Mf4pW8j7W62JJNn2W8pz_W4LMN5G519-PFW6cMQT64QX9G0W5X4rY86Ck4psW26fj4z8cBVbSN266XlVBbWDlW9m2HhT7WK872W8_TY_-4sj4jFW78P0xY2zvjWCW5PbdcZ7r0bvmW20Zs496ww2R8V94vDG41VkMxN8q1nzx9n8rCW1F_jK0974d9xf7YsT-j04"
+      ],
+      "category": "healthcare_policy",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "kff@emails.kff.org",
+      "sender": "KFF <kff@emails.kff.org>",
+      "published_at": "Wed, 16 Dec 2026 09:06:37 -0500",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:healthcare_policy",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "c7e2fbbe6ea41730",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "The Atlantic",
+      "headline": "Today's stories: The 12 Best TV Shows of 2026",
+      "snippet": "Five of our new and most read stories for today. Dec 16, 2026 A selection of recent and most read stories from The Atlantic to start your day Support fearless independent journalism and give unlimited",
+      "primary_url": "https://www.liveintent.com/ad-choices?c=&callback=https%3A%2F%2Fp.liadm.com%2Fcomplain%3Fid%3D6af9df2a-90ef-33ef-955f-f4b8999df068",
+      "urls": [
+        "https://www.liveintent.com/ad-choices?c=&callback=https%3A%2F%2Fp.liadm.com%2Fcomplain%3Fid%3D6af9df2a-90ef-33ef-955f-f4b8999df068",
+        "https://www.liveintent.com/ad-choices?c=&callback=https%3A%2F%2Fp.liadm.com%2Fcomplain%3Fid%3D6af9df2a-90ef-33ef-955f-f4b8999df068",
+        "https://accounts.theatlantic.com/products/gift?lctg=653d3623bf1c79ace209d577",
+        "https://www.theatlantic.com/culture/2026/12/best-tv-shows-2026-the-pitt-dancing-with-the-stars/689459?lctg=653d3623bf1c79ace209d577",
+        "https://www.theatlantic.com/culture/2026/12/best-tv-shows-2026-the-pitt-dancing-with-the-stars/689459?lctg=653d3623bf1c79ace209d577"
+      ],
+      "category": "broad_curious",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "email@theatlantic.com",
+      "sender": "\"The Atlantic A.M.\" <email@theatlantic.com>",
+      "published_at": "Wed, 16 Dec 2026 08:15:32 -0500 (EST)",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:broad_curious",
+        "ticker:DAY",
+        "ticker:FIVE",
+        "ticker:SEM",
+        "subsector:Post-acute"
+      ]
+    },
+    {
+      "candidate_id": "1d615b73da52c889",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "Bloomberg",
+      "headline": "Chip diplomacy",
+      "snippet": "Bloomberg Morning Briefing Americas \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c",
+      "primary_url": "https://www.bloomberg.com/news/newsletters/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips",
+      "urls": [
+        "https://www.bloomberg.com/news/newsletters/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips",
+        "https://www.fitchratings.com/research/corporate-finance/artificial-intelligence-stress-test-issuer-level-30-11-2026?li_did=12a50560-48e6-331d-8116-c436b5ea2911",
+        "https://www.fitchratings.com/research/corporate-finance/artificial-intelligence-stress-test-issuer-level-30-11-2026?li_did=12a50560-48e6-331d-8116-c436b5ea2911",
+        "https://link.podtrac.com/gu6gyrzy",
+        "https://www.bloomberg.com/quote/ES1:IND"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "noreply@news.bloomberg.com",
+      "sender": "Bloomberg <noreply@news.bloomberg.com>",
+      "published_at": "Wed, 16 Dec 2026 12:11:52 +0000",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:finance_macro"
+      ]
+    },
+    {
+      "candidate_id": "65a7e917a0c5939d",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "Apollo Daily Spark (Torsten Slok)",
+      "headline": "2027 Data Center Outlook",
+      "snippet": "The Daily Spark with Torsten Slok\u034f\u034f\u034f Apollo The Daily Spark December 16, 2026 2027 Data Center Outlook With AI currently accounting for more than 1% of GDP growth, the outlook for AI spending has",
+      "primary_url": "",
+      "urls": [],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "agm@e.apollo.com",
+      "sender": "Torsten Slok <agm@e.apollo.com>",
+      "published_at": "Wed, 16 Dec 2026 05:46:58 -0600",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:finance_macro",
+        "ticker:OTLK"
+      ]
+    },
+    {
+      "candidate_id": "e09a464ada0e3714",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "WSJ Newsletters",
+      "headline": "\ud83d\udcc9 Markets A.M.: Trillion Dollar Companies Will be Mediocre Investments",
+      "snippet": "Go big or go home? Is this email difficult to read? View in browser The Wall Street Journal The Wall Street Journal Markets AM Spencer Jakab Spencer Jakab Trillion Dollar Companies Will be Mediocre",
+      "primary_url": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=djemMarketsAM",
+      "urls": [
+        "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=djemMarketsAM",
+        "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=djemMarketsAM",
+        "https://www.wsj.com/news/author/spencer-jakab",
+        "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=djemMarketsAM",
+        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=djemMarketsAM"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "access@interactive.wsj.com",
+      "sender": "\"Spencer Jakab, WSJ\" <access@interactive.wsj.com>",
+      "published_at": "Wed, 16 Dec 2026 06:16:50 -0500 (EST)",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:finance_macro"
+      ]
+    },
+    {
+      "candidate_id": "1a1d4f341502a340",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "Bloomberg",
+      "headline": "Markets Daily: Stock gains evaporate",
+      "snippet": "Plus, bond-market recession indicator \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c \u200c",
+      "primary_url": "https://www.bloomberg.com/news/newsletters/2026-12-16/stock-gains-are-evaporating-as-concerns-mount-on-economic-growth",
+      "urls": [
+        "https://www.bloomberg.com/news/newsletters/2026-12-16/stock-gains-are-evaporating-as-concerns-mount-on-economic-growth",
+        "https://www.bloomberg.com/markets",
+        "https://www.bloomberg.com/quote/ES1:IND",
+        "https://www.bloomberg.com/quote/SXXP:IND",
+        "https://www.bloomberg.com/quote/NKY:IND"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "noreply@news.bloomberg.com",
+      "sender": "Bloomberg <noreply@news.bloomberg.com>",
+      "published_at": "Wed, 16 Dec 2026 11:18:35 +0000",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:finance_macro"
+      ]
+    },
+    {
+      "candidate_id": "54d858ac0745c6aa",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "STAT News",
+      "headline": "How Epic is helping draft Wisconsin AI legislation",
+      "snippet": "Plus: A Senate hearing targets kratom \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "primary_url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/MW14dtbBYL3W55lNFb6VV3FTW5_BCzp5YD8ZVN197WXC3qgz0W7lCdLW6lZ3l8W99VZ3h7p2pncN7vH8mtNxl_mW8LsXCh7vYzJSW4SJtwl5j6-KGTMN3c1dDR3cW1-j9q57y3WBzW5ZpgnM95PCkbV5JJ-748xN8JW1znVvW3_BnnRW1GgrKb7wz03_W8fGcJL7HJhFhW3RrnYP6THbmBW5J-ltW5FS1h8W6Q9zcQ17lbJ1W4ZqJhB4rr0lVW89nKK52Nl8mZN7wbYrcJwdDXW6lG1bg1h3SMpN865_XRPmvmmW8GGl-Z1qPzvhW7b9CvV6BQK0QW4M3v915B-gzVVJ1jRr6bz281V5Vy9Q89HRLsf47tBMR04",
+      "urls": [
+        "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/MW14dtbBYL3W55lNFb6VV3FTW5_BCzp5YD8ZVN197WXC3qgz0W7lCdLW6lZ3l8W99VZ3h7p2pncN7vH8mtNxl_mW8LsXCh7vYzJSW4SJtwl5j6-KGTMN3c1dDR3cW1-j9q57y3WBzW5ZpgnM95PCkbV5JJ-748xN8JW1znVvW3_BnnRW1GgrKb7wz03_W8fGcJL7HJhFhW3RrnYP6THbmBW5J-ltW5FS1h8W6Q9zcQ17lbJ1W4ZqJhB4rr0lVW89nKK52Nl8mZN7wbYrcJwdDXW6lG1bg1h3SMpN865_XRPmvmmW8GGl-Z1qPzvhW7b9CvV6BQK0QW4M3v915B-gzVVJ1jRr6bz281V5Vy9Q89HRLsf47tBMR04",
+        "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/MW14dtbBYL3W55lNFb6VV3FTW5_BCzp5YD8ZVN197WWq5nR3bW50kH_H6lZ3n-W2K0NVb4PMybNVlVKx25-Gp95W1brGNJ5CCXHXW4Nr8Kt38wZzZN3cck_Z9XlCmW8-hQL87pP3mYW3lzPcd6PD5QrVmJTV13ywQWHW8r-QMH3hG5DFN3Z03zjp_Gv5W4bLpGK4NwvRKW8BlW_L2-VlxwW3gYfJN5kMBw0VYR44c293KqHW1GZ2Z_1ZDblpV2HxKZ7CbkhQW6xxFlB3ZGpgVW8YW-WJ8kgbYmW4Lb31x5hf3pmW7sHTSt1HLLqlV9t-L91zm8fKW7t6ywS6WQG1cW8zrSm118B818W6337zN5nC16VW3vzLwY6Jt2HcW6wmqJt5wpwKqW1T3KbQ7stTM2W20zhPx60pCm9V630sN8r-8vxN4Nx83tzJZyqW8lgqW45ZFw1xW3Vgn6w1Q1R06f7FXCg-04",
+        "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/MW14dtbBYL3W55lNFb6VV3FTW5_BCzp5YD8ZVN197WXW3qgz0W7Y8-PT6lZ3n5W59Mc5-5QGz8vW8s4xF26JpkWqW2VtFxk1Zf--TW9dz6X42rmYCTW3CRSlT7TBm8yW2xFsGC8dvYNtW1tL2Q-22hFK6Vj-G7K3QjGDmW4mTzwG9dpDMtVfMnQL8hbJZ3W8g_5lp6QlfJyW7h22d96l1w2-W35M-n04nM6k8N5n90qLfQVSWW40L8fD7q20xDW1Lsx9P1qP6rzW8DZ6MT1C_5_dW7ZGp4L5dRClzW5x8YHs3WKpH4N59Hmp_lBqs5W7Y0PLP4Mb2nbW8WR6KZ6ZV4NtW45LFCd1W2rt_VF4yrd7JRRJDW4q6h4z5qrSFCW6ty7nb2gQd_0f22PG2s04",
+        "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/MW14dtbBYL3W55lNFb6VV3FTW5_BCzp5YD8ZVN197WXW3qgz0W7Y8-PT6lZ3lqW1X-Y253TR8CjW3pj0lP4kVhpwW4swYyD33PbmFW2Yfncc4Sk8KzW9klVhT1w6hgSW3HCnjJ5qHlt0N3m8HJCrb3H1W1rRm-22xb1sJW4GtBBl79Tqz_W2SYMkw5G6YrmW52LD5L3whVglW16C84h8QhcjkW5r8X0t8FpGxjW2Gh10N7Kt3TSVpm0z22Bys4TW93235n2l8QrmW2vBQGf8pY3k3N1K_Jjg56z_RW4sj9vr5VnRy0N6rk_bmh3BZHW520dyX4NXkLtW3Y8BB312KpTGW8k1TC192GXqWW4HZBrM2zxrFLW6CX_1b6YgWJSW4rSDs21fVWkJf1wl72s04",
+        "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/MW14dtbBYL3W55lNFb6VV3FTW5_BCzp5YD8ZVN197WYv3qgz0W95jsWP6lZ3p3W79Pgrc1NtBFdW4XN2sq5NMVVfW7vm3CZ8nnqSPW2mRgZh8qlgdQN39bn74QxdRMW2zKYNN3-dJg2VDJYbv5_rR3lW6RknYC3t5cX7W5M74fx2d4lWHW53b7Tg590gDqW7MsXnj5X1b1BW1QglS_2QFytDW6jsB2T3FyHGkW8mFN1G2y30Y_W4NSW5z8Mg_40VR7yCk1TBvC6W4gjpmy2tcbj_W6bdmjL4dMn_CW3zzCfs8BzGrxW7Lf_-r5rZF30N1PsJ8Xf0yNMW629zGS7pHfmMW1ZfLn97XvmcMW9dc04d6JVJBHW3p0tS11wy3lBW6SD7nG5NRZPgN1Hbf0T5hW6FW6ztbFb1Pd2SYVKqSlB4KTSwGW7V7mPc7DR4_Vf60QVFW04"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "newsletter@statnews.com",
+      "sender": "\"STAT | Morning Rounds\" <newsletter@statnews.com>",
+      "published_at": "Wed, 16 Dec 2026 06:02:25 -0500",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "cdd092cdf0e22cb2",
+      "run_date": "2026-12-16",
+      "source_type": "gmail",
+      "source_name": "BioSpace",
+      "headline": "Novartis shares up 8% YTD despite plethora of setbacks",
+      "snippet": "Plus, the China storylines that defined 2026 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "primary_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VX2JpB1jrH37Vy1X8Z4NKdC5W2lg-cV5YCWzVN4CDgfj5nR3bW7Y9pgv6lZ3kJW4-69932cf26JW623Wy94n3fdYW3lPq4l8yD6jJW4xt0n45jDy3lW2cB6Yn3C7WhFW4b7FgF2cLjs5W1sYJKf1xgnr6W7r1Bkm5PMQgYW6_lsn27GMD4fW92q6tq5khwPCW6P6lh43PplvxW2k3MQ11mlVR_W8mHdKd2sDZ2pW3Y3flJ8yh_rNN41HQQS8hGsMW7KQl7v3kpt3RW1j_4xx1xpy4hW622hrH7S3DCtW41YxDg4kY7jpVn8X6Z2W4mztW44MbjZ8Hw6LzW1Yg8Gk5V2v_7N8ZMCB5R_dmkN7_SjS-l3ZS-W3yThJp4HB29rW1lNzKG1Lm73zW8ZRnY16cJr6HW8mvdVw95LxzpW8W3hhf1Yn_2tW9jnv9l6cQhjyVsgGrQ8ccSCLW6yy-tz44jdprW2VDSf43xvb-XW5T5zKR5pnQCyW7WdKl_2x2GcdW68wmSx1S7l67W8MBPYH5klynrW2g8Q_s4n2MYjW24s8k-66WKQ1W7RLGvV3sPMgbVzt88-30cycZN2jdQhh3NjPHf2YpHVT04",
+      "urls": [
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VX2JpB1jrH37Vy1X8Z4NKdC5W2lg-cV5YCWzVN4CDgfj5nR3bW7Y9pgv6lZ3kJW4-69932cf26JW623Wy94n3fdYW3lPq4l8yD6jJW4xt0n45jDy3lW2cB6Yn3C7WhFW4b7FgF2cLjs5W1sYJKf1xgnr6W7r1Bkm5PMQgYW6_lsn27GMD4fW92q6tq5khwPCW6P6lh43PplvxW2k3MQ11mlVR_W8mHdKd2sDZ2pW3Y3flJ8yh_rNN41HQQS8hGsMW7KQl7v3kpt3RW1j_4xx1xpy4hW622hrH7S3DCtW41YxDg4kY7jpVn8X6Z2W4mztW44MbjZ8Hw6LzW1Yg8Gk5V2v_7N8ZMCB5R_dmkN7_SjS-l3ZS-W3yThJp4HB29rW1lNzKG1Lm73zW8ZRnY16cJr6HW8mvdVw95LxzpW8W3hhf1Yn_2tW9jnv9l6cQhjyVsgGrQ8ccSCLW6yy-tz44jdprW2VDSf43xvb-XW5T5zKR5pnQCyW7WdKl_2x2GcdW68wmSx1S7l67W8MBPYH5klynrW2g8Q_s4n2MYjW24s8k-66WKQ1W7RLGvV3sPMgbVzt88-30cycZN2jdQhh3NjPHf2YpHVT04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VX2JpB1jrH37Vy1X8Z4NKdC5W2lg-cV5YCWzVN4CDgf03qgz0W7lCdLW6lZ3p2W7R1g6g8hQJ4FW26CD0V91y8rYW8-smlZ9fjzWrW7QwvBL8vlF_tW2Zf5M21JrGcfVy7lF53G77nnW2xfjfX1tXhB1N5TmJGrVPNhjVq_KTF8PPVVPW2DnRKS6yF9vdW748xBw5xw5NDW5S2xhq4fyHvtW7W-WW47_PCQGW8M9FFC1RqXj9VLSFwT8mr2W5N6Dr_r5CX9DtW141sJM7HNJ25W2NzhJn5DfMq7W3QCrLc4VL_NCW1_ztd64nvjlSN7f9Lh4WfksxW4-cm3C1xZvJ_W8YqFv34MvbFVW1pkyyK4P5Jrsf6hKm3Y04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VX2JpB1jrH37Vy1X8Z4NKdC5W2lg-cV5YCWzVN4CDgcR5nR3bW50kH_H6lZ3lvW5vrGph47mznMW8VZ4p68LdQCwW19MJWL3PCCq7W1XJ_VY495GsnN1xd7FVHwf-PN2j23yJQ4QDHVnvYcX8r6tdQN9dLzD9rQCgYV_rp132LKGxVW2JGDVP4_C43zW7crvx48F2TFzW1sGHpt68Ks7KVVnMVB3KtlJpW4PnV0y5c1BJYW8QTHHL2xxY2PVjfVNw2bsF00N656Gnt5jq2CN3_v1TXL2lgDW749y2k1PQDmKW2kHd8p7p7K52N8zYRB4XtT_NW6MFB4t1S3xGrW8McYQs4R4w08VhHZ437lG9lfN2ppYcCCdrGzW24vltn4m4fjKVqzz_r2gLXh0W6FvZPV5fRrWrW9hjqZj25JwM-W1DHfTq6j_ZYKW3Y0Vcj4zLXNPW19hytc6ZQb5_f1ws6Rj04",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VX2JpB1jrH37Vy1X8Z4NKdC5W2lg-cV5YCWzVN4CDgdq5nR3bW69t95C6lZ3nXW6lXrJr2FdlDXW4rn9_S7jHH5KW36P3qL1rB9j_W2NPYbp9gQZh8N2s0dYXf4nC1N9k0D-RjfwThW5T9jFv1zcXLSW7Jj5102p9S32W6r-ktp97KCWVW7zqF1H6s-p4NW3vFhWk1f1RK2W5tJZ3Y2Ng36KW5KnCnt344GlNW8cXwV12M85ByW2k9Gy66fK6YDW6Y33fl8mky1zW8FN0b48-cZgzW3f_w018L_bVMW83kBdr9lnbGgVpWWjK2-mPszW4jVT_T84W86NW1BsH2X477ryWW3bP4Xp1tQZ5MW69gNGN7v0WSlW4CdHzP4vRvRXW4f5bj18pDDb3W48pt6k5SPSJ1W9kV2J82ghqg0W1LSQp02SyvtqVdmBQs108QXwW9gjp5n99SfgrW2JSxQP6pyPb5W8y-FCY7S3LNWW4dQq3p8hqyjRW5fwHn428BSgBW966hnw97bfrrf1rcjx004",
+        "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VX2JpB1jrH37Vy1X8Z4NKdC5W2lg-cV5YCWzVN4CDgd65nR3bW5BWr2F6lZ3m6V2Y2Yj91YLyBW1Qw11x1j-YM8N3dHQq7klp_VN5x6M11r_H15N6rNrXFw1gmYW73C9gq1VPX_HN5WP0fq7BGChW15chSb55rc4nW9jR-PY7wTQyLW1RsBYV4wCcvwW4XJGrC7QrxY6W7Cjw2n35M96PW87VVkw5XQ1T-W6DKd0M6RQLnbW6G3Y7K5_4XWWW7NgHgx1ntTxWW3tldrP4VS3hsN8WB1wwnN4kvN7c2nF16BZkQW4vLrgB6hCW54V9XV0L7SCz9DW5CM_tL2J1x4dW3cyyCW1ZwP6wW3cC1311r0MzyW6KKZ_p1SKds2W1bnzPF1vRKpsW9gsF3L7n11w-N59D4CzBxwsmVG-zHv2Kmc7FN3L2n_GZffmzN86CGjKkwLc0V_SJdS1pm2b3W86sGhG6GnYprW6WF2Lg3S6395f7CrpK004"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 1,
+      "score": null,
+      "sender_email": "newsletters@biospace.com",
+      "sender": "\"BioPharm Executive | BioSpace\" <newsletters@biospace.com>",
+      "published_at": "Wed, 16 Dec 2026 02:03:19 -0600",
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:gmail",
+        "category:healthcare_daily",
+        "ticker:3320",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:NVS",
+        "subsector:HIT"
+      ]
+    },
     {
       "candidate_id": "a0ab5c6a17001512",
       "run_date": "2026-12-16",
@@ -537,7 +903,7 @@
       ]
     },
     {
-      "candidate_id": "8df40f7c156d732e",
+      "candidate_id": "e102ea309976902e",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Apollo Daily Spark (Torsten Slok)",
@@ -1123,7 +1489,7 @@
       ]
     },
     {
-      "candidate_id": "ecc0f0ba849b7ef9",
+      "candidate_id": "aa34035eed589f02",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Scuttleblurb",
@@ -1181,7 +1547,7 @@
       ]
     },
     {
-      "candidate_id": "3efa5f68de9123eb",
+      "candidate_id": "692c84b1a74bbc74",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Apollo Daily Spark (Torsten Slok)",
@@ -1446,7 +1812,7 @@
       ]
     },
     {
-      "candidate_id": "f23a23c781701617",
+      "candidate_id": "80192603940d2f87",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Scuttleblurb",
@@ -1535,7 +1901,7 @@
       ]
     },
     {
-      "candidate_id": "fab270c25707ca68",
+      "candidate_id": "cc87ed6a9ffd0215",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Apollo Daily Spark (Torsten Slok)",
@@ -1909,7 +2275,7 @@
       ]
     },
     {
-      "candidate_id": "0427bdef40ea123e",
+      "candidate_id": "053b7b6b353110d8",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Apollo Daily Spark (Torsten Slok)",
@@ -2521,7 +2887,7 @@
       ]
     },
     {
-      "candidate_id": "a2258a83005d222a",
+      "candidate_id": "ce078577cab6aede",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Apollo Daily Spark (Torsten Slok)",
@@ -3210,7 +3576,7 @@
       ]
     },
     {
-      "candidate_id": "0f4d73613f8997ec",
+      "candidate_id": "c6b404060921da70",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Scuttleblurb",
@@ -3267,7 +3633,7 @@
       ]
     },
     {
-      "candidate_id": "167a50ba34f2f9c7",
+      "candidate_id": "5e69e8fa64ceb582",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Apollo Daily Spark (Torsten Slok)",
@@ -4112,7 +4478,7 @@
       ]
     },
     {
-      "candidate_id": "3a6e369109a6f103",
+      "candidate_id": "28470436257c93c5",
       "run_date": "2026-12-16",
       "source_type": "gmail",
       "source_name": "Apollo Daily Spark (Torsten Slok)",
@@ -4378,20 +4744,20 @@
   ],
   "tier2_candidates": [
     {
-      "candidate_id": "8730d154162bdacf",
+      "candidate_id": "0445fd3b587e03b1",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "snippet": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "primary_url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "headline": "The End of Anna's Archive",
+      "snippet": "The End of Anna's Archive",
+      "primary_url": "https://annas-archive.gl/",
       "urls": [
-        "https://www.youtube.com/watch?v=1Lka-hNXP74"
+        "https://annas-archive.gl/"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 410,
+      "score": 935,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -4399,25 +4765,25 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:410",
+        "hn_score:935",
         "category:tech_ai"
       ]
     },
     {
-      "candidate_id": "1cfa95debc62cef9",
+      "candidate_id": "bd587aee6cddaeae",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Researcher releases iOS zero-day after no response from Apple",
-      "snippet": "Researcher releases iOS zero-day after no response from Apple",
-      "primary_url": "https://github.com/lostfnm/hotd0g",
+      "headline": "Own Your Phone Initiative",
+      "snippet": "Own Your Phone Initiative",
+      "primary_url": "https://www.ownyourphone.org/",
       "urls": [
-        "https://github.com/lostfnm/hotd0g"
+        "https://www.ownyourphone.org/"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 1964,
+      "score": 64,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -4425,27 +4791,52 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:1964",
+        "hn_score:64",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "119c1bab5cc791c5",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "snippet": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "primary_url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "urls": [
+        "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 107,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:107",
         "category:tech_ai",
-        "ticker:DAY",
-        "ticker:AAPL"
+        "ticker:APP"
       ]
     },
     {
-      "candidate_id": "649591921317c11a",
+      "candidate_id": "0d78844d32d3fa71",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "AI attack tools are making margin calls on tech debt",
-      "snippet": "AI attack tools are making margin calls on tech debt",
-      "primary_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "headline": "Gemini Live 1 and Gemini Live Duplex 1",
+      "snippet": "Gemini Live 1 and Gemini Live Duplex 1",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "urls": [
-        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 82,
+      "score": 48,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -4453,524 +4844,20 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:82",
-        "category:tech_ai",
-        "ticker:ARE",
-        "ticker:TECH",
-        "subsector:Tools"
-      ]
-    },
-    {
-      "candidate_id": "4af5e5d9ef426d56",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "OpenPilot 1.0",
-      "snippet": "OpenPilot 1.0",
-      "primary_url": "https://blog.comma.ai/openpilot1.0/",
-      "urls": [
-        "https://blog.comma.ai/openpilot1.0/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 721,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:721",
+        "hn_score:48",
         "category:tech_ai"
       ]
     },
     {
-      "candidate_id": "b75bdafe06e42f88",
+      "candidate_id": "1db48041f2084fcd",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "snippet": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "primary_url": "https://www.health100.com/phr_privacy_policy",
+      "headline": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "snippet": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "primary_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
       "urls": [
-        "https://www.health100.com/phr_privacy_policy"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 356,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:356",
-        "category:tech_ai",
-        "ticker:HCAT",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "40f44bd057b71efd",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Way faster lossless compression with LLMs",
-      "snippet": "Way faster lossless compression with LLMs",
-      "primary_url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "urls": [
-        "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 82,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:82",
-        "category:tech_ai",
-        "ticker:WAY",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "15ea700e3d1f6ebe",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Gemini Decision 2",
-      "snippet": "Gemini Decision 2",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 315,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:315",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "37cd4de4eb382f79",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "We call upon Congress to protect open source and open-weight A.I.",
-      "snippet": "We call upon Congress to protect open source and open-weight A.I.",
-      "primary_url": "https://openintelligence.foundation/protect-open-models/",
-      "urls": [
-        "https://openintelligence.foundation/protect-open-models/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 578,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:578",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "3659f8ac35de31e8",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "The 'magical' Shell history: Atuin",
-      "snippet": "The 'magical' Shell history: Atuin",
-      "primary_url": "https://swissmakers.ch/en/shell-history-atuin/",
-      "urls": [
-        "https://swissmakers.ch/en/shell-history-atuin/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 14,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:14",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "4e2da7a76d255aaa",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "snippet": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "primary_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "urls": [
-        "https://www.aeaweb.org/articles?id=10.1257/aer.20231366"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 80,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:80",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "b93421724fc562e7",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "MacKenzie Scott donates $1B to Feeding America",
-      "snippet": "MacKenzie Scott donates $1B to Feeding America",
-      "primary_url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-      "urls": [
-        "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 59,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:59",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "297e0ed2a221d8d8",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Go Contributions in the LLM Era",
-      "snippet": "Go Contributions in the LLM Era",
-      "primary_url": "https://go.dev/blog/llm-era",
-      "urls": [
-        "https://go.dev/blog/llm-era"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 378,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:378",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "de2d0bc181967a87",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Reverse Engineering an USB mouse (2024)",
-      "snippet": "Reverse Engineering an USB mouse (2024)",
-      "primary_url": "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/",
-      "urls": [
-        "https://blog.lx862.com/blog/2024-05-13-reverse-engineering-a-mouse/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 21,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:21",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "1fd9dbeceec6f2bc",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
-      "snippet": "Show HN: Undertone \u2013 Offline encrypted messaging using near-ultrasonic sound",
-      "primary_url": "https://sparkyniner.github.io/undertone/",
-      "urls": [
-        "https://sparkyniner.github.io/undertone/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 5,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:5",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "31f369c3c4b30191",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "snippet": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "primary_url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "urls": [
-        "https://jo3-l.dev/posts/chonky-sdk/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 186,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:186",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "b20c9c5b3723d29e",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "ZRuby: A Ruby Implementation in Zig",
-      "snippet": "ZRuby: A Ruby Implementation in Zig",
-      "primary_url": "https://github.com/tenderlove/zruby",
-      "urls": [
-        "https://github.com/tenderlove/zruby"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 228,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:228",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "e25f3e8012dee14d",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-      "snippet": "I Don't Want to Brag but I Solved Cell Phones in the Classroom",
-      "primary_url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "urls": [
-        "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 17,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:17",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "932af82b0d2d8923",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "snippet": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "primary_url": "https://github.com/rfgplk/fibmalloc",
-      "urls": [
-        "https://github.com/rfgplk/fibmalloc"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 159,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:159",
-        "category:tech_ai",
-        "ticker:PINC",
-        "subsector:Other"
-      ]
-    },
-    {
-      "candidate_id": "3020fce2079b6aab",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "AI was cheap until we couldn't work without it",
-      "snippet": "AI was cheap until we couldn't work without it",
-      "primary_url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "urls": [
-        "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 152,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:152",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "7f102d95f70e6a9a",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Statement on Blacklight Findings",
-      "snippet": "Statement on Blacklight Findings",
-      "primary_url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-      "urls": [
-        "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 88,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:88",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "6e7f7b1ddde9ba6e",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Lyria 4: Evolving music generation into co-production",
-      "snippet": "Lyria 4: Evolving music generation into co-production",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 89,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:89",
-        "category:tech_ai",
-        "ticker:GBIO"
-      ]
-    },
-    {
-      "candidate_id": "aa244f57489d2f21",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Grow in the Dark",
-      "snippet": "Grow in the Dark",
-      "primary_url": "https://ambrook.com/offrange/environment/grow-in-the-dark",
-      "urls": [
-        "https://ambrook.com/offrange/environment/grow-in-the-dark"
-      ],
-      "category": "tech_ai",
-      "priority": "normal",
-      "tier": 2,
-      "score": 6,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "hn_score:6",
-        "category:tech_ai"
-      ]
-    },
-    {
-      "candidate_id": "7a3aac49f5da7835",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Hacker News",
-      "headline": "Why scientists can't recreate the sound of Stradivarius violins",
-      "snippet": "Why scientists can't recreate the sound of Stradivarius violins",
-      "primary_url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-      "urls": [
-        "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html"
+        "https://redis.io/blog/security-incident-redis-development-systems-122026/"
       ],
       "category": "tech_ai",
       "priority": "normal",
@@ -4988,20 +4875,20 @@
       ]
     },
     {
-      "candidate_id": "c165fbea97af556d",
+      "candidate_id": "b0d0de140ef45d90",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "snippet": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "primary_url": "https://github.com/cleett/amda",
+      "headline": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+      "snippet": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+      "primary_url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
       "urls": [
-        "https://github.com/cleett/amda"
+        "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 137,
+      "score": 57,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -5009,25 +4896,25 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:137",
+        "hn_score:57",
         "category:tech_ai"
       ]
     },
     {
-      "candidate_id": "9e8876c0ff3669aa",
+      "candidate_id": "b5cbfef4846fca1b",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "I found a bird in Gaussian primes",
-      "snippet": "I found a bird in Gaussian primes",
-      "primary_url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "headline": "Micron and Apple expand partnership with American-made memory",
+      "snippet": "Micron and Apple expand partnership with American-made memory",
+      "primary_url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
       "urls": [
-        "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/"
+        "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 77,
+      "score": 341,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -5035,26 +4922,28 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:77",
+        "hn_score:341",
         "category:tech_ai",
-        "ticker:PRME"
+        "ticker:AAPL",
+        "ticker:AMWL",
+        "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "7df145da7163b955",
+      "candidate_id": "421e52fcd2e75a56",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Sprites 2",
-      "snippet": "Sprites 2",
-      "primary_url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "headline": "AI undermines decades of research on effective problem solving",
+      "snippet": "AI undermines decades of research on effective problem solving",
+      "primary_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "urls": [
-        "https://docs.fly.io/sprites/sprites-2/overview"
+        "https://www.fast.ai/posts/2026-12-09-problem-finding/"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 125,
+      "score": 215,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -5062,25 +4951,25 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:125",
+        "hn_score:215",
         "category:tech_ai"
       ]
     },
     {
-      "candidate_id": "ff2aea3f2ccddfdc",
+      "candidate_id": "e8c4fbbadabd0200",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "snippet": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "primary_url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "headline": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "snippet": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "primary_url": "https://github.com/saadkamal/opensky",
       "urls": [
-        "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html"
+        "https://github.com/saadkamal/opensky"
       ],
       "category": "tech_ai",
       "priority": "normal",
       "tier": 2,
-      "score": 162,
+      "score": 308,
       "sender_email": null,
       "sender": null,
       "published_at": null,
@@ -5088,22 +4977,308 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "hn_score:162",
-        "category:tech_ai",
-        "ticker:BSX",
-        "subsector:LC MedTech"
+        "hn_score:308",
+        "category:tech_ai"
       ]
     },
     {
-      "candidate_id": "e691808818d8d41c",
+      "candidate_id": "923520458679de08",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Hacker News",
-      "headline": "Understanding the limits of Python function inspection",
-      "snippet": "Understanding the limits of Python function inspection",
-      "primary_url": "https://dhruvahuja.me/posts/python-function-inspection/",
+      "headline": "Gemini Titanium",
+      "snippet": "Gemini Titanium",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "urls": [
-        "https://dhruvahuja.me/posts/python-function-inspection/"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 542,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:542",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "7434169a9a458ca8",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Xorg-Server 26.1.0",
+      "snippet": "Xorg-Server 26.1.0",
+      "primary_url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "urls": [
+        "https://lists.x.org/archives/xorg-announce/2026-December/003775.html"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 20,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:20",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "2a79af4f17697377",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Allstate has been attacked almost continuously by AI tools",
+      "snippet": "Allstate has been attacked almost continuously by AI tools",
+      "primary_url": "https://www.allstate.com/serviceupdate",
+      "urls": [
+        "https://www.allstate.com/serviceupdate"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 320,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:320",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "edce7d5785bd8f22",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+      "snippet": "SDR32 \u2013 A Modern RTL-SDR Alternative",
+      "primary_url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "urls": [
+        "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 56,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:56",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "08f526cabba50328",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "snippet": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "primary_url": "https://www.workatastartup.com/jobs/130698",
+      "urls": [
+        "https://www.workatastartup.com/jobs/130698"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 1,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:1",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "64ca85cb848d9e54",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "snippet": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "primary_url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
+      "urls": [
+        "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 49,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:49",
+        "category:tech_ai",
+        "ticker:SNOW"
+      ]
+    },
+    {
+      "candidate_id": "4f437307ba5c17dd",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Decoupling the Unix Dynamic Linker from the C Library",
+      "snippet": "Decoupling the Unix Dynamic Linker from the C Library",
+      "primary_url": "https://arxiv.org/abs/2612.23815",
+      "urls": [
+        "https://arxiv.org/abs/2612.23815"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 187,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:187",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "d4079a01c2e7d44f",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "LoomNano: Three tiny transformers you can train from scratch",
+      "snippet": "LoomNano: Three tiny transformers you can train from scratch",
+      "primary_url": "https://github.com/kaicianflone/LoomNano",
+      "urls": [
+        "https://github.com/kaicianflone/LoomNano"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 51,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:51",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "fa0addacc3d2a62f",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "snippet": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "primary_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "urls": [
+        "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 448,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:448",
+        "category:tech_ai",
+        "ticker:OPT"
+      ]
+    },
+    {
+      "candidate_id": "708059ce93d1efcf",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "snippet": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "primary_url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "urls": [
+        "https://blog.ui.com/article/introducing-unifi-remote"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 248,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:248",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "ee5afd0021f867c2",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Muse Ember 1.1",
+      "snippet": "Muse Ember 1.1",
+      "primary_url": "https://dev.meta.ai/models/muse-ember",
+      "urls": [
+        "https://dev.meta.ai/models/muse-ember"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 6,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:6",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "e497f9df024b2718",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "How Redis Stays Fast with a Single-Threaded Event Loop",
+      "snippet": "How Redis Stays Fast with a Single-Threaded Event Loop",
+      "primary_url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+      "urls": [
+        "https://sushantdhiman.dev/blog/redis-decode-2/"
       ],
       "category": "tech_ai",
       "priority": "normal",
@@ -5121,374 +5296,376 @@
       ]
     },
     {
-      "candidate_id": "1b47657906196c7f",
+      "candidate_id": "e4813de95524640d",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "FDA Press Releases",
-      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-      "snippet": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50 years and older who are not already being evaluated for suspected cancer.",
-      "primary_url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "source_name": "Hacker News",
+      "headline": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "snippet": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "primary_url": "https://cloud-lab-lovis.vercel.app",
       "urls": [
-        "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+        "https://cloud-lab-lovis.vercel.app"
       ],
-      "category": "healthcare_daily",
-      "priority": "high",
+      "category": "tech_ai",
+      "priority": "normal",
       "tier": 2,
-      "score": null,
+      "score": 409,
       "sender_email": null,
       "sender": null,
       "published_at": null,
       "body_excerpt": "",
       "link_titles": [],
       "derived_signals": [
-        "priority:high",
         "source_type:tier2",
-        "category:healthcare_daily",
+        "hn_score:409",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "17c297f1d2e3a9e8",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Show HN: A relief map you can pour water on",
+      "snippet": "Show HN: A relief map you can pour water on",
+      "primary_url": "https://tactile.earth/cloudburst/",
+      "urls": [
+        "https://tactile.earth/cloudburst/"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 28,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:28",
+        "category:tech_ai",
+        "ticker:RLF"
+      ]
+    },
+    {
+      "candidate_id": "05133dcd41abf821",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Missouri governor declares state of emergency over escalating cyber threats",
+      "snippet": "Missouri governor declares state of emergency over escalating cyber threats",
+      "primary_url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+      "urls": [
+        "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 79,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:79",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "95195f1198423a91",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "The visual culture of eating spaghetti",
+      "snippet": "The visual culture of eating spaghetti",
+      "primary_url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
+      "urls": [
+        "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 40,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:40",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "3b5052be40f570c7",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "snippet": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "primary_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "urls": [
+        "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 170,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:170",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "f7d3d9bef4675449",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Some final thoughts for the students in my grad programming languages class",
+      "snippet": "Some final thoughts for the students in my grad programming languages class",
+      "primary_url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "urls": [
+        "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 42,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:42",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "fb06295f52290e2f",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "snippet": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "primary_url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "urls": [
+        "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 159,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:159",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "649591921317c11a",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "AI attack tools are making margin calls on tech debt",
+      "snippet": "AI attack tools are making margin calls on tech debt",
+      "primary_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "urls": [
+        "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 480,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:480",
+        "category:tech_ai",
         "ticker:ARE",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "07dc1f4596f6239c",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "FDA Press Releases",
-      "headline": "FDA Approves First Treatment for Severe Sj\u00f6gren\u2019s Disease, a Chronic Autoimmune Condition",
-      "snippet": "FDA Approves First Treatment for Severe Sj\u00f6gren\u2019s Disease, a Chronic Autoimmune Condition",
-      "primary_url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
-      "urls": [
-        "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
-      ],
-      "category": "healthcare_daily",
-      "priority": "high",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "priority:high",
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "314e5814feb71a5b",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "BioPharma Dive",
-      "headline": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-      "snippet": "The acquisition hands&nbsp;AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
-      "primary_url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
-      "urls": [
-        "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:DRUG",
-        "ticker:RARE",
-        "ticker:AZN",
-        "ticker:GENB",
-        "ticker:HCAT",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "62807ebb97e7c7d7",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "BioPharma Dive",
-      "headline": "Merck\u2019s next-gen immune drug \u2018underwhelms\u2019 in ulcerative colitis study",
-      "snippet": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug&rsquo;s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
-      "primary_url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-      "urls": [
-        "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:DRUG",
-        "ticker:GEN",
-        "ticker:WELL",
-        "ticker:DGX",
-        "ticker:HCAT",
-        "subsector:Labs",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "8caa7013b3582c26",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "STAT+: ASH highlights: AstraZeneca aims to help CAR-T reach its potential, and Novo sickle cell drug shows promise",
-      "snippet": "Highlights from the biggest hematology meeting of the year.",
-      "primary_url": "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/ash-highlights-astrazeneca-cart-cancer-novo-sickle-cell-therapy/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:DRUG",
-        "ticker:AZN",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "cf7a06126faca21b",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "STAT+: Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
-      "snippet": "Sanders plans to push for FDA reforms, and for lower drug prices.",
-      "primary_url": "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/bernie-sanders-fda-reform-drug-price-cuts-pdufa-process/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:BILL",
-        "ticker:DRUG",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "5c19de431bc8b20b",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "STAT+: FDA grants broad approval to Grail\u2019s cancer detection blood test",
-      "snippet": "The FDA for the first time has approved a test meant to screen for multiple types of cancer, green-lighting the Galleri test developed by Grail.",
-      "primary_url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "6efd56d66c4285db",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "STAT+: Medicare\u2019s obesity drug pilot cost almost $900 million in five months, attracts 1.1 million seniors",
-      "snippet": "The government is on track to spend billions to offer weight loss drugs in a Medicare pilot program.",
-      "primary_url": "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/medicare-50-dollar-weight-loss-drug-program-tops-1-million-enrollees/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:DRUG",
-        "ticker:FIVE",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "f5ef7676f3fd242c",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "STAT+: Novartis drug cleared for severe autoimmune disease",
-      "snippet": "Novartis's drug Khondaya has won FDA approval as a treatment for Sj\u00f6gren's disease, becoming the first targeted drug for the autoimmune condition.",
-      "primary_url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:DRUG",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:NVS",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "9fc58d96c9c78c70",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "Congress bans disability discrimination in organ transplants",
-      "snippet": "Congress passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, which bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
-      "primary_url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:SCI",
-        "subsector:HIT",
-        "subsector:Deathcare"
-      ]
-    },
-    {
-      "candidate_id": "d487db4aaa75587b",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "STAT+: Major health package is in Senate\u2019s hands",
-      "snippet": "The House passed a major health package, and the Senate prepares to vote on a delay to SNAP cuts.",
-      "primary_url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:RPTX",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "1150f7f6745581d8",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "STAT News",
-      "headline": "STAT+: The top earning health tech CEOs",
-      "snippet": "In this edition of STAT's Health Tech: Top health tech CEO pay, Nobel laureate David Baker faces allegations of fake data, and more",
-      "primary_url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
-      "urls": [
-        "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
         "ticker:TECH",
+        "subsector:Tools"
+      ]
+    },
+    {
+      "candidate_id": "760cd7a45316e985",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Hacker News",
+      "headline": "Wiki-numbers: Every number in English Wikipedia",
+      "snippet": "Wiki-numbers: Every number in English Wikipedia",
+      "primary_url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+      "urls": [
+        "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative"
+      ],
+      "category": "tech_ai",
+      "priority": "normal",
+      "tier": 2,
+      "score": 69,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "hn_score:69",
+        "category:tech_ai"
+      ]
+    },
+    {
+      "candidate_id": "eb59bcaa32bbf891",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "BioPharma Dive",
+      "headline": "Alkermes pops on new data for sleep drug",
+      "snippet": "Results from a study focused on &ldquo;idiopathic hypersomnia&rdquo; reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity.",
+      "primary_url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+      "urls": [
+        "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:ALKS",
         "ticker:HCAT",
         "ticker:HR",
-        "subsector:Tools",
+        "ticker:PSG",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "b520f7b5cb5c9043",
+      "candidate_id": "043efc648f9e6de1",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "Becker's Hospital Review",
-      "headline": "Hackensack Meridian CEO on healthcare affordability: \u2018We need to start from scratch\u2019",
-      "snippet": "The healthcare affordability crisis is serious but solvable, according to Bob Garrett, president and CEO of Edison, N.J.-based Hackensack Meridian Health. Mr. Garrett spoke at the Wall Street Journal Leadership Institute CEO Council Summit, which took place Dec. 7-8, and shared his views on what it ",
-      "primary_url": "https://www.beckershospitalreview.com/hospital-management-administration/hackensack-meridian-ceo-on-healthcare-affordability-we-need-to-start-from-scratch/",
+      "source_name": "BioPharma Dive",
+      "headline": "Xenon bounces back with surprise win in depression study",
+      "snippet": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future.",
+      "primary_url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
       "urls": [
-        "https://www.beckershospitalreview.com/hospital-management-administration/hackensack-meridian-ceo-on-healthcare-affordability-we-need-to-start-from-scratch/"
+        "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:PSG",
+        "ticker:XENE",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "e139b1f332d34bdd",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "BioPharma Dive",
+      "headline": "Adicet cuts staff, gives up on autoimmune cell therapy",
+      "snippet": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on &ldquo;in vivo&rdquo; cancer cell therapies not yet in the clinic.",
+      "primary_url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+      "urls": [
+        "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:ACET",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:PSG",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "a3c2fc8aaf408078",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "BioPharma Dive",
+      "headline": "Absci dips on \u2018noisy\u2019 hair loss data; Capricor CEO resigns",
+      "snippet": "An AI-designed drug demonstrated &ldquo;proof-of-concept&rdquo; in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors.",
+      "primary_url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+      "urls": [
+        "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:ABSI",
+        "ticker:CAPR",
+        "ticker:DSGN",
+        "ticker:HCAT",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "1a8667d7340a0eff",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehler-Danlos",
+      "snippet": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehler-Danlos syndrome.",
+      "primary_url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5504,20 +5681,342 @@
         "category:healthcare_daily",
         "ticker:HCAT",
         "ticker:HR",
-        "ticker:SMMT",
+        "ticker:MPW",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "6f74ce3e357f4f15",
+      "candidate_id": "8c678503eed97602",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "STAT+: Were your 2026 health AI predictions right?",
+      "snippet": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+      "primary_url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "51e9d772b71e2ad3",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+      "snippet": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+      "primary_url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "04b1bc1933abaced",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+      "snippet": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+      "primary_url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:ARE",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "4d63cd103e0fe152",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "STAT+: Medicare\u2019s obesity drug pilot is taking off, but unequally",
+      "snippet": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
+      "primary_url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "dbf69903f4f62e62",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "STAT+: Pharmalittle: We\u2019re reading about a GSK data licensing deal, the FDA user fee system, and more",
+      "snippet": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
+      "primary_url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:GSK",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:PSG",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "b4987d2d29402a63",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
+      "snippet": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
+      "primary_url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:DRUG",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:PSG",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "bde52a2c7f8d0c52",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "STAT News",
+      "headline": "Senate hearing puts pressure on whole-leaf kratom",
+      "snippet": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
+      "primary_url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
+      "urls": [
+        "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "0de2e808fb0b07a9",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Life Sciences VC",
+      "headline": "Call to Arms:\u00a0Stop Disastrous Expansion of the Inflation Reduction Act Before It\u2019s Too Late",
+      "snippet": "By Alex Harding, CEO of a stealth-stage biotech as part of the From The Trenches feature of LifeSciVC I first met Michael (not his real name) as a medical resident late one evening when I wheeled an ultrasound into his The post Call to Arms: Stop Disastrous Expansion of the Inflation Reduction Act B",
+      "primary_url": "https://lifescivc.com/2026/12/call-to-arms-stop-disastrous-expansion-of-the-inflation-reduction-act-before-its-too-late/?utm_source=rss&utm_medium=rss&utm_campaign=call-to-arms-stop-disastrous-expansion-of-the-inflation-reduction-act-before-its-too-late",
+      "urls": [
+        "https://lifescivc.com/2026/12/call-to-arms-stop-disastrous-expansion-of-the-inflation-reduction-act-before-its-too-late/?utm_source=rss&utm_medium=rss&utm_campaign=call-to-arms-stop-disastrous-expansion-of-the-inflation-reduction-act-before-its-too-late"
+      ],
+      "category": "healthcare_weekly",
+      "priority": "high",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "priority:high",
+        "source_type:tier2",
+        "category:healthcare_weekly",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:MPW",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "4f8953f612fceffa",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Becker's Hospital Review",
-      "headline": "29 CFO moves at HCA in 2026",
-      "snippet": "Nashville, Tenn.-based&#160;HCA Healthcare&#160;is a 190-hospital, for-profit system that reported $75.6 billion in revenues in 2025. Here are the CFO and assistant CFO leadership changes the system and its affiliates have seen in 2026: 1. Hunter Adams was promoted to CFO and Philip Minea was promot",
-      "primary_url": "https://www.beckershospitalreview.com/hospital-executive-moves/5-cfo-moves-at-hca-in-2026/",
+      "headline": "Children\u2019s Wisconsin taps Froedtert exec as CNO",
+      "snippet": "Milwaukee-based Children&#8217;s Wisconsin has named Paula Schmidt, MSN, RN, chief nursing officer. She returns to the system where she started her nursing career, after eight years at Froedtert Hospital. Ms. Schmidt succeeds Nancy Korom, MSN, RN, who is retiring after 42 years with Children&#8217;s",
+      "primary_url": "https://www.beckershospitalreview.com/hospital-executive-moves/childrens-wisconsin-taps-froedtert-exec-as-cno/",
       "urls": [
-        "https://www.beckershospitalreview.com/hospital-executive-moves/5-cfo-moves-at-hca-in-2026/"
+        "https://www.beckershospitalreview.com/hospital-executive-moves/childrens-wisconsin-taps-froedtert-exec-as-cno/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "1ffb1913507fb1d9",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Hospital Review",
+      "headline": "UT Dell Medicine names chief administrative officer",
+      "snippet": "Ryan Johnson has been named chief administrative officer of Austin-based UT Dell Medicine and Dell Medical School, effective Jan. 1. Mr. Johnson will succeed Michael Ryan, who has held the role since 2025, according to a Dec. 16 news release. He joined Dell Medical School in 2023 as its inaugural CO",
+      "primary_url": "https://www.beckershospitalreview.com/hospital-executive-moves/ut-dell-medicine-names-chief-administrative-officer/",
+      "urls": [
+        "https://www.beckershospitalreview.com/hospital-executive-moves/ut-dell-medicine-names-chief-administrative-officer/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:JAN",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:JNJ",
+        "ticker:MPW",
+        "subsector:Senior Housing REIT",
+        "subsector:HIT",
+        "subsector:LC MedTech"
+      ]
+    },
+    {
+      "candidate_id": "bc5656dee40dee91",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Hospital Review",
+      "headline": "Green, yellow, red: How 1 children\u2019s hospital got past \u2018I\u2019m OK\u2019 in daily huddles",
+      "snippet": "At Valhalla, N.Y.-based Blythedale Children&#8217;s Hospital, the daily huddle had a familiar refrain. When department leaders took their turn to report, many said they were OK. &#8220;We got a lot of &#8216;I&#8217;m OK,&#8217; or &#8216;I am short-staffed, but I&#8217;m OK,&#8217; or &#8216;we&#82",
+      "primary_url": "https://www.beckershospitalreview.com/quality/patient-safety-outcomes/green-yellow-red-how-1-childrens-hospital-got-past-im-ok-in-daily-huddles/",
+      "urls": [
+        "https://www.beckershospitalreview.com/quality/patient-safety-outcomes/green-yellow-red-how-1-childrens-hospital-got-past-im-ok-in-daily-huddles/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "3a7960ecf756a71b",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Hospital Review",
+      "headline": "Access is healthcare\u2019s most important growth strategy",
+      "snippet": "Healthcare leaders do not need another reminder that we are operating under pressure. Workforce constraints, rising costs, shifting consumer expectations and persistent barriers to care are forcing health systems to make difficult choices about where to invest and how to grow. In this environment, g",
+      "primary_url": "https://www.beckershospitalreview.com/hospital-management-administration/access-is-healthcares-most-important-growth-strategy/",
+      "urls": [
+        "https://www.beckershospitalreview.com/hospital-management-administration/access-is-healthcares-most-important-growth-strategy/"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5532,23 +6031,52 @@
         "source_type:tier2",
         "category:healthcare_daily",
         "ticker:ARE",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "f771ceecd2e0cef6",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Hospital Review",
+      "headline": "From 31.1% to -3%: 39 health systems ranked by Q3 operating margins",
+      "snippet": "Operating margins at health systems widely varied in the third quarter of 2026. For-profit operators led the group, while a handful of systems slipped into the red. Tenet Healthcare saw the highest operating margin, 31.1%, on $5.6 billion in revenue, and HCA Healthcare saw an 11.9% margin on $19.8 b",
+      "primary_url": "https://www.beckershospitalreview.com/finance/from-31-1-to-3-20-health-systems-ranked-by-q3-operating-margins/",
+      "urls": [
+        "https://www.beckershospitalreview.com/finance/from-31-1-to-3-20-health-systems-ranked-by-q3-operating-margins/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
         "ticker:HCA",
         "ticker:HCAT",
         "ticker:HR",
+        "ticker:THC",
         "subsector:Hospitals",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "c94692aca7b6dcdb",
+      "candidate_id": "78a6040455e9e560",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Becker's Hospital Review",
-      "headline": "Providence\u2019s path to a $1.1B gift began with $50",
-      "snippet": "For Renton, Wash.-based Providence, philanthropy has become an increasingly important part of its revenue diversification strategy. In September, Providence announced one of the largest gifts ever made to a U.S. healthcare organization: a $1.1 billion commitment from Nike co-founder Phil Knight and ",
-      "primary_url": "https://www.beckershospitalreview.com/capital/providences-path-to-a-1-1b-gift-began-with-50/",
+      "headline": "Ochsner chief supply chain officer heads to UCSF Health",
+      "snippet": "Mark French has been named vice president and chief supply chain and procurement officer at San Francisco-based UCSF Health, effective Jan. 25, according to a Dec. 16 LinkedIn post. Mr. French currently serves as chief supply chain officer for New Orleans-based Ochsner Health, according to his Linke",
+      "primary_url": "https://www.beckershospitalreview.com/hospital-executive-moves/ochsner-chief-supply-chain-officer-heads-to-ucsf-health/",
       "urls": [
-        "https://www.beckershospitalreview.com/capital/providences-path-to-a-1-1b-gift-began-with-50/"
+        "https://www.beckershospitalreview.com/hospital-executive-moves/ochsner-chief-supply-chain-officer-heads-to-ucsf-health/"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5562,21 +6090,23 @@
       "derived_signals": [
         "source_type:tier2",
         "category:healthcare_daily",
+        "ticker:JAN",
         "ticker:HCAT",
         "ticker:HR",
+        "subsector:Senior Housing REIT",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "4c7f65f9b64231bc",
+      "candidate_id": "3904a48b6e4c575c",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Becker's Hospital Review",
-      "headline": "North Carolina hospital loses email access in cybersecurity incident",
-      "snippet": "Southport, N.C.-based Dosher Memorial Hospital lost access to its email systems after it found a cybersecurity incident affecting its network on the morning of Dec. 14. The hospital said in a notice on its website that it switched to its established downtime protocols as soon as it found the inciden",
-      "primary_url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/north-carolina-hospital-loses-email-access-in-cybersecurity-incident/",
+      "headline": "Maryland awards $25M to safety-net clinics ahead of Medicaid coverage losses",
+      "snippet": "The Maryland Health Care Commission is sending $25 million to safety-net primary care providers. The state expects federal changes under HR1 to leave more residents uninsured. The MHCC announced awards in a Dec. 16 news release for its Uncompensated Care Grant Program. Every federally qualified heal",
+      "primary_url": "https://www.beckershospitalreview.com/finance/maryland-awards-25m-to-safety-net-clinics-ahead-of-medicaid-coverage-losses/",
       "urls": [
-        "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/north-carolina-hospital-loses-email-access-in-cybersecurity-incident/"
+        "https://www.beckershospitalreview.com/finance/maryland-awards-25m-to-safety-net-clinics-ahead-of-medicaid-coverage-losses/"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5590,23 +6120,22 @@
       "derived_signals": [
         "source_type:tier2",
         "category:healthcare_daily",
-        "ticker:SOON",
+        "ticker:NET",
         "ticker:HCAT",
         "ticker:HR",
-        "subsector:Hearing Aid",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "6771c313f2036990",
+      "candidate_id": "5c9739c4093f9c55",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "Becker's Hospital Review",
-      "headline": "Atrium Health Wake Forest Baptist, Novant, Cone weigh appeals after state splits 103 Forsyth County beds",
-      "snippet": "Novant Health and Cone Health are considering whether to appeal North Carolina regulators&#8217; decision to give each of three health systems a fraction of the acute care beds it sought in Forsyth County. The North Carolina Department of Health and Human Services found that Forsyth and Yadkin count",
-      "primary_url": "https://www.beckershospitalreview.com/legal-regulatory-issues/atrium-health-wake-forest-baptist-novant-cone-weigh-appeals-after-state-splits-103-forsyth-county-beds/",
+      "headline": "What 7 health system CHROs are adding to their job descriptions in 2027",
+      "snippet": "Responsibilities once distributed across the C-suite \u2014 shaping enterprise strategy, governing AI adoption, redesigning how work gets done, controlling labor costs \u2014 are increasingly landing on the CHRO&#8217;s desk. The role is expanding faster than its title suggests, driven by staffing pressures, ",
+      "primary_url": "https://www.beckershospitalreview.com/workforce/what-7-health-system-chros-are-adding-to-their-job-descriptions-in-2027/",
       "urls": [
-        "https://www.beckershospitalreview.com/legal-regulatory-issues/atrium-health-wake-forest-baptist-novant-cone-weigh-appeals-after-state-splits-103-forsyth-county-beds/"
+        "https://www.beckershospitalreview.com/workforce/what-7-health-system-chros-are-adding-to-their-job-descriptions-in-2027/"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5621,101 +6150,134 @@
         "source_type:tier2",
         "category:healthcare_daily",
         "ticker:ARE",
+        "ticker:DSGN",
         "ticker:HCAT",
         "ticker:HR",
-        "ticker:RNA",
+        "ticker:OPCH",
+        "subsector:HIT",
+        "subsector:Post-Acute"
+      ]
+    },
+    {
+      "candidate_id": "96db68cb3c101988",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Payer Issues",
+      "headline": "Government-run healthcare hits 53% approval: Gallup",
+      "snippet": "Fifty-three percent of U.S. adults favor a government-run healthcare system over one based mostly on private insurance, the first time a majority has done so over a 16-year trend, according to a Gallup poll published Dec. 16. Support for government-run healthcare rose from 46% last year, with 42% fa",
+      "primary_url": "https://www.beckerspayer.com/research-analysis/government-run-healthcare-hits-53-approval-gallup/",
+      "urls": [
+        "https://www.beckerspayer.com/research-analysis/government-run-healthcare-hits-53-approval-gallup/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "dac3fe23816a0316",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Payer Issues",
+      "headline": "CMS pushes enrollment deadline for ACA federal marketplace",
+      "snippet": "CMS is extending the federal ACA open enrollment period for 2027 coverage, the agency confirmed to Becker&#8217;s Dec. 16. Consumers can choose and enroll in plans on or before Dec. 22 for coverage effective Jan. 1. After that initial cutoff, consumers can sign up on or before Jan. 31 for coverage e",
+      "primary_url": "https://www.beckerspayer.com/payer/aca/cms-pushes-enrollment-deadline-for-aca-federal-marketplace/",
+      "urls": [
+        "https://www.beckerspayer.com/payer/aca/cms-pushes-enrollment-deadline-for-aca-federal-marketplace/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:JAN",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:Senior Housing REIT",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "3270bf5976899498",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Payer Issues",
+      "headline": "UnitedHealth to reorganize Optum pharmacy assets, projects no Medicare Advantage growth in 2027",
+      "snippet": "UnitedHealth is shuffling its pharmacy businesses across Optum and it expects no membership growth for its Medicare Advantage business next year, executives said Dec. 16 at the company&#8217;s annual investor presentation. A day prior, UnitedHealth released its 2027 financial outlook, calling for mo",
+      "primary_url": "https://www.beckerspayer.com/payer/unitedhealth-to-reorganize-optum-pharmacy-business-projects-no-medicare-advantage-growth-in-2027/",
+      "urls": [
+        "https://www.beckerspayer.com/payer/unitedhealth-to-reorganize-optum-pharmacy-business-projects-no-medicare-advantage-growth-in-2027/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:DAY",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:OTLK",
+        "ticker:PSG",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "2ec66e7d70593f28",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Becker's Payer Issues",
+      "headline": "Elevance axes deductibles, copays in new plan for employers",
+      "snippet": "In 2027, Elevance Health plans to introduce Clear Choice Flex, an alternative health plan that lacks traditional medical deductibles and copays. According to a Dec. 16 news release, the plan includes an employer-funded digital healthcare wallet that can be used for eligible medical services and pres",
+      "primary_url": "https://www.beckerspayer.com/payer/employer-sponsored/elevance-axes-deductibles-copays-in-new-plan-for-employers/",
+      "urls": [
+        "https://www.beckerspayer.com/payer/employer-sponsored/elevance-axes-deductibles-copays-in-new-plan-for-employers/"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:ELV",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:MPW",
         "ticker:SCI",
+        "subsector:Mgd Care",
         "subsector:HIT",
         "subsector:Deathcare"
-      ]
-    },
-    {
-      "candidate_id": "0b749fd7a66480f0",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Becker's Hospital Review",
-      "headline": "OHSU faces $90M cut in proposed Oregon budget",
-      "snippet": "Portland-based Oregon Health &#38; Science University could lose about $90 million under Oregon Gov. Tina Kotek&#8217;s preliminary 2027-29 budget proposal, Oregon Public Broadcasting reported Dec. 11. The governor&#8217;s recommended budget is the first step in the state&#8217;s budget process. Law",
-      "primary_url": "https://www.beckershospitalreview.com/finance/ohsu-faces-90m-cut-in-proposed-oregon-budget/",
-      "urls": [
-        "https://www.beckershospitalreview.com/finance/ohsu-faces-90m-cut-in-proposed-oregon-budget/"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:LAW",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "1acebc898aae078f",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Becker's Hospital Review",
-      "headline": "7 recent hospital, health system COO exits",
-      "snippet": "As the COO role evolves \u2014 including increasing in complexity \u2014 several hospitals and health systems across the U.S. have seen COO exits in 2026, including retirements and transitions to new roles. Today&#8217;s healthcare COO requires new skills and a broader range of responsibilities as care shifts",
-      "primary_url": "https://www.beckershospitalreview.com/hospital-executive-moves/19-recent-hospital-health-system-coo-exits/",
-      "urls": [
-        "https://www.beckershospitalreview.com/hospital-executive-moves/19-recent-hospital-health-system-coo-exits/"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:COO",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:CCRN",
-        "subsector:Contact Lenses / Surgical",
-        "subsector:HIT",
-        "subsector:Nurse staffing"
-      ]
-    },
-    {
-      "candidate_id": "dbe2b281c9873153",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Becker's Hospital Review",
-      "headline": "Tampa General CEO: AI should give clinicians time back, not take jobs",
-      "snippet": "Florida patients can wait about three months for a first visit with a primary care physician, according to John Couris, president and CEO of Tampa (Fla.) General Hospital. He thinks an AI-enabled virtual clinic launching in early 2027 can cut that wait roughly in half, and he said it won&#8217;t com",
-      "primary_url": "https://www.beckershospitalreview.com/finance/tampa-general-ceo-ai-should-give-clinicians-time-back-not-take-jobs/",
-      "urls": [
-        "https://www.beckershospitalreview.com/finance/tampa-general-ceo-ai-should-give-clinicians-time-back-not-take-jobs/"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
       ]
     },
     {
@@ -5840,15 +6402,109 @@
       ]
     },
     {
-      "candidate_id": "72cdfebbd22b5f31",
+      "candidate_id": "226780642e6db916",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "Becker's Payer Issues",
-      "headline": "Florida Blue\u2019s Central Florida market president to step down after 20 years with payer",
-      "snippet": "Tanya Hill, who became Central Florida market president at Jacksonville-based Florida Blue in February, is leaving the company through its voluntary separation program, a spokesperson confirmed to Becker&#8217;s Dec. 14. Ms. Hill, who has been with Florida Blue for 20 years, will stay with the payer",
-      "primary_url": "https://www.beckerspayer.com/executive-moves/florida-blues-central-florida-market-president-steps-down-less-than-a-year-into-role/",
+      "source_name": "Fierce Healthcare",
+      "headline": "<a href=\"https://www.fiercehealthcare.com/payers/unitedhealth-shift-specialty-pharmacy-home-delivery-optum-health-unit\" hreflang=\"en\">UnitedHealth to shift specialty pharmacy, home delivery to Optum Health unit</a>",
+      "snippet": "Industry giant UnitedHealth Group will shift its specialty pharmacy and home delivery services into its Optum Health unit, it announced as part of an investor event on Tuesday.",
+      "primary_url": "https://www.fiercehealthcare.com/payers/unitedhealth-shift-specialty-pharmacy-home-delivery-optum-health-unit",
       "urls": [
-        "https://www.beckerspayer.com/executive-moves/florida-blues-central-florida-market-president-steps-down-less-than-a-year-into-role/"
+        "https://www.fiercehealthcare.com/payers/unitedhealth-shift-specialty-pharmacy-home-delivery-optum-health-unit"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:HCAT",
+        "ticker:HR",
+        "ticker:PSG",
+        "ticker:SCI",
+        "ticker:UNH",
+        "subsector:HIT",
+        "subsector:Deathcare",
+        "subsector:Mgd Care"
+      ]
+    },
+    {
+      "candidate_id": "54797c953665951a",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Fierce Healthcare",
+      "headline": "<a href=\"https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22\" hreflang=\"en\">CMS extends ACA enrollment deadline to Dec. 22</a>",
+      "snippet": "The Trump administration has quietly extended the deadline for initial sign ups on the Affordable Care Act's exchanges.",
+      "primary_url": "https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22",
+      "urls": [
+        "https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:UPS",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "e952be1ba9c4ec16",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Fierce Healthcare",
+      "headline": "<a href=\"https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare\" hreflang=\"en\">Chutes &amp; Ladders\u2014Encompass Health, Froedtert ThedaCare CEOs stepping down</a>",
+      "snippet": "Welcome to this week's Chutes &amp; Ladders, our roundup of hirings, firings and retirings throughout the industry. Please submit the good news\u2014or the bad\u2014from your shop, and we will feature it here at the end of each week.",
+      "primary_url": "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare",
+      "urls": [
+        "https://www.fiercehealthcare.com/providers/chutes-ladders-2026-hires-departures-firings-retirements-ceo-executives-healthcare"
+      ],
+      "category": "healthcare_daily",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:healthcare_daily",
+        "ticker:SHOP",
+        "ticker:CMPX",
+        "ticker:EHC",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:Post-Acute",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "f10303f81996a3de",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "Fierce Healthcare",
+      "headline": "<a href=\"https://www.fiercehealthcare.com/finance/what-value-one-pe-investors-take\" hreflang=\"en\">What is value? One PE investor\u2019s take</a>",
+      "snippet": "Evaluating healthcare companies as an investor is no small task. Here's one investor's take on that process.",
+      "primary_url": "https://www.fiercehealthcare.com/finance/what-value-one-pe-investors-take",
+      "urls": [
+        "https://www.fiercehealthcare.com/finance/what-value-one-pe-investors-take"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5868,15 +6524,15 @@
       ]
     },
     {
-      "candidate_id": "0fda405b25b32bf6",
+      "candidate_id": "df8b8c6bf3d19e99",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "Becker's Payer Issues",
-      "headline": "19 payers suing over 2027 Medicare Advantage star ratings",
-      "snippet": "At least 19 health insurers have now sued CMS over their 2027 Medicare Advantage star ratings, claiming the agency used quality measures that were never formally adopted through the rulemaking process. Combined, the plans say their current ratings will cost them more than $4.3 billion in lost bonus ",
-      "primary_url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/",
+      "source_name": "Fierce Healthcare",
+      "headline": "<a href=\"https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering\" hreflang=\"en\">Elevance Health launches new, deductible-free employer plan offering</a>",
+      "snippet": "Elevance Health is joining the wave of deductible-free alternative health plans with the launch of its new Clear Choice Flex offering.",
+      "primary_url": "https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering",
       "urls": [
-        "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/"
+        "https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5890,23 +6546,23 @@
       "derived_signals": [
         "source_type:tier2",
         "category:healthcare_daily",
-        "ticker:NOW",
-        "ticker:STAR",
+        "ticker:ELV",
         "ticker:HCAT",
         "ticker:HR",
+        "subsector:Mgd Care",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "09e703b712687ae7",
+      "candidate_id": "8a36cdfe48211543",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "Becker's Payer Issues",
-      "headline": "Fitch boosts Aetna\u2019s outlook to \u2018stable\u2019",
-      "snippet": "Fitch Ratings updated Aetna Life Insurance Co.&#8217;s outlook from negative to stable, according to a Dec. 14 report from the credit agency. Fitch reported Aetna&#8217;s negative outlook in 2024. The agency attributed the boost to stronger operating performance, ongoing robust risk-adjusted capital",
-      "primary_url": "https://www.beckerspayer.com/financial/fitch-boosts-aetnas-outlook-to-stable/",
+      "source_name": "Fierce Healthcare",
+      "headline": "<a href=\"https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027\" hreflang=\"en\">Doctronic renews Utah AI sandbox deal, eyes greater AI autonomy in 2027</a>",
+      "snippet": "Doctronic has secured another year in Utah's AI regulatory sandbox and plans to use 2027 to move its AI-powered system for prescription renewals closer to autonomous care.",
+      "primary_url": "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027",
       "urls": [
-        "https://www.beckerspayer.com/financial/fitch-boosts-aetnas-outlook-to-stable/"
+        "https://www.fiercehealthcare.com/ai-and-machine-learning/doctronic-renews-utah-ai-sandbox-deal-eyes-greater-ai-autonomy-2027"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5920,22 +6576,23 @@
       "derived_signals": [
         "source_type:tier2",
         "category:healthcare_daily",
+        "ticker:MOVE",
         "ticker:HCAT",
         "ticker:HR",
-        "ticker:OTLK",
+        "subsector:Spine/Ortho",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "01cb11e3c0b4e6aa",
+      "candidate_id": "bf81a93f9be66f4c",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "Becker's Payer Issues",
-      "headline": "House passes health package: 6 things to know",
-      "snippet": "The House passed a bipartisan health package Dec. 14 that would extend Medicare payment programs through 2027, write hospital price transparency requirements into federal law and require electronic prior authorization in Medicare Advantage. The bill, called the Health Care Extenders and Improvement ",
-      "primary_url": "https://www.beckerspayer.com/leadership/house-passes-health-package-6-things-to-know/",
+      "source_name": "Fierce Healthcare",
+      "headline": "<a href=\"https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test\" hreflang=\"en\">Grail\u2019s Galleri gains FDA approval as first multi-cancer detection test</a>",
+      "snippet": "Grail has made it to the finish line with an historic FDA approval for its multi-cancer detection test, making it the first and only U.S. test designed to screen for multiple types of cancer with a single blood draw.",
+      "primary_url": "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
       "urls": [
-        "https://www.beckerspayer.com/leadership/house-passes-health-package-6-things-to-know/"
+        "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test"
       ],
       "category": "healthcare_daily",
       "priority": "normal",
@@ -5949,8 +6606,7 @@
       "derived_signals": [
         "source_type:tier2",
         "category:healthcare_daily",
-        "ticker:BILL",
-        "ticker:LAW",
+        "ticker:DSGN",
         "ticker:HCAT",
         "ticker:HR",
         "subsector:HIT"
@@ -5987,229 +6643,15 @@
       ]
     },
     {
-      "candidate_id": "577138c11b5a6aa6",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Fierce Healthcare",
-      "headline": "<a href=\"https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear\" hreflang=\"en\">CMS touts early success of AI prior auth model but patient impact remains unclear</a>",
-      "snippet": "CMS touting the first six months of its technology-assisted prior authorization model as an early success in reducing unnecessary Medicare services and preventing fraud.",
-      "primary_url": "https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear",
-      "urls": [
-        "https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:TECH",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:SCI",
-        "subsector:Tools",
-        "subsector:HIT",
-        "subsector:Deathcare"
-      ]
-    },
-    {
-      "candidate_id": "48af38132a849a98",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Fierce Healthcare",
-      "headline": "<a href=\"https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements\" hreflang=\"en\">AMA issues guidance on healthcare AI regulatory sandboxes, including 6 'core elements'</a>",
-      "snippet": "The principles seek to guide healthcare AI regulatory sandboxes\u2019 design, governance and evaluation.",
-      "primary_url": "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements",
-      "urls": [
-        "https://www.fiercehealthcare.com/regulatory/ama-issues-guidance-healthcare-ai-regulatory-sandboxes-including-6-core-elements"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:DSGN",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "f00e384700538ef8",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Fierce Healthcare",
-      "headline": "<a href=\"https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group\" hreflang=\"en\">Court dismisses $2.1B Medicare Advantage fraud suit against UnitedHealth Group</a>",
-      "snippet": "UnitedHealth Group emerged victorious in a long-running lawsuit over an alleged $2.1 billion in Medicare fraud.",
-      "primary_url": "https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group",
-      "urls": [
-        "https://www.fiercehealthcare.com/payers/court-dismisses-21b-medicare-advantage-fraud-suit-against-unitedhealth-group"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:UNH",
-        "ticker:UTHR",
-        "subsector:HIT",
-        "subsector:Mgd Care"
-      ]
-    },
-    {
-      "candidate_id": "6b33f3f0e4c88c0f",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Fierce Healthcare",
-      "headline": "<a href=\"https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed\" hreflang=\"en\">Epic, health systems disclose new details in patient data lawsuit as Health Gorilla exits the case</a>",
-      "snippet": "In a newly filed motion, Epic and the other plaintiffs reveal new details about how the companies allegedly obtained and sold sensitive patient health information for financial gain while also attempting to conceal their reasons for taking records from interoperability networks.",
-      "primary_url": "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed",
-      "urls": [
-        "https://www.fiercehealthcare.com/health-tech/epic-health-systems-disclose-new-details-patient-data-lawsuit-health-gorilla-dismissed"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:TECH",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:Tools",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "afec16c493981712",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Fierce Healthcare",
-      "headline": "<a href=\"https://www.fiercehealthcare.com/regulatory/hhs-awards-2185m-strengthen-expand-ccbhcs-nationwide\" hreflang=\"en\">HHS awards $218.5M to strengthen, expand community behavioral health clinics nationwide</a>",
-      "snippet": "Total funding is projected to reach up to $866 million over the next four years, officials said.",
-      "primary_url": "https://www.fiercehealthcare.com/regulatory/hhs-awards-2185m-strengthen-expand-ccbhcs-nationwide",
-      "urls": [
-        "https://www.fiercehealthcare.com/regulatory/hhs-awards-2185m-strengthen-expand-ccbhcs-nationwide"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:CYH",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:U",
-        "subsector:Hospitals",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "242919569f3c4ba3",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Fierce Healthcare",
-      "headline": "<a href=\"https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide\" hreflang=\"en\">Millie rolls out AI-driven clinical operating system for healthcare providers nationwide</a>",
-      "snippet": "Millie OS connects patient interactions with operational workflows that span the entire care journey, including through its AI patient navigator Maia.",
-      "primary_url": "https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide",
-      "urls": [
-        "https://www.fiercehealthcare.com/health-tech/millie-rolls-out-ai-driven-os-healthcare-providers-nationwide"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:MAIA",
-        "ticker:OS",
-        "ticker:TECH",
-        "ticker:DERM",
-        "ticker:HCAT",
-        "subsector:Tools",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "e437b7218fcc6364",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "Fierce Healthcare",
-      "headline": "<a href=\"https://www.fiercehealthcare.com/digital-health/ai-wearables-company-vilo-rolls-out-smart-ring\" hreflang=\"en\">AI wearables company Vilo rolls out smart ring</a>",
-      "snippet": "Built on Signal OS, the Vilo Ring constantly tracks various health metrics, including sleep data, heart rate, temperature and more.",
-      "primary_url": "https://www.fiercehealthcare.com/digital-health/ai-wearables-company-vilo-rolls-out-smart-ring",
-      "urls": [
-        "https://www.fiercehealthcare.com/digital-health/ai-wearables-company-vilo-rolls-out-smart-ring"
-      ],
-      "category": "healthcare_daily",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_daily",
-        "ticker:OS",
-        "ticker:HCAT",
-        "ticker:HR",
-        "subsector:HIT"
-      ]
-    },
-    {
-      "candidate_id": "e3e28e961b56bc1c",
+      "candidate_id": "b6e6ea1d590736a6",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "The Health Care Blog",
-      "headline": "The $240 Gap: You Can Now Shop for a GLP-1 Like Anything Else",
-      "snippet": "By JOHN SAMARAS In November the cheapest cash price we found for a month of branded Wegovy was $299. A pharmacy pays at least $1,302 to buy that same month of Wegovy,Continue reading...",
-      "primary_url": "https://thehealthcareblog.com/blog/2026/12/15/the-240-gap-you-can-now-shop-for-a-glp-1-like-anything-else/",
+      "headline": "Concierge Care for All Podcast 2: The Explanation",
+      "snippet": "To kick off the Concierge Care for All Podcast, this is an explanation from Matthew Holt as to what went wrong with primary care in America and how we can fix it.Continue reading...",
+      "primary_url": "https://thehealthcareblog.com/blog/2026/12/16/concierge-care-for-all-podcast-2-the-explanation/",
       "urls": [
-        "https://thehealthcareblog.com/blog/2026/12/15/the-240-gap-you-can-now-shop-for-a-glp-1-like-anything-else/"
+        "https://thehealthcareblog.com/blog/2026/12/16/concierge-care-for-all-podcast-2-the-explanation/"
       ],
       "category": "healthcare_weekly",
       "priority": "high",
@@ -6224,24 +6666,79 @@
         "priority:high",
         "source_type:tier2",
         "category:healthcare_weekly",
-        "ticker:NOW",
-        "ticker:SHOP",
         "ticker:HCAT",
         "ticker:HR",
-        "ticker:PSG",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "893b3b1e6a14719e",
+      "candidate_id": "c6591cd03350453b",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "The Health Care Blog",
+      "headline": "Concierge Care for All Podcast 1: The Intro",
+      "snippet": "Concierge Care for All is a new podcast from Matthew Holt. He&#8217;s been talking about Concierge Care for All as a policy change for some time. The concept would fit very wellContinue reading...",
+      "primary_url": "https://thehealthcareblog.com/blog/2026/12/16/concierge-care-for-all-podcast-1-the-intro/",
+      "urls": [
+        "https://thehealthcareblog.com/blog/2026/12/16/concierge-care-for-all-podcast-1-the-intro/"
+      ],
+      "category": "healthcare_weekly",
+      "priority": "high",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "priority:high",
+        "source_type:tier2",
+        "category:healthcare_weekly",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "a0ad1349ab2e6760",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "The Health Care Blog",
+      "headline": "The $100 Billion Nobody\u2019s Chasing",
+      "snippet": "By STEVEN GOODMAN The technology to close the specialist gap in rural and urban care deserts already exists. The health systems that treat it as a business line, not a charity, willContinue reading...",
+      "primary_url": "https://thehealthcareblog.com/blog/2026/12/16/the-100-billion-nobodys-chasing/",
+      "urls": [
+        "https://thehealthcareblog.com/blog/2026/12/16/the-100-billion-nobodys-chasing/"
+      ],
+      "category": "healthcare_weekly",
+      "priority": "high",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "priority:high",
+        "source_type:tier2",
+        "category:healthcare_weekly",
+        "ticker:HCAT",
+        "ticker:HR",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "a1c63dd0f4c7504d",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "KFF Health News",
-      "headline": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won\u2019t Be Easy.",
-      "snippet": "Six rural counties in western North Carolina that bore the brunt of Hurricane Helene flipped from red to blue, helping send a Democrat from their district to Congress for the first time in 16 years. They\u2019re still waiting on billions in recovery funding.",
-      "primary_url": "https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/",
+      "headline": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+      "snippet": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don\u2019t meet price limits set by the state.",
+      "primary_url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
       "urls": [
-        "https://kffhealthnews.org/elections/fema-hurricane-helene-recovery-midterm-voters-democrats-flip-north-carolina/"
+        "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/"
       ],
       "category": "healthcare_policy",
       "priority": "normal",
@@ -6255,53 +6752,22 @@
       "derived_signals": [
         "source_type:tier2",
         "category:healthcare_policy",
+        "ticker:LAW",
         "ticker:HCAT",
         "ticker:HR",
         "subsector:HIT"
       ]
     },
     {
-      "candidate_id": "50a9d48940f98e92",
+      "candidate_id": "e43ffd06e6143d6d",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "KFF Health News",
-      "headline": "Confounded by Privacy Protections, RFK Jr. Is Setting Up New Vaccine Monitoring System",
-      "snippet": "Secretary of Health and Human Services Robert F. Kennedy Jr., who has long pushed the unsubstantiated claim that vaccines cause autism, is laying the foundation for a new surveillance system through which his handpicked researchers could analyze Americans\u2019 medical records.",
-      "primary_url": "https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/",
+      "headline": "New Maternity Billing System Rollout Is No Bundle of Joy",
+      "snippet": "For patients who are expecting, the scheduled Jan. 1 switch to \u00e0 la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+      "primary_url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
       "urls": [
-        "https://kffhealthnews.org/public-health/rfk-hhs-vaccine-surveillance-monitoring-autism-data-workaround/"
-      ],
-      "category": "healthcare_policy",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:healthcare_policy",
-        "ticker:AMWL",
-        "ticker:HCAT",
-        "ticker:HR",
-        "ticker:MPW",
-        "ticker:SCI",
-        "subsector:HIT",
-        "subsector:Deathcare"
-      ]
-    },
-    {
-      "candidate_id": "d3ca94a2823661f8",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "KFF Health News",
-      "headline": "Dementia Fears Fuel an $11B Global Market for Unproven Brain Supplements",
-      "snippet": "More than 1,100 dietary supplements claim to aid memory. Two top health officials in the Trump administration are fans of supplements, yet there is little scientific evidence the products succeed.",
-      "primary_url": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
-      "urls": [
-        "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/"
+        "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/"
       ],
       "category": "healthcare_policy",
       "priority": "normal",
@@ -6316,10 +6782,62 @@
         "source_type:tier2",
         "category:healthcare_policy",
         "ticker:ARE",
-        "ticker:GMRE",
+        "ticker:JAN",
         "ticker:HCAT",
         "ticker:HR",
+        "subsector:Senior Housing REIT",
         "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "e21899471cf035c0",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "CNBC Finance",
+      "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "snippet": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "primary_url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "urls": [
+        "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro",
+        "ticker:JPM"
+      ]
+    },
+    {
+      "candidate_id": "1864f129405e055e",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "CNBC Finance",
+      "headline": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "snippet": "Two bank ETFs fell for 12 straight sessions through Tuesday\u2019s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "primary_url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "urls": [
+        "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro"
       ]
     },
     {
@@ -6373,68 +6891,15 @@
       ]
     },
     {
-      "candidate_id": "da2858691566a01c",
+      "candidate_id": "3140a60ae0458a0f",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "MarketWatch",
-      "headline": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
-      "snippet": "\u2018I left the jewelry box at my father\u2019s house for personal reasons\u2019",
-      "primary_url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "headline": "\u2018We want to avoid costly mistakes\u2019: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "snippet": "\u201cHe currently rents and has $30,000 in debt, which isn\u2019t unusual for someone his age.\u201d",
+      "primary_url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "urls": [
-        "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro",
-        "ticker:BOX",
-        "ticker:NOW"
-      ]
-    },
-    {
-      "candidate_id": "d7aa510b129c4b24",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "MarketWatch",
-      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-      "snippet": "\u201cMy career was in finance, so I am savvier than many about money.\u201d",
-      "primary_url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "urls": [
-        "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro",
-        "ticker:ARE"
-      ]
-    },
-    {
-      "candidate_id": "b2b8e4d5452c6eb8",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "MarketWatch",
-      "headline": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
-      "snippet": "The final tally of his estate reads much like his investment decisions.",
-      "primary_url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-      "urls": [
-        "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
+        "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6451,15 +6916,174 @@
       ]
     },
     {
-      "candidate_id": "31fdb1c9123baa4b",
+      "candidate_id": "65ff448090ca7fc6",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "MarketWatch",
-      "headline": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
-      "snippet": "Analysts recommend patience as Nvidia\u2019s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-      "primary_url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "headline": "I\u2019m an ER doctor. Here\u2019s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "snippet": "When I needed care, I felt gaslit in the exam room. Here\u2019s what I\u2019ll do next time.",
+      "primary_url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
       "urls": [
-        "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
+        "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro"
+      ]
+    },
+    {
+      "candidate_id": "6b224585fcf746d5",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "MarketWatch",
+      "headline": "\u2018I cannot get my head around spending\u2019: I retired at 45 with $5 million and no kids \u2014 yet I only splurge on business-class flights",
+      "snippet": "It\u2019s not cheap to live without a care in the world.",
+      "primary_url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "urls": [
+        "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro",
+        "ticker:KIDS",
+        "subsector:Spine/Ortho"
+      ]
+    },
+    {
+      "candidate_id": "cbcc2d2635ce3e2a",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "MarketWatch",
+      "headline": "Missed retirement withdrawals cost Americans over $1 billion a year. Here\u2019s an easy fix.",
+      "snippet": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
+      "primary_url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+      "urls": [
+        "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro",
+        "ticker:RMD",
+        "ticker:AMWL",
+        "subsector:Sleep",
+        "subsector:HIT"
+      ]
+    },
+    {
+      "candidate_id": "3840ce0575613ef7",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "MarketWatch",
+      "headline": "Here\u2019s how to get your spark back at work",
+      "snippet": "U.S. worker engagement fell to 29% this year \u2014 the lowest it\u2019s been since 2011.",
+      "primary_url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+      "urls": [
+        "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro"
+      ]
+    },
+    {
+      "candidate_id": "974189dcef25f3d2",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "MarketWatch",
+      "headline": "Bond-market warnings about an economic slowdown are growing louder by the day",
+      "snippet": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
+      "primary_url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+      "urls": [
+        "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro",
+        "ticker:ARE",
+        "ticker:DAY"
+      ]
+    },
+    {
+      "candidate_id": "ca18a88b7d966173",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "MarketWatch",
+      "headline": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+      "snippet": "Is bitcoin\u2019s slump an AI-driven existential threat or just normal market noise?",
+      "primary_url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+      "urls": [
+        "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories"
+      ],
+      "category": "finance_macro",
+      "priority": "normal",
+      "tier": 2,
+      "score": null,
+      "sender_email": null,
+      "sender": null,
+      "published_at": null,
+      "body_excerpt": "",
+      "link_titles": [],
+      "derived_signals": [
+        "source_type:tier2",
+        "category:finance_macro",
+        "ticker:U"
+      ]
+    },
+    {
+      "candidate_id": "fe10421ef432cae2",
+      "run_date": "2026-12-16",
+      "source_type": "tier2",
+      "source_name": "MarketWatch",
+      "headline": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
+      "snippet": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
+      "primary_url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+      "urls": [
+        "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6477,15 +7101,15 @@
       ]
     },
     {
-      "candidate_id": "b8babb0756e76d4b",
+      "candidate_id": "9dff12ee62a0e716",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "MarketWatch",
-      "headline": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-      "snippet": "\u201cShe makes $40,000 a year, and I make close to $150,000.\u201d",
-      "primary_url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source_name": "NYT Business",
+      "headline": "ABC Extends \u2018Jimmy Kimmel Live!\u2019 for Another Year",
+      "snippet": "The late-night host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.",
+      "primary_url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
       "urls": [
-        "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
+        "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6502,173 +7126,15 @@
       ]
     },
     {
-      "candidate_id": "aed4fc61004d8cd2",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "MarketWatch",
-      "headline": "Warren Buffett\u2019s will: Radical transparency or TMI?",
-      "snippet": "When you\u2019re planning for yourself, you might choose a trust instead to protect your heirs.",
-      "primary_url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "urls": [
-        "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro"
-      ]
-    },
-    {
-      "candidate_id": "0a60fdb0025874fd",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "MarketWatch",
-      "headline": "Principal Financial\u2019s 401(k) plans are back online following cybersecurity outage",
-      "snippet": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
-      "primary_url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-      "urls": [
-        "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro",
-        "ticker:ARE",
-        "ticker:NOW"
-      ]
-    },
-    {
-      "candidate_id": "7eb2c58a6546e9ee",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "MarketWatch",
-      "headline": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
-      "snippet": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-      "primary_url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "urls": [
-        "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro"
-      ]
-    },
-    {
-      "candidate_id": "375a2cfa26c6cdc9",
+      "candidate_id": "c376637890a3678b",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "NYT Business",
-      "headline": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-      "snippet": "The philanthropist\u2019s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+      "headline": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "snippet": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
+      "primary_url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
       "urls": [
-        "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro",
-        "ticker:RLF"
-      ]
-    },
-    {
-      "candidate_id": "01b97e06ae7a6cf1",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "NYT Business",
-      "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-      "snippet": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "urls": [
-        "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro",
-        "ticker:DGX",
-        "ticker:NVDA",
-        "subsector:Labs"
-      ]
-    },
-    {
-      "candidate_id": "58bc95d0175372f2",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "NYT Business",
-      "headline": "Trump to Be Deposed in BBC Case in January",
-      "snippet": "The plan for the president to give deposition testimony on Jan. 19 and 20 resolved a monthslong fight over scheduling.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html",
-      "urls": [
-        "https://www.nytimes.com/2026/12/15/business/media/trump-bbc-deposition.html"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro",
-        "ticker:JAN",
-        "subsector:Senior Housing REIT"
-      ]
-    },
-    {
-      "candidate_id": "0fb90926764a2de2",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "NYT Business",
-      "headline": "Why Some Viewers Say They Left \u201860 Minutes\u2019: \u2018Trust, Leadership, Bias\u2019",
-      "snippet": "Ratings are down from last season, and a survey by Skydance, CBS\u2019s owner, showed some viewers disapproved of the news division\u2019s direction under Bari Weiss and David Ellison.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
-      "urls": [
-        "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html"
+        "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6686,45 +7152,15 @@
       ]
     },
     {
-      "candidate_id": "ac4a75db0d3ad29b",
+      "candidate_id": "cdaf73c363ccc4c9",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "NYT Business",
-      "headline": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
-      "snippet": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "snippet": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "primary_url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
       "urls": [
-        "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro",
-        "ticker:HCAT",
-        "ticker:UNH",
-        "ticker:UTHR",
-        "subsector:HIT",
-        "subsector:Mgd Care"
-      ]
-    },
-    {
-      "candidate_id": "74e8c174b738900b",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "NYT Business",
-      "headline": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
-      "snippet": "A newly approved cancer-detection test could lead to confusion and huge demand for follow-up testing.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
-      "urls": [
-        "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+        "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6741,40 +7177,15 @@
       ]
     },
     {
-      "candidate_id": "0d7e4a190b3f096f",
+      "candidate_id": "1eebfcc40d086203",
       "run_date": "2026-12-16",
       "source_type": "tier2",
       "source_name": "NYT Business",
-      "headline": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
-      "snippet": "General Motors appointed Sterling Anderson, a former Tesla executive, its next president, a position from which he could become chief executive when Ms. Barra retires.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+      "headline": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
+      "snippet": "Federal authorities said in a letter that they are no longer focusing on several of Mr. Walter\u2019s companies. But his investment conglomerate does not appear to have been sent a similar letter.",
+      "primary_url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html",
       "urls": [
-        "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html"
-      ],
-      "category": "finance_macro",
-      "priority": "normal",
-      "tier": 2,
-      "score": null,
-      "sender_email": null,
-      "sender": null,
-      "published_at": null,
-      "body_excerpt": "",
-      "link_titles": [],
-      "derived_signals": [
-        "source_type:tier2",
-        "category:finance_macro"
-      ]
-    },
-    {
-      "candidate_id": "9b2da5d8a98a0cb8",
-      "run_date": "2026-12-16",
-      "source_type": "tier2",
-      "source_name": "NYT Business",
-      "headline": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-      "snippet": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "urls": [
-        "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+        "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6788,19 +7199,19 @@
       "derived_signals": [
         "source_type:tier2",
         "category:finance_macro",
-        "ticker:UTHR"
+        "ticker:ARE"
       ]
     },
     {
-      "candidate_id": "3d430a046ec6d02d",
+      "candidate_id": "45beff6dbf270a8d",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "DealBook",
-      "headline": "Is Oracle\u2019s Good News Enough to Bolster the A.I. Rally?",
-      "snippet": "The technology company reported solid results and a strong sales outlook, easing fears of a wider slowdown.",
-      "primary_url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+      "source_name": "NYT Business",
+      "headline": "China Fends Off Another Push to Curb Its Cheap Exports",
+      "snippet": "President Xi Jinping brushed off criticism of China\u2019s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
+      "primary_url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
       "urls": [
-        "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html"
+        "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6814,21 +7225,20 @@
       "derived_signals": [
         "source_type:tier2",
         "category:finance_macro",
-        "ticker:ORCL",
-        "ticker:OTLK",
-        "ticker:SLDB"
+        "ticker:3320",
+        "ticker:SMMT"
       ]
     },
     {
-      "candidate_id": "9956cd52d0e1c373",
+      "candidate_id": "99b6fb0bf1b363c1",
       "run_date": "2026-12-16",
       "source_type": "tier2",
-      "source_name": "DealBook",
-      "headline": "Play Connections: DealBook Edition",
-      "snippet": "Group business terms that share a common thread. A new puzzle is available each week.",
-      "primary_url": "https://www.nytimes.com/section/business/dealbook/connections",
+      "source_name": "NYT Business",
+      "headline": "Proposed Legislation Would Prohibit Betting on Drug Trials and Approvals",
+      "snippet": "A bipartisan bill led by Representative Alexandria Ocasio-Cortez would stop Kalshi and Polymarket from allowing people to wager on clinical trials.",
+      "primary_url": "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html",
       "urls": [
-        "https://www.nytimes.com/section/business/dealbook/connections"
+        "https://www.nytimes.com/2026/12/16/business/kalshi-drug-trials-aoc.html"
       ],
       "category": "finance_macro",
       "priority": "normal",
@@ -6841,7 +7251,10 @@
       "link_titles": [],
       "derived_signals": [
         "source_type:tier2",
-        "category:finance_macro"
+        "category:finance_macro",
+        "ticker:BILL",
+        "ticker:DRUG",
+        "ticker:ARE"
       ]
     }
   ]
