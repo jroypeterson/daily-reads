@@ -1,0 +1,50 @@
+{
+  "run_date": "2026-12-16",
+  "generated_at": "2026-12-16T05:41:23Z",
+  "counts": {
+    "gmail_items": 135,
+    "tier2_items": 88,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "1c1a1723f70a52f0",
+      "headline": "FDA Grants Broad Approval to Grail's Galleri Cancer Detection Blood Test",
+      "source": "STAT News",
+      "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
+      "slot": 1,
+      "summary": "The FDA has granted broad PMA approval to Grail's Galleri multi-cancer early detection (MCED) blood test, making it the first liquid biopsy cleared to screen for approximately 100 cancer types in adults 50 and older using a single blood draw. The approval follows an advisory committee endorsement despite mixed clinical trial results, and Grail simultaneously reduced its price from $949 to $799. Critically, the PMA approval unlocks Medicare coverage eligibility starting in 2029, potentially creating a large recurring revenue stream in a newly established diagnostics category.",
+      "why_it_matters": "This landmark approval creates an entirely new reimbursement-eligible diagnostics category with multi-billion dollar revenue implications for Grail and downstream competitive pressure on incumbent cancer screening players, while the 2029 Medicare coverage date sets a concrete near-term policy catalyst for investors in the lab/diagnostics and health insurance subsectors.",
+      "signal_tags": [
+        "catalyst_proximity",
+        "FDA_approval",
+        "novelty",
+        "actionability",
+        "subsector:Diagnostics"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "8dd4cbe309a79f08",
+      "headline": "A Basic Accounting Concept Could Upend 2027: How Depreciation Threatens AI Earnings",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-15/2027-forecasts-a-basic-accounting-concept-could-upend-ai",
+      "slot": 2,
+      "summary": "Bloomberg Opinion highlights that the five largest hyperscalers are projected to spend ~$760B on AI infrastructure in 2026 while recognizing only ~$211B in depreciation \u2014 a gap that will hit P&Ls in 2027 as the depreciation ramp accelerates. Goldman Sachs estimates this will shave 5 percentage points off S&P 500 earnings growth in 2027, offsetting nearly half of the capex-driven boost, with depreciation projected to fully cancel the AI earnings tailwind by 2028. The piece argues this accounting lag is the most underappreciated structural risk embedded in current consensus forecasts for AI-exposed equities.",
+      "why_it_matters": "For investors with hyperscaler or AI infrastructure exposure, the capex-to-depreciation timing mismatch represents a concrete, quantifiable earnings headwind that consensus 2027\u20132028 models may be systematically underweighting.",
+      "signal_tags": [
+        "structural_market_insight",
+        "novelty",
+        "actionability",
+        "forward_looking"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    }
+  ]
+}

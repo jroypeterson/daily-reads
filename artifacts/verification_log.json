@@ -17575,5 +17575,68 @@
     "extraction_tier": "jina",
     "passed": false,
     "reason": "The article content is effectively inaccessible \u2014 the full text is truncated to Bloomberg navigation/menu boilerplate with no substantive body, so depth and accuracy cannot be verified, and it is likely paywalled Bloomberg Opinion content which matches the 'paywalled content' avoid pattern."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "FDA Grants Broad Approval to Grail's Galleri Cancer Detection Blood Test",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "This is a landmark FDA approval article from a priority healthcare source (STAT News) covering a genuinely novel regulatory event \u2014 the first-ever multi-cancer early detection blood test cleared via PMA pathway \u2014 with direct investment implications across diagnostics, reimbursement, and payer dynamics."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "AstraZeneca Seals Rhythm Pharmaceuticals Deal for $11.2B",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a standard M&A news report with adequate but not exceptional depth \u2014 it fits Slot 1 (Healthcare/Biopharma) far better than Slot 2 (Finance/Macro), as the content centers on deal rationale and pipeline strategy rather than macro market dynamics, sector rotation, or payer/pricing implications."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "A Basic Accounting Concept Could Upend 2027: How Depreciation Threatens AI Earnings",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-15/2027-forecasts-a-basic-accounting-concept-could-upend-ai",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "Substantive Bloomberg Opinion piece with specific quantitative analysis (Goldman's 5pp EPS growth drag estimate, $760B capex vs $211B depreciation gap) on a structurally important and underappreciated earnings risk for 2027\u20132028, directly relevant to AI infrastructure positioning and aligning with the reader's strong interest in data infrastructure, AI impact, and structural market insights."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "'Guardrails Before Scale' Key to Speed in Agentic Software Development",
+    "source": "McKinsey",
+    "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/guardrails-before-scale-key-to-speed-in-agentic-software-development",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "The article is a McKinsey promotional interview with a vendor CEO (Sonatype) that reads more like a sales pitch for their product category than deep analytical insight \u2014 it lacks the investment-relevant, practitioner-depth, or structural market analysis the reader profile demands, and the substance is fairly generic DevSecOps talking points rather than novel frameworks or data."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "19 Payers Suing Over 2027 Medicare Advantage Star Ratings",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a healthcare regulatory/payer litigation article with no connection to Tech/AI \u2014 it belongs in Slot 1 (Healthcare) or Slot 2 (Finance/Macro), not Slot 3."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "House Passes Health Package: 6 Things to Know",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/leadership/house-passes-health-package-6-things-to-know/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a legislative summary article covering healthcare policy/reimbursement \u2014 it belongs to Slot 1 (Healthcare) or Slot 2 (Finance/Policy), not Slot 3 (Tech/AI); the electronic prior-auth provision is a minor bullet point, not the substance of the piece."
+  },
+  {
+    "date": "2026-12-16",
+    "headline": "MBI Deep Dive: Adobe FY 4Q'26 \u2014 Deceleration Ahead of Schedule",
+    "source": "MBI Deep Dives (Substack)",
+    "url": "https://mbideepdives.substack.com/p/adobe-fy-4q26-deceleration-ahead",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is paywalled after the introductory paragraphs \u2014 the actual analytical substance (where growth went, AI vulnerability analysis, the competitive moat framework) is behind a subscriber wall, leaving only a thin teaser with ARR figures and a cliffhanger, insufficient depth for selection."
   }
 ]
