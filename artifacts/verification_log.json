@@ -17701,5 +17701,77 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "This is a healthcare policy/regulatory article about Indiana hospital price controls \u2014 it has real substance and depth, but belongs firmly in Slot 1 (Healthcare) or possibly Slot 4 (Wildcard), not Slot 3 (Tech/AI), which requires AI breakthroughs, infrastructure, or enterprise adoption content."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "Moderna, Merck mRNA Cancer Vaccine Shows 'Early Signal' of Activity in Bladder Cancer",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article reports a concrete interim analysis result for intismeran in bladder cancer with direct ticker implications for MRNA and MRK, fitting Slot 1's clinical trial data readout criteria with actionable investment relevance."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "Is Uber the Taxi Now?",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/is-uber-the-taxi-now?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk3NDAwNzYsImlhdCI6MTc5NzUyNzg1NywiZXhwIjoxODAwMTE5ODU3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.qptFdLa1UesScEzfuQ2jOCDfixi5Z3HgVpqb8uESFJQ",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "This is a substantive, analytically deep competitive moat analysis from a high-affinity source that directly matches the reader's strong preferences for deep business diligence, competitive moat analysis, and investment-relevant insights \u2014 examining whether Uber's platform advantages can survive AV disruption from Waymo and Tesla with real data, valuation framing, and strategic optionality."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "Epic's Lobbying Over AI Laws in Its Home State",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article text provided is essentially just an author bio and newsletter teaser with no substantive content \u2014 the actual reporting on Epic's lobbying, Wisconsin AI legislation, or the NeurIPS cardiology dispatch is not present in the full text supplied."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "Apollo Daily Spark: Where To Look for Signs of an AI Bubble",
+    "source": "Apollo Daily Spark (Torsten Slok)",
+    "url": "https://www.apolloacademy.com/the-daily-spark/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a compilation of brief Apollo Daily Spark snippets across multiple dates rather than a single deep-dive analysis, and its core AI bubble framework is thin \u2014 two charts and a few sentences \u2014 making it too shallow for Slot 3 despite the relevant topic; additionally, the macro/credit angle (data center spreads, Fed policy, European capital flows) makes it a better fit for Slot 2 than Tech/AI."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "JPMorgan's Bankers for the Ultra Rich Are Getting a Small Army of AI Agents",
+    "source": "CNBC Finance",
+    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a relatively thin enterprise AI announcement piece \u2014 essentially a press release narrative about JPMorgan's agentic rollout \u2014 lacking the analytical depth, infrastructure detail, or investment-relevant structural insight the reader profile demands; it describes what is happening without meaningfully examining competitive moat implications, vendor stack, build-vs-buy dynamics, or displacement risks."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "'Stuck Between Two Bad Decisions': Hospitals' 2027 Medicare Advantage Dilemma",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/stuck-between-two-bad-decisions-hospitals-2027-medicare-advantage-dilemma/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This article is substantive and investment-relevant but covers payer-provider dynamics and Medicare Advantage reimbursement \u2014 it belongs to Slot 1 (Healthcare/Biopharma) or Slot 2 (Finance/Markets), not Slot 3 (Tech/AI), which requires AI breakthroughs, infrastructure, or enterprise AI adoption."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "McKinsey: 'Guardrails Before Scale' Key to Speed in Agentic Software Development",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a27a3911c1adf0c96e96638918/0f43b7f81a7a42400000021ef3a0bcc2/0f43b7f8-1a7a-4240-9473-9f145c7a7499",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey is a high-priority consulting source addressing agentic AI governance \u2014 a substantive enterprise AI adoption theme that aligns with the reader's strong interest in AI impact and data infrastructure, and fits Slot 3 well."
+  },
+  {
+    "date": "2026-12-17",
+    "headline": "US Healthcare Spending Reached $5.7T in 2025, CMS Study Shows",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a straightforward data release summary \u2014 thin on analysis, forward-looking insight, or structural interpretation \u2014 and fails the 'would I forward this?' test required for the Wildcard slot given the reader's strong preference for analytical depth over headline statistics."
   }
 ]

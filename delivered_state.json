@@ -1,18 +1,6 @@
 {
   "delivered": [
     {
-      "id": "d080d2408cdd8f39",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "00aa10fcacc764aa",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "6a3312b8917a261b",
-      "date": "2026-12-02"
-    },
-    {
       "id": "e892c27896640e88",
       "date": "2026-12-03"
     },
@@ -135,6 +123,18 @@
     {
       "id": "3270bf5976899498",
       "date": "2026-12-16"
+    },
+    {
+      "id": "526972081395b493",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "037c1cc3fca12f64",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "d6cb2397928ef04b",
+      "date": "2026-12-17"
     }
   ],
   "reader_pushed": {
@@ -463,6 +463,9 @@
     "https://mbideepdives.substack.com/p/adobe-fy-4q26-deceleration-ahead?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjkzNDk0NzcsImlhdCI6MTc5NzM1NTY0MiwiZXhwIjoxNzk5OTQ3NjQyLCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.G1rRkuDq1GdNElYZphHwQwwrRHC6CQa-hSknGJdXO88": "2026-12-16",
     "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test": "2026-12-16",
     "https://www.beckerspayer.com/payer/unitedhealth-to-reorganize-optum-pharmacy-business-projects-no-medicare-advantage-growth-in-2027/": "2026-12-16",
-    "https://mbideepdives.substack.com/p/counting-the-wrong-heads?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk1MTk3NDcsImlhdCI6MTc5NzQ0MzY3NCwiZXhwIjoxODAwMDM1Njc0LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.yDKhA946Xc-BvjDOqV7qJuW98abXQQ5dc82W42Q9o2s": "2026-12-16"
+    "https://mbideepdives.substack.com/p/counting-the-wrong-heads?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk1MTk3NDcsImlhdCI6MTc5NzQ0MzY3NCwiZXhwIjoxODAwMDM1Njc0LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.yDKhA946Xc-BvjDOqV7qJuW98abXQQ5dc82W42Q9o2s": "2026-12-16",
+    "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/": "2026-12-17",
+    "https://mbideepdives.substack.com/p/is-uber-the-taxi-now?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk3NDAwNzYsImlhdCI6MTc5NzUyNzg1NywiZXhwIjoxODAwMTE5ODU3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.qptFdLa1UesScEzfuQ2jOCDfixi5Z3HgVpqb8uESFJQ": "2026-12-17",
+    "https://email.mckinsey.com/T/v71000001a27a3911c1adf0c96e96638918/0f43b7f81a7a42400000021ef3a0bcc2/0f43b7f8-1a7a-4240-9473-9f145c7a7499": "2026-12-17"
   }
 }

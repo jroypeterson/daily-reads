@@ -1,0 +1,69 @@
+{
+  "run_date": "2026-12-17",
+  "generated_at": "2026-12-17T17:41:25Z",
+  "counts": {
+    "gmail_items": 141,
+    "tier2_items": 86,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "526972081395b493",
+      "headline": "Moderna, Merck mRNA Cancer Vaccine Shows 'Early Signal' of Activity in Bladder Cancer",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+      "slot": 1,
+      "summary": "Moderna and Merck's personalized mRNA cancer vaccine intismeran cleared a prespecified interim analysis threshold in a bladder cancer study, providing an 'early signal' of clinical activity beyond its established melanoma program. The news drove significant stock price gains for both companies, as investors interpreted the data as evidence the platform could address a broader oncology market. The bladder cancer trial joins an expanding pipeline of indications being explored for the mRNA neoantigen vaccine approach.",
+      "why_it_matters": "Platform expansion from melanoma into bladder cancer is a meaningful de-risking event for the mRNA oncology thesis, with direct near-term investment implications for MRNA and MRK as the addressable market opportunity grows materially.",
+      "signal_tags": [
+        "ticker_match:MRNA",
+        "ticker_match:MRK",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "da76d0ae1b1c5018",
+      "headline": "Is Uber the Taxi Now?",
+      "source": "MBI Deep Dives",
+      "url": "https://mbideepdives.substack.com/p/is-uber-the-taxi-now?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk3NDAwNzYsImlhdCI6MTc5NzUyNzg1NywiZXhwIjoxODAwMTE5ODU3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.qptFdLa1UesScEzfuQ2jOCDfixi5Z3HgVpqb8uESFJQ",
+      "slot": 2,
+      "summary": "MBI Deep Dives uses the 2014 Damodaran-vs-Gurley Uber valuation debate as a framing device to ask whether Uber is now the incumbent vulnerable to disruption, noting Waymo's $140B tender valuation now exceeds Uber+Lyft combined despite Waymo completing only ~16 minutes worth of Uber's weekly volume. The piece dissects Waymo's stated strategy of 'building the driver, not the car' \u2014 targeting licensing across ride-hail, personal ownership, trucking, and delivery \u2014 and examines partnerships with Toyota and Hyundai as evidence the TAM extends well beyond ride-hailing. The analysis probes whether Uber's network effects, delivery flywheel, and international footprint constitute durable moats or whether platform commoditization and AV scaling will structurally compress its pricing power.",
+      "why_it_matters": "For investors holding or evaluating Uber, the structural question of whether its moat survives autonomous vehicle penetration \u2014 and whether Waymo's $140B valuation is absurd or prescient \u2014 has direct portfolio implications as AV deployment timelines compress heading into 2027.",
+      "signal_tags": [
+        "priority:high",
+        "competitive_moat_analysis",
+        "deep_business_diligence",
+        "analytical_depth",
+        "novelty"
+      ],
+      "reading_time": "12 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "d6cb2397928ef04b",
+      "headline": "McKinsey: 'Guardrails Before Scale' Key to Speed in Agentic Software Development",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a27a3911c1adf0c96e96638918/0f43b7f81a7a42400000021ef3a0bcc2/0f43b7f8-1a7a-4240-9473-9f145c7a7499",
+      "slot": 3,
+      "summary": "McKinsey argues that organizations deploying autonomous software agents must establish governance guardrails before scaling rather than retrofitting controls later. The piece offers practical frameworks for balancing development velocity with risk control in agentic AI environments. It reflects McKinsey's practitioner perspective on enterprise AI readiness as agentic deployments accelerate.",
+      "why_it_matters": "For investors assessing enterprise AI adoption curves, understanding which governance frameworks enable durable ROI versus costly remediation helps identify companies and vendors best positioned to capture long-term agentic AI value.",
+      "signal_tags": [
+        "priority:high",
+        "ai_impact",
+        "data_infrastructure",
+        "practitioner_perspective",
+        "analytical_depth"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": true
+    }
+  ]
+}
