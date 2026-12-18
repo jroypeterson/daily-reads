@@ -1,14 +1,6 @@
 {
   "delivered": [
     {
-      "id": "e892c27896640e88",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "a999a5fa4ca5a9e8",
-      "date": "2026-12-03"
-    },
-    {
       "id": "77f6d46d3e402ba6",
       "date": "2026-12-04"
     },
@@ -135,6 +127,14 @@
     {
       "id": "d6cb2397928ef04b",
       "date": "2026-12-17"
+    },
+    {
+      "id": "1795fae88e14db6a",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "2155a6e5336f27c0",
+      "date": "2026-12-18"
     }
   ],
   "reader_pushed": {
@@ -466,6 +466,9 @@
     "https://mbideepdives.substack.com/p/counting-the-wrong-heads?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk1MTk3NDcsImlhdCI6MTc5NzQ0MzY3NCwiZXhwIjoxODAwMDM1Njc0LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.yDKhA946Xc-BvjDOqV7qJuW98abXQQ5dc82W42Q9o2s": "2026-12-16",
     "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/": "2026-12-17",
     "https://mbideepdives.substack.com/p/is-uber-the-taxi-now?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk3NDAwNzYsImlhdCI6MTc5NzUyNzg1NywiZXhwIjoxODAwMTE5ODU3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.qptFdLa1UesScEzfuQ2jOCDfixi5Z3HgVpqb8uESFJQ": "2026-12-17",
-    "https://email.mckinsey.com/T/v71000001a27a3911c1adf0c96e96638918/0f43b7f81a7a42400000021ef3a0bcc2/0f43b7f8-1a7a-4240-9473-9f145c7a7499": "2026-12-17"
+    "https://email.mckinsey.com/T/v71000001a27a3911c1adf0c96e96638918/0f43b7f81a7a42400000021ef3a0bcc2/0f43b7f8-1a7a-4240-9473-9f145c7a7499": "2026-12-17",
+    "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaJkxJuEcZ2PqrpidX0wQEEBt3Pm28rSG6ePNIccYLo._do3zWurUVuVigotuxsEmw": "2026-12-18",
+    "https://email.mckinsey.com/T/v71000001a286533676a1c031f4bbcf6cc0/4e550e5339964a9c0000021ef3a0bcc2/4e550e53-3996-4a9c-ab08-41cbcf7996eb": "2026-12-18",
+    "https://mbideepdives.substack.com/p/mbi-on-the-chit-chat-stocks-podcast?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk4NDIwNDYsImlhdCI6MTc5NzU5OTM2NywiZXhwIjoxODAwMTkxMzY3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.Y_Ox0c_G15C5TSfApzi74fHI5y-wJZLNbsDZRKNWgBc": "2026-12-18"
   }
 }

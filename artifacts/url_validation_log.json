@@ -4148,5 +4148,29 @@
     "warned_articles": [],
     "substituted_articles": [],
     "dropped_items": []
+  },
+  {
+    "date": "2026-12-18",
+    "checked_unique": 81,
+    "checked_slots": 83,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 0,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [
+      {
+        "slot": 1,
+        "broken_source": "FDA Press Releases",
+        "broken_url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+        "substitute_source": "Stratechery",
+        "substitute_headline": "Sharp Tech on Video: Apple\u2019s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+        "substitute_url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaJkxJuEcZ2PqrpidX0wQEEBt3Pm28rSG6ePNIccYLo._do3zWurUVuVigotuxsEmw"
+      }
+    ],
+    "dropped_items": []
   }
 ]

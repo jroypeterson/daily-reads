@@ -1,0 +1,356 @@
+{
+  "period_start": "2026-12-12",
+  "period_end": "2026-12-18",
+  "generated_at": "2026-12-18T17:21:28.023792+00:00",
+  "source_health": {
+    "active_sources": 18,
+    "total_configured": 25,
+    "missing_sources": [
+      "Fierce Biotech",
+      "Fierce Pharma"
+    ],
+    "quiet_slow": [
+      "Consilient Observer",
+      "Howard Marks memos (Brookfield)",
+      "Oaktree Insights",
+      "Value Investors Insight"
+    ],
+    "missing_always_read": [],
+    "quiet_slow_always_read": [
+      "Consilient Observer",
+      "Value Investors Insight"
+    ],
+    "paused": [
+      "Biotech Primer"
+    ],
+    "total_gmail_items": 943,
+    "total_tier2_items": 606,
+    "days_with_runs": 7,
+    "roster": [
+      [
+        "healthcare_daily",
+        [
+          {
+            "name": "BioSpace",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 18
+          },
+          {
+            "name": "Fierce Biotech",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Fierce Pharma",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "STAT News",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 20
+          }
+        ]
+      ],
+      [
+        "healthcare_weekly",
+        [
+          {
+            "name": "Biotech Primer",
+            "category": "healthcare_weekly",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          }
+        ]
+      ],
+      [
+        "healthcare_policy",
+        [
+          {
+            "name": "KFF Health News",
+            "category": "healthcare_policy",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 11
+          }
+        ]
+      ],
+      [
+        "finance_macro",
+        [
+          {
+            "name": "A Letter a Day",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": true,
+            "active": true,
+            "email_count": 1
+          },
+          {
+            "name": "Consilient Observer",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "MBI",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 10
+          },
+          {
+            "name": "Scuttleblurb",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 15
+          },
+          {
+            "name": "The Transcript",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 3
+          },
+          {
+            "name": "Value Investors Insight",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Apollo Daily Spark (Torsten Slok)",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 52
+          },
+          {
+            "name": "Bloomberg",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 70
+          },
+          {
+            "name": "Bloomberg (subscription notices)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": true,
+            "email_count": 7
+          },
+          {
+            "name": "Howard Marks memos (Brookfield)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Morning Brew",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 8
+          },
+          {
+            "name": "Oaktree Insights",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "WSJ Newsletters",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 21
+          }
+        ]
+      ],
+      [
+        "finance_weekly",
+        [
+          {
+            "name": "Stratechery",
+            "category": "finance_weekly",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 3
+          }
+        ]
+      ],
+      [
+        "consulting",
+        [
+          {
+            "name": "BCG",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 3
+          },
+          {
+            "name": "McKinsey",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 19
+          }
+        ]
+      ],
+      [
+        "broad_curious",
+        [
+          {
+            "name": "The Atlantic",
+            "category": "broad_curious",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 24
+          }
+        ]
+      ],
+      [
+        "journals",
+        [
+          {
+            "name": "NEJM",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "NEJM Weekend Briefing",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          }
+        ]
+      ]
+    ]
+  },
+  "selection_quality": {
+    "total_selected": 16,
+    "articles_per_day": [
+      2,
+      3,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "avg_articles_per_day": 2.3,
+    "verified_pass": 18,
+    "verified_fail": 54,
+    "fail_reasons": [
+      "This is a Tech/AI benchmarking article about frontier LLM model comparisons and has no relevance to Healthcare/Biotech (Slot 1); it belongs in Slot 3.",
+      "The article is paywalled \u2014 the full analysis is behind a subscription gate, leaving only a brief teaser with surface-level earnings figures and no substantive content on competitive moat, AI risk/opportunity, or Salesforce migration dynamics.",
+      "This article is a substantive deep-dive on Broadcom's custom AI silicon strategy (XPUs) and the competitive dynamics with Nvidia \u2014 firmly a Tech/AI story with no meaningful healthcare or biopharma content.",
+      "This article clearly belongs to Tech/AI or Finance/Macro \u2014 it covers AI capex and credit market dynamics \u2014 not Healthcare/Biotech, which is the target slot.",
+      "This article is substantive but belongs to Tech/AI (Slot 3), not Healthcare/Biotech (Slot 1) \u2014 it investigates the TRACE Act's potential ban on open-source LLMs and Anthropic's alleged regulatory capture, with no meaningful healthcare or biopharma content.",
+      "This is a Slot 1 (Healthcare/Biopharma) story about a specific corporate/pipeline development at BioNTech, not a Slot 2 Finance/Macro piece \u2014 and even for Slot 1, the content appears thin given the paywalled full article is unavailable and the summary lacks analytical depth on mRNA competitive dynamics.",
+      "The article is a thin benchmark scorecard with bullet-point metrics and no analytical depth, strategic framing, or investment insight \u2014 it reads as a product announcement summary rather than the deep analysis the reader profile requires.",
+      "The actual article content is extremely thin \u2014 the December 11 entry is only two sentences summarizing a chart-based observation about data center spreads, far below the depth required for Slot 2, and the shortlist summary substantially overstates the article's substance by attributing six converging signals and a macro thesis that do not appear in the retrieved text.",
+      "The article is substantially paywalled \u2014 the actual published content visible is only a brief earnings summary intro paragraph plus a teaser, with the competitive dynamics, AI analysis, and key takeaways explicitly locked 'behind the paywall,' making it too thin to evaluate for substance or select for the digest.",
+      "The article content is essentially a GitHub repository file browser showing a PDF file \u2014 there is no substantive readable text, analysis, or depth, and it does not fit the Finance/Macro slot regardless of the story's potential interest."
+    ],
+    "extraction_tiers": {
+      "trafilatura": 29,
+      "jina": 30,
+      "tavily": 4,
+      "snippet_fallback": 9
+    }
+  },
+  "feedback": {
+    "total_ratings": 0,
+    "score_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "avg_score": null,
+    "prior_week_avg": null,
+    "score_trend": "no data",
+    "new_taste_exemplars": 1
+  },
+  "always_read": {
+    "delivered": {
+      "The Transcript": 7,
+      "Scuttleblurb": 7,
+      "MBI": 7,
+      "A Letter a Day": 1
+    },
+    "missing": []
+  },
+  "url_validation": {
+    "days_logged": 8,
+    "checked_slots": 430,
+    "total_broken": 2,
+    "surfaces": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 1,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "top_warned_sources": [
+      [
+        "Hacker News",
+        1
+      ],
+      [
+        "FDA Press Releases",
+        1
+      ]
+    ],
+    "dropped_items": [
+      {
+        "surface": "triage",
+        "source": "Hacker News",
+        "headline": "Service Degradation on Microsoft 365",
+        "url": ""
+      }
+    ]
+  }
+}

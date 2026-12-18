@@ -17773,5 +17773,95 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "The article is a straightforward data release summary \u2014 thin on analysis, forward-looking insight, or structural interpretation \u2014 and fails the 'would I forward this?' test required for the Wildcard slot given the reader's strong preference for analytical depth over headline statistics."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+    "source": "FDA Press Releases",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "This is a substantive FDA press release announcing a genuine regulatory milestone \u2014 the first proposed overhaul of clinical trial regulations since 1987 \u2014 with specific structural changes outlined, making it highly relevant to Slot 1 and actionable for biopharma/CRO investors."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a healthcare/biopharma product approval story that belongs in Slot 1, not Slot 2 Finance/Macro \u2014 it covers an FDA decision and competitive product positioning rather than macro moves, earnings, sector rotation, or payer/reimbursement dynamics at a market-structural level."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Sharp Tech on Video: Building New Computers, OpenAI's Skydive and Claude Widgets, Physical World Moats",
+    "source": "Stratechery",
+    "url": "https://stratechery.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a personal hobbyist piece about Ben Thompson building a Raspberry Pi workbench assistant \u2014 it has essentially zero finance/macro relevance and only tangential AI infrastructure insight, making it a poor fit for any digest slot despite the high-priority source."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "STAT+: Claude 'conjectures' some very weird biology",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article text is essentially a newsletter stub with minimal substance \u2014 it contains only a brief teaser paragraph about Claude's biological conjectures without any actual detail on the findings, methodology, or implications, making it too thin to stand on its own merits regardless of slot fit."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "McKinsey: The next phase of AI infrastructure",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a286533676a1c031f4bbcf6cc0/4e550e5339964a9c0000021ef3a0bcc2/4e550e53-3996-4a9c-ab08-41cbcf7996eb",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey is a high-priority consulting source and the topic \u2014 AI infrastructure transition from compute to application/data layers \u2014 directly maps to the reader's strong data infrastructure and AI impact preferences, with clear portfolio positioning implications."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Sharp Tech on Video: Building New Computers, OpenAI's Skydive and Claude Widgets, Physical World Moats",
+    "source": "Stratechery",
+    "url": "https://stratechery.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a personal hobbyist tinkering diary about building a Raspberry Pi workbench assistant and custom iOS workflows \u2014 it lacks the analytical depth on AI infrastructure moats, OpenAI Skydive, or Claude ecosystems that the shortlist summary promised, and fails the reader's strong preference for investment-relevant, structurally insightful content."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "CMS fines UnitedHealth $2M, 6 other payers for Medicare Advantage violations",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicare-advantage/cms-fines-unitedhealth-2m-6-other-payers-for-medicare-advantage-violations/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a healthcare regulatory enforcement article that belongs in Slot 1 (Healthcare/Biopharma) or possibly Slot 2 (Finance/Markets), not Slot 3 (Tech/AI), which requires AI breakthroughs, infrastructure, or enterprise adoption content."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "MBI Deep Dives: Adobe FY 4Q'26 \u2014 Deceleration Ahead of Schedule",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/adobe-fy-4q26-deceleration-ahead",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is largely a teaser \u2014 the substantive analysis of where Adobe's growth went and its AI vulnerability is locked behind a paywall, leaving only a thin setup paragraph and ARR figures visible."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "This week in charts: Which biotech VCs team up the most?",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is essentially a data visualization/chart piece with minimal substantive text \u2014 the full article content is almost entirely navigation boilerplate and signup prompts, with no actual analytical depth, specific findings, or actionable VC syndication insights visible in the extracted text."
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "This week in charts: Which biotech VCs team up the most?",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article's full text is essentially a stub \u2014 it consists almost entirely of newsletter signup prompts, navigation elements, and boilerplate, with no actual chart data, syndication analysis, or substantive VC co-investment findings visible in the extracted content."
   }
 ]

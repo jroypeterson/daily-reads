@@ -1,0 +1,45 @@
+{
+  "run_date": "2026-12-18",
+  "generated_at": "2026-12-18T17:21:26Z",
+  "counts": {
+    "gmail_items": 136,
+    "tier2_items": 88,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "1795fae88e14db6a",
+      "headline": "Sharp Tech on Video: Apple\u2019s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "source": "Stratechery",
+      "url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaJkxJuEcZ2PqrpidX0wQEEBt3Pm28rSG6ePNIccYLo._do3zWurUVuVigotuxsEmw",
+      "slot": 1,
+      "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify. View in browser Presented by Stripe STRATECHERY Sharp Tech on Video: Apple&#39;s AI Conundrum, How Will Agents Change Phones?,",
+      "why_it_matters": "Promoted from 'also considered' because the original slot-1 pick (FDA Press Releases) shipped a dead link.",
+      "signal_tags": [],
+      "reading_time": "N/A"
+    },
+    {
+      "article_id": "2155a6e5336f27c0",
+      "headline": "McKinsey: The next phase of AI infrastructure",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a286533676a1c031f4bbcf6cc0/4e550e5339964a9c0000021ef3a0bcc2/4e550e53-3996-4a9c-ab08-41cbcf7996eb",
+      "slot": 2,
+      "summary": "McKinsey examines how AI infrastructure investment is shifting from foundational compute buildout toward application layers, data pipelines, and enterprise integration. The piece provides structural framing on where capex flows next and how enterprise value accrues across the AI stack. It arrives alongside credit market signals suggesting a potential AI capex slowdown, making the timing of the infrastructure transition thesis particularly relevant.",
+      "why_it_matters": "Helps investors distinguish between picks-and-shovels compute plays and application/data-layer software beneficiaries as the AI buildout matures \u2014 directly actionable for portfolio tilts across tech and health-tech data infrastructure names.",
+      "signal_tags": [
+        "priority:high",
+        "source:mckinsey",
+        "data_infrastructure",
+        "AI_impact",
+        "structural_market_insight",
+        "actionability"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": true
+    }
+  ]
+}
