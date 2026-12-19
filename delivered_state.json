@@ -1,18 +1,6 @@
 {
   "delivered": [
     {
-      "id": "77f6d46d3e402ba6",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "322d6d8eb483b890",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "bfb97b944ff67782",
-      "date": "2026-12-04"
-    },
-    {
       "id": "6b1f262a9f5e5b88",
       "date": "2026-12-05"
     },
@@ -135,6 +123,14 @@
     {
       "id": "2155a6e5336f27c0",
       "date": "2026-12-18"
+    },
+    {
+      "id": "b7bd862c24469265",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "ecf7f5c2b8ebf70b",
+      "date": "2026-12-19"
     }
   ],
   "reader_pushed": {
@@ -469,6 +465,8 @@
     "https://email.mckinsey.com/T/v71000001a27a3911c1adf0c96e96638918/0f43b7f81a7a42400000021ef3a0bcc2/0f43b7f8-1a7a-4240-9473-9f145c7a7499": "2026-12-17",
     "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaJkxJuEcZ2PqrpidX0wQEEBt3Pm28rSG6ePNIccYLo._do3zWurUVuVigotuxsEmw": "2026-12-18",
     "https://email.mckinsey.com/T/v71000001a286533676a1c031f4bbcf6cc0/4e550e5339964a9c0000021ef3a0bcc2/4e550e53-3996-4a9c-ab08-41cbcf7996eb": "2026-12-18",
-    "https://mbideepdives.substack.com/p/mbi-on-the-chit-chat-stocks-podcast?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk4NDIwNDYsImlhdCI6MTc5NzU5OTM2NywiZXhwIjoxODAwMTkxMzY3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.Y_Ox0c_G15C5TSfApzi74fHI5y-wJZLNbsDZRKNWgBc": "2026-12-18"
+    "https://mbideepdives.substack.com/p/mbi-on-the-chit-chat-stocks-podcast?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMjk4NDIwNDYsImlhdCI6MTc5NzU5OTM2NywiZXhwIjoxODAwMTkxMzY3LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.Y_Ox0c_G15C5TSfApzi74fHI5y-wJZLNbsDZRKNWgBc": "2026-12-18",
+    "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWjk8R21sYN5VTyw9_8c8JtbV3Z50p5YBwtDN5GS5Sn5nR3bW7lCGcx6lZ3pVVWgQxQ4T_HYzW5mMQyt4WNvkPW6fD4DY5NvKRbN115SWrYJ9TmW7_RdTr3_551rW5G5FnM61FQMSW8tRVmS8N4YKlN3W17qvszLHgW5YkJ4748z5q8W331h6k7MMCM0W6gYBhl5BzyqTW88HgB-7jYLNwW7_NlpZ7Yk_5gW16DLPs81YPwRW6-m-BV7YtXjZW6P1CW_61cnfgW5QR7726GP_y7W350glr7-md2-W7N_rWL96lSzRW4x4m8Y71nRbyW17hmcs4jdm2vW5BHgQJ88GV4PW2D1lQ73yz8qNW5BkmQV19QmVLVjV04B1xq2cbW6HCTnY8skjYNVhbZQx6WH8GPVPL35Z8pqyTSVP7VhK3T-NYQVpZTfL62qSxYW5DqKXY7_99p0VJBXWk7WXTzQW9fLbvg3NZfDCW6PQhKb8Ydf7ZW5L909F2wQYZCW7_QFNT2N3Q3HW643kmQ7jgn7WW5qGZw44q-jVpW2Pz8956lKn6PW9gWH6B6y5XCXf1X4qH004": "2026-12-19",
+    "https://email.mckinsey.com/T/v71000001a28a2a7d89b585c0f4bbe5cfc0/711227705f4a45410000021ef3a0bcc2/71122770-5f4a-4541-aa88-fc73b373cc46": "2026-12-19"
   }
 }

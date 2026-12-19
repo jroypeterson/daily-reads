@@ -17863,5 +17863,68 @@
     "extraction_tier": "jina",
     "passed": false,
     "reason": "The article's full text is essentially a stub \u2014 it consists almost entirely of newsletter signup prompts, navigation elements, and boilerplate, with no actual chart data, syndication analysis, or substantive VC co-investment findings visible in the extracted content."
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+    "source": "FDA Press Releases",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "This is a substantive FDA press release announcing a genuinely significant regulatory overhaul \u2014 the first in 40 years \u2014 with specific policy details and a named pilot program, directly relevant to the entire biopharma development ecosystem."
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "Healthcare in 2026: A road map for what's next",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a28a2a7d89b585c0f4bbe5cfc0/711227705f4a45410000021ef3a0bcc2/71122770-5f4a-4541-aa88-fc73b373cc46",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey's annual healthcare road map is a high-priority consulting source delivering structural sector synthesis aligned with the reader's strong preferences for analytical depth, payer dynamics, and health IT \u2014 fitting Slot 4 (Wildcard/Consulting) better than Slot 2, but substantive enough to accept."
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "The strange biological 'conjectures' made by Anthropic's AI",
+    "source": "STAT News",
+    "url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/VXbm7k675f09W3RrPb961cfZrW3V7XmG5YJsFMN2ZRHBH3qgz0W7lCdLW6lZ3n6W7B6b7p3K0zd9W8wky1R3Tjt9QW6BzmNs9f02KzW7WC9GB3XxJ86W42NnfV3LFkLhV9_pXs8cBkPcW2vgF7R5V1407W1yQTjF2snB8hW2kCRcW3GWM7vW6XPl0l5f-h_DW8vhTJt4ZqmNRW8PBpqR7Nhx9fW17SL1K2MqfhJW9d3hZv1Wp6bYW8WNQ325KK0fPW8rQs_88K2w1GN9cVhfRCqhwWW7nwps41BHrYNW3zCpJ63DZbr8W6vWFGV4KdQbgW8n0x698cQPmWW6JZ5xX4X_0Y_W1Kq-QR2CcWcwW8VF8Ff7mr-N0f8lyYkb04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is fully paywalled \u2014 the actual content is inaccessible and the page renders only a STAT+ subscription upsell, providing zero substantive information to evaluate or summarize."
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "Widgets and Workbenches (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaKKUjXYfpywVAO7WQPUrYUUEWZtvfByuffnbJMBNJ0.HLlV4r4WWEYmZlcfgnhjeQ",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a weekly newsletter digest/table of contents from Stratechery \u2014 it links to and summarizes other articles but contains no substantive analysis itself, making it too thin to stand alone as a Slot 3 article despite the strong thematic relevance of the underlying pieces."
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "Novo to undercut Lilly on price with new obesity drug",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+    "extraction_tier": "tavily",
+    "passed": false,
+    "reason": "This is a healthcare/biopharma article about an FDA drug approval and competitive pricing strategy \u2014 it belongs in Slot 1, not Slot 3 (Tech/AI), and has no meaningful technology or AI dimension."
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "20 payers suing over 2027 Medicare Advantage star ratings",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a healthcare regulatory/payer article that belongs in Slot 1 or 2, not Slot 3 Tech/AI \u2014 it has no technology or AI content whatsoever."
+  },
+  {
+    "date": "2026-12-19",
+    "headline": "This week in charts: Which biotech VCs team up the most?",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article failed to load (403 Forbidden), so there is no verifiable content to assess \u2014 the shortlist summary is based on the headline alone, not actual article substance."
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "run_date": "2026-12-19",
+  "generated_at": "2026-12-19T16:29:11Z",
+  "counts": {
+    "gmail_items": 126,
+    "tier2_items": 88,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "b7bd862c24469265",
+      "headline": "AstraZeneca seals Rhythm deal for $11.2B",
+      "source": "BioSpace",
+      "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWjk8R21sYN5VTyw9_8c8JtbV3Z50p5YBwtDN5GS5Sn5nR3bW7lCGcx6lZ3pVVWgQxQ4T_HYzW5mMQyt4WNvkPW6fD4DY5NvKRbN115SWrYJ9TmW7_RdTr3_551rW5G5FnM61FQMSW8tRVmS8N4YKlN3W17qvszLHgW5YkJ4748z5q8W331h6k7MMCM0W6gYBhl5BzyqTW88HgB-7jYLNwW7_NlpZ7Yk_5gW16DLPs81YPwRW6-m-BV7YtXjZW6P1CW_61cnfgW5QR7726GP_y7W350glr7-md2-W7N_rWL96lSzRW4x4m8Y71nRbyW17hmcs4jdm2vW5BHgQJ88GV4PW2D1lQ73yz8qNW5BkmQV19QmVLVjV04B1xq2cbW6HCTnY8skjYNVhbZQx6WH8GPVPL35Z8pqyTSVP7VhK3T-NYQVpZTfL62qSxYW5DqKXY7_99p0VJBXWk7WXTzQW9fLbvg3NZfDCW6PQhKb8Ydf7ZW5L909F2wQYZCW7_QFNT2N3Q3HW643kmQ7jgn7WW5qGZw44q-jVpW2Pz8956lKn6PW9gWH6B6y5XCXf1X4qH004",
+      "slot": 1,
+      "summary": "Plus, Pfizer faces $5B patent cliff hit for 2027 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "why_it_matters": "Promoted from 'also considered' because the original slot-1 pick (FDA Press Releases) shipped a dead link.",
+      "signal_tags": [],
+      "reading_time": "N/A"
+    },
+    {
+      "article_id": "ecf7f5c2b8ebf70b",
+      "headline": "Healthcare in 2026: A road map for what's next",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a28a2a7d89b585c0f4bbe5cfc0/711227705f4a45410000021ef3a0bcc2/71122770-5f4a-4541-aa88-fc73b373cc46",
+      "slot": 2,
+      "summary": "McKinsey's 2026 healthcare road map synthesizes the major structural forces reshaping the sector, including health IT evolution, payer dynamics, and shifts in care delivery models. As a periodic consulting publication, it aims to surface trends 12\u201318 months before they reach consensus, making it a strategic orientation tool for investors and operators. Coverage spans themes relevant to health data infrastructure, managed care, and digital health subsectors.",
+      "why_it_matters": "For investors building 2027 positioning frameworks, McKinsey's sector-wide synthesis helps identify where structural tailwinds and headwinds are forming across payer, provider, and health tech subsectors before they become priced in.",
+      "signal_tags": [
+        "priority:high",
+        "ticker_match:HCAT",
+        "ticker_match:HR",
+        "source_type:consulting",
+        "analytical_depth",
+        "actionability"
+      ],
+      "reading_time": "8 min",
+      "snippet_only": true
+    }
+  ]
+}
