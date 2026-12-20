@@ -17926,5 +17926,95 @@
     "extraction_tier": "jina",
     "passed": false,
     "reason": "The article failed to load (403 Forbidden), so there is no verifiable content to assess \u2014 the shortlist summary is based on the headline alone, not actual article substance."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "FDA clears Novo's Glemway (CagriSema), 1st amylin combo for weight loss",
+    "source": "BioSpace",
+    "url": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article has substantive depth covering the FDA approval, competitive positioning against Lilly, pricing strategy analysis, clinical trial data comparisons (REDEFINE 1 and REDEFINE 4), and meaningful analyst commentary from BMO and Jefferies on Novo's franchise implications."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "The strange biological 'conjectures' made by Anthropic's AI",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a STAT News daily newsletter digest covering multiple unrelated stories; the Anthropic/Claude biological conjectures item is only a brief 150-word blurb rather than the deep analytical piece the shortlist summary implies, and the full text does not match the target Slot 2 Finance/Macro theme at all."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Healthcare in 2026: A road map for what's next",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a28a2a7d89b585c0f4bbe5cfc0/711227705f4a45410000021ef3a0bcc2/71122770-5f4a-4541-aa88-fc73b373cc46",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey's annual healthcare road map is a substantive, forward-looking strategic synthesis from a high-priority consulting source, covering payer/provider/HST dynamics, AI-driven M&A targets, and EBITDA projections that are directly actionable for sector positioning."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "The strange biological 'conjectures' made by Anthropic's AI",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a newsletter digest (STAT's Morning Rounds) where the Claude conjectures story is only a brief 3-paragraph blurb among five unrelated items, lacking the analytical depth, detail, or standalone substance required for Slot 3."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Senate sends healthcare legislative package to President Trump's desk",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a healthcare policy/legislation article that belongs in Slot 1, not Slot 3 (Tech/AI) \u2014 it covers congressional passage of Medicare prior authorization, PBM reform, and pharmacist reimbursement provisions with no meaningful AI or technology angle."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Widgets and Workbenches (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaKKUjXYfpywVAO7WQPUrYUUEWZtvfByuffnbJMBNJ0.HLlV4r4WWEYmZlcfgnhjeQ",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a weekly newsletter digest/table of contents for Stratechery \u2014 it summarizes other articles rather than providing substantive analysis itself, making it too thin to stand alone as a Slot 3 selection despite the high-priority source."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Adobe FY 4Q'26: Deceleration Ahead of Schedule",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/adobe-fy-4q26-deceleration-ahead",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantively paywalled \u2014 the actual analytical depth (AI vulnerability analysis, competitive moat breakdown, financial model) is locked behind a subscription, leaving only a thin teaser with surface-level ARR figures that don't meet the depth standard required for the slot."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Hospitals ask appeals court for emergency block on 340B rebate pilot",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/providers/hospital-industry-files-lawsuit-block-hhs-340b-rebate-pilot-again",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a healthcare regulatory/legal article about the 340B rebate pilot program and belongs to Slot 1 (Healthcare/Biopharma), not Slot 3 (Tech/AI), with no connection to technology or artificial intelligence."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+    "source": "Nautilus",
+    "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is substantive and accurate to the shortlist summary, but it is a Nautilus science explainer aimed at a general audience \u2014 it lacks the analytical depth, investment-relevant framing, and practitioner perspective that this reader strongly prefers, and the AI angle is materials science / clean energy rather than the healthcare/biotech AI convergence that scores highest with this profile."
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+    "source": "Nautilus",
+    "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is substantive and accurate to its summary, but it reads as a general science explainer about materials science automation rather than a cross-domain insight that would pass the 'would I forward this?' test for a sophisticated investor audience \u2014 it lacks the analytical depth, investment-relevant framing, or structural market insight that characterizes the reader's strong preferences, and the biopharma/AI-biology angle is peripheral rather than central."
   }
 ]

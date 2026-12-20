@@ -1,0 +1,49 @@
+{
+  "run_date": "2026-12-20",
+  "generated_at": "2026-12-20T16:46:02Z",
+  "counts": {
+    "gmail_items": 123,
+    "tier2_items": 71,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "27abd81ccfaf8728",
+      "headline": "FDA clears Novo's Glemway (CagriSema), 1st amylin combo for weight loss",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss",
+      "slot": 1,
+      "summary": "The FDA approved Novo Nordisk's Glemway (CagriSema) \u2014 the first GLP-1/amylin combination therapy \u2014 for weight management, achieving 22.7% mean weight loss at 68 weeks in REDEFINE 1. Despite losing a head-to-head trial against Lilly's Zepbound (20.2% vs. 23.6% weight loss), Novo is pursuing an aggressive volume strategy with pricing at $149/$299, undercutting both Wegovy and Zepbound. Analysts are split on whether this pricing creates a 'bridging' revenue opportunity or risks cannibalizing Novo's existing franchise before retatrutide and other next-gen therapies arrive.",
+      "why_it_matters": "This approval reshapes the GLP-1 competitive landscape with direct NVO vs. LLY pricing and efficacy dynamics, with meaningful near-term revenue implications for both companies and the broader metabolic disease investment thesis.",
+      "signal_tags": [
+        "catalyst_proximity",
+        "novelty",
+        "actionability",
+        "ticker_match:NVO"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "ecf7f5c2b8ebf70b",
+      "headline": "Healthcare in 2026: A road map for what's next",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a28a2a7d89b585c0f4bbe5cfc0/711227705f4a45410000021ef3a0bcc2/71122770-5f4a-4541-aa88-fc73b373cc46",
+      "slot": 2,
+      "summary": "McKinsey's 2026 healthcare road map outlines converging pressures on payers resetting risk portfolios in the wake of H.R.1, hospital systems pursuing AI-enabled operational transformation, and HST companies emerging as the fastest-growing segment with EBITDA projected to exceed $110B by 2029. AI-native entrants across the HST space are flagged as likely near-term M&A targets as incumbents seek to acquire capabilities rather than build them. The report provides a cross-sector strategic framework for where capital and deal flow will concentrate heading into 2027.",
+      "why_it_matters": "For investors with healthcare coverage universe exposure, this McKinsey synthesis maps the structural winners and M&A vectors across payers, providers, and HST \u2014 particularly useful for anticipating sector rotation and identifying acquisition-eligible AI-native names.",
+      "signal_tags": [
+        "high_priority_source",
+        "actionability",
+        "novelty",
+        "ticker_match:HCAT"
+      ],
+      "reading_time": "7 min",
+      "snippet_only": true
+    }
+  ]
+}
