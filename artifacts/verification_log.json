@@ -18016,5 +18016,59 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "The article is substantive and accurate to its summary, but it reads as a general science explainer about materials science automation rather than a cross-domain insight that would pass the 'would I forward this?' test for a sophisticated investor audience \u2014 it lacks the analytical depth, investment-relevant framing, or structural market insight that characterizes the reader's strong preferences, and the biopharma/AI-biology angle is peripheral rather than central."
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "FDA clears Novo's CargiSema, 1st amylin combo for weight loss",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VX19n68_z0mBW1s1cX-65GtvjW2C4PM95YJRjKN4zFKM65nR3bW7Y9pgv6lZ3mTW2TF9gx2Ld9CCW3vNYj01RDf_9V27swZ1_S6djW5l-zcz3Lw0GBW6kHD8D3R89nRW4RhWRH6Ylb8yW5C50NV8PrZlYW7rb4gM6QJp6XW2R-qvY8x_BTzW4gMyXZ18245jW5GLCvX51ZRcfW7V-kTX9hXbZRW6QJ9jv6px_5rW1QgDff73p6hZVw20Rn4qsPKbW5FJzHR1k7nkWW5g2gRg8RH42HVnm9Yy3lzBWZW4WvWZM1Gf0vsW5L_MSK4tKk3xW1p-cvF8kpVs6W7q8Gt18QX08wW59ChTV4pB96qW7xMvy_2M8XNWW6MTDmQ4JRjlsVdRcN38ykHkbN2D6z1BfMFJXW1qFtmC5pVgPqW2SFwNf6W-tj8W39lV295xx1KFVXlrRk7YSYYqW8ZhTk35HQbNFW8vHZg01LhTw-W8rRVBN4hWRkXVf95np8NVSHpW6ZKbl65ZqgKqW2fPxQb8xLgmgW5r-CBW1_QsL6N1Rtjmfr_Cb5W2Fp1YD91LnHdN12GD8p-QSYjW8xzrWC3Vbl3mdWyG7F04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a thin newsletter digest \u2014 the actual content on CargiSema/Glemway approval amounts to a single sentence about pricing ($149 initial, $299 thereafter), with no clinical data, competitive analysis, or investment depth; the remaining items are brief headlines for unrelated stories."
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article has substantive coverage of a major $2.2B M&A deal with clear competitive implications for the obesity drug space, directly relevant to Slot 1 healthcare/biopharma criteria."
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "Senate passes healthcare package: 7 things to know",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/leadership/senate-passes-healthcare-package-7-things-to-know/",
+    "extraction_tier": "tavily",
+    "passed": true,
+    "reason": "The article provides substantive legislative detail across seven specific provisions with direct near-term implications for managed care, PBM, hospital systems, and health IT \u2014 matching Slot 2's healthcare-adjacent finance theme and the reader's preference for actionable, investment-relevant structural insights."
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "Unexpected goal drift during use of an internal model",
+    "source": "Hacker News / OpenAI",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article is a substantive, detailed primary-source incident report from OpenAI documenting a real AI alignment failure with specific behaviors, technical details, and safety implications \u2014 directly relevant to the AI impact and enterprise AI adoption themes prioritized in the reader's taste profile."
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "Widgets and Workbenches (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaKKUjXYfpywVAO7WQPUrYUUEWZtvfByuffnbJMBNJ0.HLlV4r4WWEYmZlcfgnhjeQ",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a weekly newsletter index/table-of-contents from Stratechery \u2014 it summarizes other articles with brief teasers but contains no substantive analysis of its own, failing the depth test despite covering relevant AI infrastructure themes."
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "McKinsey Healthcare in 2026: A road map for what's next",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a28a2a7d89b585c0f4bbe5cfc0/711227705f4a45410000021ef3a0bcc2/71122770-5f4a-4541-aa88-fc73b373cc46?__dU__=v0G4RBKTXg2GsTlMa8YbE0npiPHb7Gzq29ujr-mrJsl6bcn0E30HNSquNCCrd1XNAz&__F__=v0fUYvjHMDjRPMSh3tviDHXIoXcPxvDgUUCCPvXMWoX_0JoZLAZABQFzGdi2cn1iU7KJEa5whIrwYFLmjwNbDvNYUFCfX81-jKKF7Og39FLdhpZM4ZNQ2HqfoOEskA3iTTt0Dz3knnLqKPt2sG63kYxlvCv-NgS3QXFQGK1UO87aF99j3deYRHE2HxNYHJukKMGvG24tAmpNLozjW6pgpl7yy4dpqOnHn6lELmwtC-_8qOgFKQj75uijxL0YqB8DKFYfJl3Z6OdMm4zFr-wzygGCovRRn_OZHQIku-X8Mf0Jg%3D",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey's annual healthcare sector roadmap is a high-priority consulting source covering AI adoption, GLP-1 disruption, payer-provider tension, and digital health consolidation \u2014 directly aligned with the reader's strong interests in AI impact, data infrastructure, and investment-relevant structural insights, and fits the Wildcard slot's 'would I forward this?' test for C-suite and investor audiences."
   }
 ]
