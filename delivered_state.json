@@ -135,6 +135,14 @@
     {
       "id": "efe017859b50f3ab",
       "date": "2026-12-21"
+    },
+    {
+      "id": "422d192d124e72eb",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "0580672d54e4dbb0",
+      "date": "2026-12-22"
     }
   ],
   "reader_pushed": {
@@ -478,6 +486,8 @@
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/": "2026-12-21",
     "https://email.mckinsey.com/T/v71000001a28a2a7d89b585c0f4bbe5cfc0/711227705f4a45410000021ef3a0bcc2/71122770-5f4a-4541-aa88-fc73b373cc46?__dU__=v0G4RBKTXg2GsTlMa8YbE0npiPHb7Gzq29ujr-mrJsl6bcn0E30HNSquNCCrd1XNAz&__F__=v0fUYvjHMDjRPMSh3tviDHXIoXcPxvDgUUCCPvXMWoX_0JoZLAZABQFzGdi2cn1iU7KJEa5whIrwYFLmjwNbDvNYUFCfX81-jKKF7Og39FLdhpZM4ZNQ2HqfoOEskA3iTTt0Dz3knnLqKPt2sG63kYxlvCv-NgS3QXFQGK1UO87aF99j3deYRHE2HxNYHJukKMGvG24tAmpNLozjW6pgpl7yy4dpqOnHn6lELmwtC-_8qOgFKQj75uijxL0YqB8DKFYfJl3Z6OdMm4zFr-wzygGCovRRn_OZHQIku-X8Mf0Jg%3D": "2026-12-21",
     "https://www.gmo.com/americas/research-library/global-deep-value-why-we-believe-it-remains-poised-to-win-in-2027_insights": "2026-12-21",
-    "https://thetranscript.substack.com/p/12-21-2026-housing-doldrums?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMzAzMDI5NzAsImlhdCI6MTc5Nzg2NDYzMywiZXhwIjoxODAwNDU2NjMzLCJpc3MiOiJwdWItMzI0NTEiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.sfebt3vVEd9mJInFzl1nDPkf_ckH9zmkGQUUeSLjHnk": "2026-12-21"
+    "https://thetranscript.substack.com/p/12-21-2026-housing-doldrums?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMzAzMDI5NzAsImlhdCI6MTc5Nzg2NDYzMywiZXhwIjoxODAwNDU2NjMzLCJpc3MiOiJwdWItMzI0NTEiLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.sfebt3vVEd9mJInFzl1nDPkf_ckH9zmkGQUUeSLjHnk": "2026-12-21",
+    "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/": "2026-12-22",
+    "https://email.mckinsey.com/T/v71000001a29419d2f7c50dbf6e9666b528/20c4e1ed711b40ea0000021ef3a0bcc2/20c4e1ed-711b-40ea-b5a9-421635902ffc": "2026-12-22"
   }
 }

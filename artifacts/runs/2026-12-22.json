@@ -1,0 +1,49 @@
+{
+  "run_date": "2026-12-22",
+  "generated_at": "2026-12-22T18:45:01Z",
+  "counts": {
+    "gmail_items": 132,
+    "tier2_items": 86,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "422d192d124e72eb",
+      "headline": "Gilead's multiple myeloma cell therapy approved by FDA",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+      "slot": 1,
+      "summary": "The FDA has approved Gilead's CAR-T therapy Zenddmya (anito-cel) for multiple myeloma, an asset acquired through Gilead's ~$8B buyout of Kite. The approval comes after recent analyst skepticism about its ability to compete with Johnson & Johnson and Legend Biotech's Carvykti, the class leader. The green light resolves a key binary catalyst and sets up a direct commercial battle in a high-value oncology segment.",
+      "why_it_matters": "A fresh FDA approval for GILD in a contested CAR-T market creates an immediate catalyst for analyst estimate revisions and forces a reassessment of competitive positioning between Zenddmya and Carvykti, with direct implications for GILD, JNJ, and LEGN positioning.",
+      "signal_tags": [
+        "ticker_match:GILD",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "2 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "0580672d54e4dbb0",
+      "headline": "McKinsey: Private capital in 2026 \u2014 A road map for what's next",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a29419d2f7c50dbf6e9666b528/20c4e1ed711b40ea0000021ef3a0bcc2/20c4e1ed-711b-40ea-b5a9-421635902ffc",
+      "slot": 2,
+      "summary": "McKinsey's 2026 private capital roadmap synthesizes key trends across private equity, credit, and venture capital heading into 2027, covering where institutional capital is flowing including healthcare services, AI infrastructure, and buyout activity. The report likely addresses LP deployment dynamics, dry powder deployment rates, and evolving risk/return expectations in a higher-rate environment. As a periodic high-priority consulting publication, it offers structural rather than short-term perspective.",
+      "why_it_matters": "Provides a macro-structural lens on private capital allocation that directly informs portfolio positioning across healthcare services, AI infrastructure, and buyout themes relevant to the reader's investment universe.",
+      "signal_tags": [
+        "high_priority_source",
+        "source_type:consulting",
+        "structural_market_insight",
+        "novelty"
+      ],
+      "reading_time": "8 min",
+      "snippet_only": true
+    }
+  ]
+}

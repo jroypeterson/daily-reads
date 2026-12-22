@@ -18070,5 +18070,77 @@
     "extraction_tier": "snippet_fallback",
     "passed": true,
     "reason": "McKinsey's annual healthcare sector roadmap is a high-priority consulting source covering AI adoption, GLP-1 disruption, payer-provider tension, and digital health consolidation \u2014 directly aligned with the reader's strong interests in AI impact, data infrastructure, and investment-relevant structural insights, and fits the Wildcard slot's 'would I forward this?' test for C-suite and investor audiences."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Gilead's multiple myeloma cell therapy approved by FDA",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "Solid FDA approval news for GILD with competitive context against Carvykti, clear ticker relevance, and near-term analyst revision implications \u2014 fits Slot 1 criteria well despite being a brief rather than deep analysis."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Bloomberg Markets Daily: AI debt deluge \u2014 $1 trillion more expected",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The full article text is a Bloomberg newsletter wrapper with no substantive content visible \u2014 the body is truncated to navigation/menu boilerplate, so there is no actual depth on the AI debt thesis to evaluate or summarize."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "McKinsey: Private capital in 2026 \u2014 A road map for what's next",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a29419d2f7c50dbf6e9666b528/20c4e1ed711b40ea0000021ef3a0bcc2/20c4e1ed-711b-40ea-b5a9-421635902ffc",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey's annual private capital roadmap is a high-priority periodic consulting publication with structural market depth, directly matching the reader's interest in private markets, VC insights, and institutional capital flows \u2014 well-suited for Slot 2."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "source": "Hacker News / mutable.cc",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "Despite an interesting regulatory capture thesis, the article is a thinly sourced blog post from a self-described 'penny-pincher' tracking AI subscription costs \u2014 it lacks analytical depth, relies on anecdotal pricing comparisons, and presents speculative lobbying claims without rigorous evidence, falling well below the reader's standard for investment-relevant structural insight."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Humana's stock is surging thanks to Medicare Advantage \u2014 here's what could test it next year",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a Finance/Markets article about Humana's Medicare Advantage stock performance (Slot 2), not a Tech/AI article, and the full content is thin \u2014 a 2-minute MarketWatch piece lacking the analytical depth this reader requires."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "HHS watchdog probes Epic over information blocking",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article content is almost entirely navigation chrome and site boilerplate \u2014 the actual investigative journalism about the Epic OIG probe was truncated before any substantive reporting appeared, leaving no real content to evaluate for depth, accuracy, or slot fit."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "source": "Mistral AI (via Hacker News)",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a corporate announcement / marketing blog post for Mistral's new research team rather than a substantive analytical piece \u2014 it lacks the depth, independent analysis, and investment-relevant insight the reader's taste profile demands, and reads more like a press release than the practitioner or analytical content the reader prizes."
+  },
+  {
+    "date": "2026-12-22",
+    "headline": "AbbVie licenses obesity drug from Chinese company (GLP-1/GIP combo)",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a Slot 1 Healthcare/Biopharma story about a pharma licensing deal \u2014 it has no meaningful Tech/AI content and does not belong in the Tech/AI slot."
   }
 ]
