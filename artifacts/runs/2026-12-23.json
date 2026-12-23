@@ -1,0 +1,62 @@
+{
+  "run_date": "2026-12-23",
+  "generated_at": "2026-12-23T18:39:16Z",
+  "counts": {
+    "gmail_items": 128,
+    "tier2_items": 85,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "da50a31096ac720f",
+      "headline": "Compass' closely watched psychedelic medicine to get speedy FDA review",
+      "source": "BioPharma Dive",
+      "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+      "slot": 1,
+      "summary": "The FDA has accepted Compass Pathways' NDA for COMP360 (synthetic psilocybin) for treatment-resistant depression under Priority Review, setting a PDUFA date no later than July 4, 2027. This marks a historic first \u2014 no psychedelic compound has previously reached formal NDA review at the FDA. Investors and analysts will now focus on the upcoming advisory committee process and any potential risk mitigation strategy (REMS) requirements that could complicate commercialization.",
+      "why_it_matters": "CMPX has a hard catalyst anchor roughly six months out, making this actionable for event-driven positioning in a novel, closely watched therapeutic category with significant unmet need in treatment-resistant depression.",
+      "signal_tags": [
+        "ticker_match:CMPX",
+        "catalyst_proximity",
+        "novelty",
+        "actionability",
+        "high_priority_source"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "e61273e0e443b3c5",
+      "headline": "FDA picks up Merck, Moderna and Compass drug applications",
+      "source": "BioSpace",
+      "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWDHQc1sQ9wLW3lRXwJ5qWZfNW6L2xF55YWrRJN24tzwx5nR3bW7Y9pgv6lZ3nsW8Th95x8vsTzQW3rkrbj4Pwm2dW4MpBPC5lsgz4MmNRlq1JtJGW6M4vvP4sNC9qW6FJ7Nd1BrTGJN8M8xzd8xdRhM116pH4_mncW1jyCpq6sLs8dW786bSQ5dmTGdW8NjjJ_1FZlp9W3n51tq5fKhPrW3RplCw2KRp97W2zp5xJ6btBzxW15mSyl51mHsQW4LQPWt1_YPhyN4HwkfHgK7t5W10D7qq8PTbWKW3L1NLj5c2rCjW49rkq48626dfW2H1sb_1_cs_pW4H20b-62kZFhW627pq21SY9FDW3vYzhd65923fW4jD-1b6C_Dw_W17l98G9c7gqdW4JHMWM1MP8J1W5dpWym5k_kpQW7Wzcdb8rrVQrW6XS6Hj4LqZtvW6xN-Ht7GqfKbW6RS5Y643qlFdW2_JJMx77rPQrW6QVB4N2bQzw2W6C1mtw23V9NgN8WfYH4ympTrW12jGMq5zslkvN8pw7qlY1K3GW8hx3Wk57hDGXW5bfr0f8pxLMbW3jTdTN1nhyvdVTj7fw5ZhD5Zf925VN604",
+      "slot": 2,
+      "summary": "Plus, BioSpace&#39;s top trends of 2026 \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f \u034f",
+      "why_it_matters": "Promoted from 'also considered' because the original slot-2 pick (Scuttleblurb) shipped a dead link.",
+      "signal_tags": [],
+      "reading_time": "N/A"
+    },
+    {
+      "article_id": "6ccea6d3ebc06b1a",
+      "headline": "Private capital in 2026: A road map for what's next",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a29419d2f7c50dbf6e9666b528/20c4e1ed711b40ea0000021ef3a0bcc2/20c4e1ed-711b-40ea-b5a9-421635902ffc?__dU__=v0G4RBKTXg2GsTlMa8YbE0npiPHb7Gzq29ujr-mrJsl6bcn0E30HNSquNCCrd1XNAz&__F__=v0fUYvjHMDjRPMSh3tviDHXIoXcPxvDgUUCCPvXMWoX_0JoZLAZABQFzGdi2cn1iU7KJEa5whIrwYFLmjwNbDvNYUFCfX81-jKKF7Og39FLdhpZM4ZNQ2HqfoOEskA3iTTt0Dz3knnLqKPt2sG63kYxlvCv-NgS3QXFQGK1UO87aF99j3deYRHE2HxNYHJukKMGvG24tAmpNLozjW6pgpl7yy4dpqOnHn6lELmwtC-_8ojEAi7QJyFKBDp58_tLl_CUnERaHjplaSXWyik48L1tB-iAJcCnw8KIku-X8Mf0Jg%3D",
+      "slot": 4,
+      "summary": "McKinsey's annual private capital outlook synthesizes key themes shaping PE, venture, and private credit heading into 2026-2027, covering deployment pace, sector rotation, and private credit's evolving role as rates stabilize. The analysis includes healthcare services deal activity and the ongoing exit backlog of PE-backed healthcare assets seeking liquidity. It serves as a strategic anchor for understanding where institutional capital will flow across the private markets landscape.",
+      "why_it_matters": "Understanding private capital deployment trends and exit dynamics directly informs expectations for healthcare M&A activity, company valuations, and financing conditions for coverage-universe names.",
+      "signal_tags": [
+        "priority:high",
+        "venture_capital_insights",
+        "private_markets_risks",
+        "forward_looking",
+        "analytical_depth"
+      ],
+      "reading_time": "8 min",
+      "snippet_only": true
+    }
+  ]
+}

@@ -18142,5 +18142,86 @@
     "extraction_tier": "jina",
     "passed": false,
     "reason": "This is a Slot 1 Healthcare/Biopharma story about a pharma licensing deal \u2014 it has no meaningful Tech/AI content and does not belong in the Tech/AI slot."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "FDA picks up Merck, Moderna and Compass drug applications",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWDHQc1sQ9wLW3lRXwJ5qWZfNW6L2xF55YWrRJN24tzwx5nR3bW7Y9pgv6lZ3nsW8Th95x8vsTzQW3rkrbj4Pwm2dW4MpBPC5lsgz4MmNRlq1JtJGW6M4vvP4sNC9qW6FJ7Nd1BrTGJN8M8xzd8xdRhM116pH4_mncW1jyCpq6sLs8dW786bSQ5dmTGdW8NjjJ_1FZlp9W3n51tq5fKhPrW3RplCw2KRp97W2zp5xJ6btBzxW15mSyl51mHsQW4LQPWt1_YPhyN4HwkfHgK7t5W10D7qq8PTbWKW3L1NLj5c2rCjW49rkq48626dfW2H1sb_1_cs_pW4H20b-62kZFhW627pq21SY9FDW3vYzhd65923fW4jD-1b6C_Dw_W17l98G9c7gqdW4JHMWM1MP8J1W5dpWym5k_kpQW7Wzcdb8rrVQrW6XS6Hj4LqZtvW6xN-Ht7GqfKbW6RS5Y643qlFdW2_JJMx77rPQrW6QVB4N2bQzw2W6C1mtw23V9NgN8WfYH4ympTrW12jGMq5zslkvN8pw7qlY1K3GW8hx3Wk57hDGXW5bfr0f8pxLMbW3jTdTN1nhyvdVTj7fw5ZhD5Zf925VN604",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article content is essentially a hollow newsletter shell \u2014 it contains only a brief teaser sentence about FDA acceptances with zero substantive detail on PDUFA dates, trial data, or clinical context, and is dominated by promotional BioSpace content (Best Places to Work, job listings, regional maps)."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Compass' closely watched psychedelic medicine to get speedy FDA review",
+    "source": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article is substantive, confirms a hard PDUFA date of July 4, 2027 for the first psychedelic compound to reach formal NDA review at FDA, and provides meaningful regulatory context including priority review designation \u2014 directly relevant to Slot 1 event-driven investing."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://scuttleblurb.com",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "Scuttleblurb's slops edition offers exactly the kind of multi-company analytical depth \u2014 covering HEICO, AVGO, NVDA, AMZN, and Mistral \u2014 that matches the reader's strong preferences for competitive moat analysis, AI infrastructure, and practitioner-level investment writing."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Markets Daily: $2.1 trillion menace",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/weakest-borrowers-face-a-2-1-trillion-debt-wall-they-can-t-escape",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This article belongs to Slot 2 (Finance/Macro), not Slot 3 (Tech/AI) \u2014 it covers leveraged credit markets and the refinancing wall facing weak borrowers, with no AI or technology content whatsoever."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Exclusive: Feds ramp up scrutiny of Epic's business practice",
+    "source": "STAT News",
+    "url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/VWH3tz7jTS3yN1Y1M4vfdN5qW1k1H6J5YT_N1N8kT_BW3qgz0W7lCdLW6lZ3pgVRPFBJ3fYR42N2v5lh8LlkWsVp8NM-18LWqlW9cSbnQ5Mx60dW3d59b87pkBW8W8s4G0y6_LC4BW5gLYzF2BjqB4W3NSyYH5h3SM-W4859H16mx_ZsW3R3-yQ5N34rXW2VLVGZ1wZKzMW6gns0z3BKTtnW422bz46PvvxLW3qjH8W4vfMcYW34Ndz34qD5w2W7lYS8M41CKM9W104FPp3P5937W7cr3RJ7b64NPW2K-ZGf4S6zQgW2P4Z037wT6VNW6373bP34MxlvW26KbFt7XKXqzW7BzvlQ8r1v2zW5YMq4C8Ytg-_f1D3-9l04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is fully paywalled \u2014 the actual content is inaccessible and the page renders only a STAT+ subscription upsell, so there is no substantive text to evaluate against the slot criteria."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Private capital in 2026: A road map for what's next",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a29419d2f7c50dbf6e9666b528/20c4e1ed711b40ea0000021ef3a0bcc2/20c4e1ed-711b-40ea-b5a9-421635902ffc?__dU__=v0G4RBKTXg2GsTlMa8YbE0npiPHb7Gzq29ujr-mrJsl6bcn0E30HNSquNCCrd1XNAz&__F__=v0fUYvjHMDjRPMSh3tviDHXIoXcPxvDgUUCCPvXMWoX_0JoZLAZABQFzGdi2cn1iU7KJEa5whIrwYFLmjwNbDvNYUFCfX81-jKKF7Og39FLdhpZM4ZNQ2HqfoOEskA3iTTt0Dz3knnLqKPt2sG63kYxlvCv-NgS3QXFQGK1UO87aF99j3deYRHE2HxNYHJukKMGvG24tAmpNLozjW6pgpl7yy4dpqOnHn6lELmwtC-_8ojEAi7QJyFKBDp58_tLl_CUnERaHjplaSXWyik48L1tB-iAJcCnw8KIku-X8Mf0Jg%3D",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "This is a private capital / PE markets article that fits Slot 4 (Wildcard) or Slot 2 (Finance/Macro) at best \u2014 it does not belong in Slot 3 (Tech/AI), and the full article text provides no actual content to verify substance beyond the shortlist summary itself."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "source": "Hacker News / NotebookCheck",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a developer-focused bug report / changelog summary about API quirks in Claude 5.6 \u2014 it has reasonable technical detail but lacks the analytical depth, investment relevance, or strategic insight required by the reader's taste profile, and reads more like a Hacker News complaint thread than the kind of infrastructure-level analysis the reader values."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Opinion: Your AI remembers your health history. Can you take it with you?",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a substantive opinion piece but belongs to Slot 1 (Healthcare/Biopharma) or Slot 4 (Wildcard) \u2014 it is primarily a health policy/patient rights argument about AI chat data portability, not a Tech/AI analysis of breakthroughs, infrastructure, or enterprise AI adoption, and it lacks the investment-relevant analytical depth (competitive moat, data infrastructure architecture, platform economics) that this reader's taste profile demands for the AI slot."
+  },
+  {
+    "date": "2026-12-23",
+    "headline": "Private capital in 2026: A road map for what's next",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a29419d2f7c50dbf6e9666b528/20c4e1ed711b40ea0000021ef3a0bcc2/20c4e1ed-711b-40ea-b5a9-421635902ffc?__dU__=v0G4RBKTXg2GsTlMa8YbE0npiPHb7Gzq29ujr-mrJsl6bcn0E30HNSquNCCrd1XNAz&__F__=v0fUYvjHMDjRPMSh3tviDHXIoXcPxvDgUUCCPvXMWoX_0JoZLAZABQFzGdi2cn1iU7KJEa5whIrwYFLmjwNbDvNYUFCfX81-jKKF7Og39FLdhpZM4ZNQ2HqfoOEskA3iTTt0Dz3knnLqKPt2sG63kYxlvCv-NgS3QXFQGK1UO87aF99j3deYRHE2HxNYHJukKMGvG24tAmpNLozjW6pgpl7yy4dpqOnHn6lELmwtC-_8ojEAi7QJyFKBDp58_tLl_CUnERaHjplaSXWyik48L1tB-iAJcCnw8KIku-X8Mf0Jg%3D",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey's annual private capital road map is a high-priority source with strong alignment to the reader's moderate preferences for private markets risks, deep business diligence, and venture capital insights \u2014 and the healthcare deal flow angle adds direct relevance to the coverage universe."
   }
 ]

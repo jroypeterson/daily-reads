@@ -4275,5 +4275,36 @@
         "url": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "checked_unique": 58,
+    "checked_slots": 58,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 1,
+      "triage_dropped": 1,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [
+      {
+        "slot": 2,
+        "broken_source": "Scuttleblurb",
+        "broken_url": "https://scuttleblurb.com",
+        "substitute_source": "BioSpace",
+        "substitute_headline": "FDA picks up Merck, Moderna and Compass drug applications",
+        "substitute_url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWDHQc1sQ9wLW3lRXwJ5qWZfNW6L2xF55YWrRJN24tzwx5nR3bW7Y9pgv6lZ3nsW8Th95x8vsTzQW3rkrbj4Pwm2dW4MpBPC5lsgz4MmNRlq1JtJGW6M4vvP4sNC9qW6FJ7Nd1BrTGJN8M8xzd8xdRhM116pH4_mncW1jyCpq6sLs8dW786bSQ5dmTGdW8NjjJ_1FZlp9W3n51tq5fKhPrW3RplCw2KRp97W2zp5xJ6btBzxW15mSyl51mHsQW4LQPWt1_YPhyN4HwkfHgK7t5W10D7qq8PTbWKW3L1NLj5c2rCjW49rkq48626dfW2H1sb_1_cs_pW4H20b-62kZFhW627pq21SY9FDW3vYzhd65923fW4jD-1b6C_Dw_W17l98G9c7gqdW4JHMWM1MP8J1W5dpWym5k_kpQW7Wzcdb8rrVQrW6XS6Hj4LqZtvW6xN-Ht7GqfKbW6RS5Y643qlFdW2_JJMx77rPQrW6QVB4N2bQzw2W6C1mtw23V9NgN8WfYH4ympTrW12jGMq5zslkvN8pw7qlY1K3GW8hx3Wk57hDGXW5bfr0f8pxLMbW3jTdTN1nhyvdVTj7fw5ZhD5Zf925VN604"
+      }
+    ],
+    "dropped_items": [
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      }
+    ]
   }
 ]
