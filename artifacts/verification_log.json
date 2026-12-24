@@ -18223,5 +18223,95 @@
     "extraction_tier": "snippet_fallback",
     "passed": true,
     "reason": "McKinsey's annual private capital road map is a high-priority source with strong alignment to the reader's moderate preferences for private markets risks, deep business diligence, and venture capital insights \u2014 and the healthcare deal flow angle adds direct relevance to the coverage universe."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Gilead scores 'unprecedented' CAR T approval to rival Carvykti",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VW8MWh5PV22ZW2ynZ2z6_Xz8WW6B8lDm5YTqnnN5j5FQR5nR3bW7Y9pgv6lZ3m5W1HJPH31ngqW2N8ZRN-gHCD73W9793yH1P-btXW5-wFxl6X00TPW14rWM94jfTn8W57yxyR851kD2W17dY7X3jcqFHW7hnTBS5g1_NTVWL1q76-32xJN1SgNJv9HgPxW5Vnn_b4lVW2zW22L0wN6Nyht5MvQT-6YW0kLW88s7pD7MW6_8W61KBrv7gQnX7W6FMZZB4GpjBVW7H7WVW5NP2bWW14lQ4K5FDg3TMJwNGfpktpDW6GYRHc1F24pGW8JR_vK3kYw6FW8hk-VC4wzZy2N4vBJQVh1Q-qV5bFJB57lt-TW93_3cC4DjJTTW6QYjb55MgtRxW2pgMwp3LDRTNW73Qqk_6MgkBJW1mR0tS49ZsnGV79MVw8Hh2WjW3r8YVV6sfXkxVg5ZBQ6hCvJSW1r0WLg6D0DnDW4561NK2wRL1-W2qM9sp6-Nw17W5qvcb68vgXRNW4HBww31vbnVtW4n5rt_47W1YJW5zThls3rPdpVW2Z_0Mj99DR6TW6-Dh2n7lyY2CW52QQF12KJd6tf41QPl-04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is a thin newsletter wrapper with only a single analyst peak-sales figure ($4.6B) and no substantive analysis of the trial data, competitive positioning, mechanism of action, or investment implications \u2014 the full text is essentially a headline and one sentence of content surrounded by promotional material."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "source": "Hacker News / VectorWire",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a Tech/AI article about Nvidia's strategic pivot into frontier AI model development \u2014 it has no meaningful healthcare or biotech content beyond a passing mention of BioNeMo, and does not belong in Slot 1."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Widgets and Workbenches (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaKKUjXYfpywVAO7WQPUrYUUEWZtvfByuffnbJMBNJ0.HLlV4r4WWEYmZlcfgnhjeQ",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a weekly newsletter table-of-contents digest from Stratechery with no substantive article content \u2014 it lists headlines and one-line teasers for other pieces but contains no actual analysis, and it is clearly a Tech/AI topic with zero relevance to Healthcare/Biotech."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "No US-China showdown, for now \u2014 China extends US trade truce",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/china-extends-us-trade-truce-delaying-showdown-over-chip-curbs",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This article is about US-China trade policy and chip export controls \u2014 a macro/geopolitical topic with no meaningful connection to the Healthcare/Biotech slot, and the full article text was not actually rendered (only Bloomberg navigation boilerplate is present), making depth assessment impossible."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://scuttleblurb.com",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article is a Scuttleblurb 'slops' roundup covering HEICO, AVGO, NVDA, AMZN, and Mistral \u2014 it has no meaningful healthcare/biotech content and belongs in Tech/AI or Finance, not Slot 1."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "China, private biotech takeouts define 2026 dealmaking",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VWD7gz7JVpkBW25YgQj4N6prTW7Wb0M15YVWNDN6YWdt85nR3bW7Y9pgv6lZ3mzW22Vxv643s2fpVJjRvf94g4x0N4mDr6px855hW83G6XC69j4-zW4gLNMt7jb7rwN5_JvRSjCZWHW8nVphZ83QS-5W3K6WgS2yqqRZMRRJ21ylR8qW3-Jtqy1TgW_TN4HW8qJPCQHqW1FXpxW4KV85fW4TLtK-6G4S_TW8pbzdH7pqlrbW5tpVyM3fzg5vW4PGyfH6SYyFQW2ZHw765-nctKW2v7N8B24nNSdW7W3Vjv8ngvgCN1fRty8H8Q2KW1pWDn88k7NzcW5Bs1dX66vrcwW9bPbDl7f2pBNW7Wnmx885rjhjW9hBW9G7CGjmtW6kR1_356BcQvW3Z0Ty595GxtCW7jbPmM1z0Kr-W5RDzsl7blWzzW179ncD3JzlrsN29fn6znB6tVW45CPGR8jkpHZV3wWTB3B-_XQN2LqmhT-qNskW46Db285RfQCNW5j071F3Bhb_YN2c_xmnTDBS5W7vLwWQ8xz6PhN6cS7BxHhHXxW39LlnX8fLxM3W6XPJGv6ySGpKW5Kgd9P7X9VH9f8HbpvC04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The actual article content is a thin newsletter wrapper with almost no substantive analysis \u2014 it contains only two brief headlines and blurbs (Sanofi's $41B Insmed deal and Lilly's acquisitions) with no deal-by-deal breakdown, no pattern analysis, no China licensing detail, and no 2027 outlook content visible in the full text."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Exclusive: Feds ramp up scrutiny of Epic's business practice",
+    "source": "STAT News",
+    "url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/VWH3tz7jTS3yN1Y1M4vfdN5qW1k1H6J5YT_N1N8kT_BW3qgz0W7lCdLW6lZ3pgVRPFBJ3fYR42N2v5lh8LlkWsVp8NM-18LWqlW9cSbnQ5Mx60dW3d59b87pkBW8W8s4G0y6_LC4BW5gLYzF2BjqB4W3NSyYH5h3SM-W4859H16mx_ZsW3R3-yQ5N34rXW2VLVGZ1wZKzMW6gns0z3BKTtnW422bz46PvvxLW3qjH8W4vfMcYW34Ndz34qD5w2W7lYS8M41CKM9W104FPp3P5937W7cr3RJ7b64NPW2K-ZGf4S6zQgW2P4Z037wT6VNW6373bP34MxlvW26KbFt7XKXqzW7BzvlQ8r1v2zW5YMq4C8Ytg-_f1D3-9l04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article URL resolves to a redirect/tracking page with no actual article content \u2014 only a redirect notice \u2014 making it impossible to verify substance, depth, or accuracy of the shortlist summary."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "The market is pricing AI for drug discovery",
+    "source": "Marginal Revolution / FT",
+    "url": "https://feeds.feedblitz.com/~/977667635/0/marginalrevolution~The-market-is-pricing-AI-for-drug-discovery.html",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a thin blog-style excerpt with minimal substance \u2014 it quotes one line from a source, cites a single data point (33% basket return), and links out to a paywalled FT piece rather than providing the actual analysis itself."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "No US-China showdown, for now \u2014 China extends US trade truce",
+    "source": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/china-extends-us-trade-truce-delaying-showdown-over-chip-curbs",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The full article text is entirely navigation/boilerplate content from Bloomberg's website with no actual article body \u2014 the piece was truncated before any substantive content loaded, making it impossible to verify depth, accuracy of the summary, or investment-relevant analysis."
+  },
+  {
+    "date": "2026-12-24",
+    "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "source": "Hacker News / VectorWire",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article has substantial depth covering Nvidia's strategic pivot to frontier AI model development across five open-model lines, with direct implications for competitive moat analysis, customer conflict dynamics with hyperscalers, and a novel hardware-to-recurring-revenue business model shift \u2014 all strongly aligned with the reader's preferences for competitive moat analysis, AI impact, and investment-relevant insights."
   }
 ]

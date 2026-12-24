@@ -1,0 +1,32 @@
+{
+  "run_date": "2026-12-24",
+  "generated_at": "2026-12-24T18:18:14Z",
+  "counts": {
+    "gmail_items": 127,
+    "tier2_items": 87,
+    "selected_articles": 1
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "61826cfb22669c97",
+      "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "Hacker News / VectorWire",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "slot": 3,
+      "summary": "Jensen Huang declared Nvidia a 'frontier AI model company' on the No Priors podcast, detailing five open-model lines (Nemotron for language, Cosmos for physical AI, Groot for robotics, Alpamayo for autonomous driving, and BioNeMo for biology) with claims of frontier leadership in all but language. The strategy positions Nvidia's models as near-frontier commodity infrastructure that enterprises post-train into specialized systems, explicitly not competing with OpenAI/Anthropic/Gemini at the top but winning in vertical deployment. Huang also signaled a major business model shift \u2014 moving from selling chips to 'renting' monitored hardware throughout its lifecycle, which he called a path to 'one of the largest recurring revenues businesses in the world.'",
+      "why_it_matters": "This strategic pivot reframes NVDA's moat from pure silicon to a vertically integrated AI stack \u2014 accelerating moat analysis but raising real customer conflict risk with the frontier labs (OpenAI, Google, Anthropic) that are simultaneously Nvidia's largest GPU customers, with the rental/monitoring model adding a novel recurring revenue dimension worth pricing into long-term valuation.",
+      "signal_tags": [
+        "ticker_match:NVDA",
+        "novelty",
+        "actionability",
+        "ai_impact"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    }
+  ]
+}
