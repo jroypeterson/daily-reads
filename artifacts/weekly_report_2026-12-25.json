@@ -1,0 +1,407 @@
+{
+  "period_start": "2026-12-19",
+  "period_end": "2026-12-25",
+  "generated_at": "2026-12-25T18:19:12.824437+00:00",
+  "source_health": {
+    "active_sources": 19,
+    "total_configured": 25,
+    "missing_sources": [
+      "A Letter a Day",
+      "Fierce Biotech",
+      "Fierce Pharma"
+    ],
+    "quiet_slow": [
+      "Howard Marks memos (Brookfield)",
+      "Oaktree Insights"
+    ],
+    "missing_always_read": [
+      "A Letter a Day"
+    ],
+    "quiet_slow_always_read": [],
+    "paused": [
+      "Biotech Primer"
+    ],
+    "total_gmail_items": 886,
+    "total_tier2_items": 586,
+    "days_with_runs": 7,
+    "roster": [
+      [
+        "healthcare_daily",
+        [
+          {
+            "name": "BioSpace",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 15
+          },
+          {
+            "name": "Fierce Biotech",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Fierce Pharma",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "STAT News",
+            "category": "healthcare_daily",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 17
+          }
+        ]
+      ],
+      [
+        "healthcare_weekly",
+        [
+          {
+            "name": "Biotech Primer",
+            "category": "healthcare_weekly",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          }
+        ]
+      ],
+      [
+        "healthcare_policy",
+        [
+          {
+            "name": "KFF Health News",
+            "category": "healthcare_policy",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 7
+          }
+        ]
+      ],
+      [
+        "finance_macro",
+        [
+          {
+            "name": "A Letter a Day",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": true,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Consilient Observer",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "MBI",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 6
+          },
+          {
+            "name": "Scuttleblurb",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 13
+          },
+          {
+            "name": "The Transcript",
+            "category": "finance_macro",
+            "frequency": "weekly",
+            "always_read": true,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "Value Investors Insight",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": true,
+            "active": true,
+            "email_count": 1
+          },
+          {
+            "name": "Apollo Daily Spark (Torsten Slok)",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 55
+          },
+          {
+            "name": "Bloomberg",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 58
+          },
+          {
+            "name": "Bloomberg (subscription notices)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": true,
+            "email_count": 6
+          },
+          {
+            "name": "Howard Marks memos (Brookfield)",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "Morning Brew",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 6
+          },
+          {
+            "name": "Oaktree Insights",
+            "category": "finance_macro",
+            "frequency": "monthly",
+            "always_read": false,
+            "active": false,
+            "email_count": 0
+          },
+          {
+            "name": "WSJ Newsletters",
+            "category": "finance_macro",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 21
+          }
+        ]
+      ],
+      [
+        "finance_weekly",
+        [
+          {
+            "name": "Stratechery",
+            "category": "finance_weekly",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          }
+        ]
+      ],
+      [
+        "consulting",
+        [
+          {
+            "name": "BCG",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "McKinsey",
+            "category": "consulting",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 19
+          }
+        ]
+      ],
+      [
+        "broad_curious",
+        [
+          {
+            "name": "The Atlantic",
+            "category": "broad_curious",
+            "frequency": "daily",
+            "always_read": false,
+            "active": true,
+            "email_count": 22
+          }
+        ]
+      ],
+      [
+        "journals",
+        [
+          {
+            "name": "NEJM",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          },
+          {
+            "name": "NEJM Weekend Briefing",
+            "category": "journals",
+            "frequency": "weekly",
+            "always_read": false,
+            "active": true,
+            "email_count": 2
+          }
+        ]
+      ]
+    ]
+  },
+  "selection_quality": {
+    "total_selected": 15,
+    "articles_per_day": [
+      1,
+      1,
+      3,
+      2,
+      4,
+      2,
+      2
+    ],
+    "avg_articles_per_day": 2.1,
+    "verified_pass": 15,
+    "verified_fail": 46,
+    "fail_reasons": [
+      "The article is fully paywalled \u2014 the actual content is inaccessible and the page renders only a STAT+ subscription upsell, providing zero substantive information to evaluate or summarize.",
+      "This is a weekly newsletter digest/table of contents from Stratechery \u2014 it links to and summarizes other articles but contains no substantive analysis itself, making it too thin to stand alone as a Slot 3 article despite the strong thematic relevance of the underlying pieces.",
+      "This is a healthcare/biopharma article about an FDA drug approval and competitive pricing strategy \u2014 it belongs in Slot 1, not Slot 3 (Tech/AI), and has no meaningful technology or AI dimension.",
+      "This is a healthcare regulatory/payer article that belongs in Slot 1 or 2, not Slot 3 Tech/AI \u2014 it has no technology or AI content whatsoever.",
+      "The article failed to load (403 Forbidden), so there is no verifiable content to assess \u2014 the shortlist summary is based on the headline alone, not actual article substance.",
+      "The article is a STAT News daily newsletter digest covering multiple unrelated stories; the Anthropic/Claude biological conjectures item is only a brief 150-word blurb rather than the deep analytical piece the shortlist summary implies, and the full text does not match the target Slot 2 Finance/Macro theme at all.",
+      "The article is a newsletter digest (STAT's Morning Rounds) where the Claude conjectures story is only a brief 3-paragraph blurb among five unrelated items, lacking the analytical depth, detail, or standalone substance required for Slot 3.",
+      "This is a healthcare policy/legislation article that belongs in Slot 1, not Slot 3 (Tech/AI) \u2014 it covers congressional passage of Medicare prior authorization, PBM reform, and pharmacist reimbursement provisions with no meaningful AI or technology angle.",
+      "The article is a weekly newsletter digest/table of contents for Stratechery \u2014 it summarizes other articles rather than providing substantive analysis itself, making it too thin to stand alone as a Slot 3 selection despite the high-priority source.",
+      "The article is substantively paywalled \u2014 the actual analytical depth (AI vulnerability analysis, competitive moat breakdown, financial model) is locked behind a subscription, leaving only a thin teaser with surface-level ARR figures that don't meet the depth standard required for the slot."
+    ],
+    "extraction_tiers": {
+      "trafilatura": 31,
+      "jina": 22,
+      "tavily": 2,
+      "snippet_fallback": 6
+    }
+  },
+  "feedback": {
+    "total_ratings": 0,
+    "score_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "avg_score": null,
+    "prior_week_avg": null,
+    "score_trend": "no data",
+    "new_taste_exemplars": 0
+  },
+  "always_read": {
+    "delivered": {
+      "Scuttleblurb": 7,
+      "MBI": 7,
+      "Value Investors Insight": 5,
+      "Consilient Observer": 2,
+      "The Transcript": 7
+    },
+    "missing": [
+      "A Letter a Day"
+    ]
+  },
+  "url_validation": {
+    "days_logged": 7,
+    "checked_slots": 379,
+    "total_broken": 10,
+    "surfaces": {
+      "article_warnings": 0,
+      "article_substituted": 2,
+      "triage_dropped": 8,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "top_warned_sources": [
+      [
+        "Stratechery",
+        7
+      ],
+      [
+        "FDA Press Releases",
+        1
+      ],
+      [
+        "Hacker News",
+        1
+      ],
+      [
+        "Scuttleblurb",
+        1
+      ]
+    ],
+    "dropped_items": [
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      },
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      },
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      },
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      },
+      {
+        "surface": "triage",
+        "source": "Hacker News",
+        "headline": "Linux on Apple Silicon M1-M6",
+        "url": ""
+      },
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      },
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      },
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      }
+    ]
+  }
+}

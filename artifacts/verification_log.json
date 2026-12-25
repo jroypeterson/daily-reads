@@ -18313,5 +18313,104 @@
     "extraction_tier": "trafilatura",
     "passed": true,
     "reason": "The article has substantial depth covering Nvidia's strategic pivot to frontier AI model development across five open-model lines, with direct implications for competitive moat analysis, customer conflict dynamics with hyperscalers, and a novel hardware-to-recurring-revenue business model shift \u2014 all strongly aligned with the reader's preferences for competitive moat analysis, AI impact, and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "Gilead scores 'unprecedented' CAR T approval to rival Carvykti",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VW8MWh5PV22ZW2ynZ2z6_Xz8WW6B8lDm5YTqnnN5j5FQR5nR3bW7Y9pgv6lZ3m5W1HJPH31ngqW2N8ZRN-gHCD73W9793yH1P-btXW5-wFxl6X00TPW14rWM94jfTn8W57yxyR851kD2W17dY7X3jcqFHW7hnTBS5g1_NTVWL1q76-32xJN1SgNJv9HgPxW5Vnn_b4lVW2zW22L0wN6Nyht5MvQT-6YW0kLW88s7pD7MW6_8W61KBrv7gQnX7W6FMZZB4GpjBVW7H7WVW5NP2bWW14lQ4K5FDg3TMJwNGfpktpDW6GYRHc1F24pGW8JR_vK3kYw6FW8hk-VC4wzZy2N4vBJQVh1Q-qV5bFJB57lt-TW93_3cC4DjJTTW6QYjb55MgtRxW2pgMwp3LDRTNW73Qqk_6MgkBJW1mR0tS49ZsnGV79MVw8Hh2WjW3r8YVV6sfXkxVg5ZBQ6hCvJSW1r0WLg6D0DnDW4561NK2wRL1-W2qM9sp6-Nw17W5qvcb68vgXRNW4HBww31vbnVtW4n5rt_47W1YJW5zThls3rPdpVW2Z_0Mj99DR6TW6-Dh2n7lyY2CW52QQF12KJd6tf41QPl-04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article URL is a redirect/tracking link that returns no actual article content \u2014 only a redirect page \u2014 so there is no substantive text to evaluate beyond the shortlist summary."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article is a Scuttleblurb 'slops' roundup covering AI infrastructure (AVGO, NVDA, AMZN, Mistral) and industrial/consumer businesses\u2014it has no meaningful healthcare/biotech content and belongs in Slot 3 (Tech/AI) or Slot 2 (Finance/Markets), not Slot 1."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+    "source": "Nautilus",
+    "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "Despite strong AI-biology thematic fit, this article belongs to Slot 3 (Tech/AI) rather than Slot 1 (Healthcare/Biotech), as it focuses on Anthropic's AI research methodology and a practitioner's first-person experience collaborating with an AI agent fleet\u2014not on FDA decisions, clinical trials, biopharma M&A, or pipeline news."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "Widgets and Workbenches (This Week in Stratechery)",
+    "source": "Stratechery",
+    "url": "https://stratechery.passport.online/c/AWGXFVDcfCRLGYaJYN8GubOwAaKKUjXYfpywVAO7WQPUrYUUEWZtvfByuffnbJMBNJ0.HLlV4r4WWEYmZlcfgnhjeQ",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a weekly newsletter digest/table-of-contents from Stratechery, not a substantive article \u2014 it contains only brief teasers for other content and belongs to Slot 3 (Tech/AI), not Slot 1 (Healthcare/Biotech)."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "2027 Outlook: 'Everything is sort of abnormal' as payers, providers navigate new pressures",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a consulting-flavored outlook piece with moderate depth but leans toward generic industry commentary from advisors rather than actionable investment analysis \u2014 it lacks the ticker-specific catalyst proximity or analytical rigor that fits the reader's strong preference for deep business diligence and investment-relevant insights, and the truncation cuts off before any structural conclusions."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "Inside Elevance Health's push for greater data connectivity",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a lightly promotional piece about Elevance earning an Epic Blue Ribbon certification, with little analytical depth, no financial data, and no meaningful investment-relevant insight beyond what's already in the shortlist summary."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "Open-source AI backers are organizing for a Washington fight",
+    "source": "Semafor (via Hacker News)",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article is about open-source AI lobbying and Washington policy fights \u2014 it has zero relevance to Healthcare/Biotech (Slot 1) and belongs to Tech/AI (Slot 3), though even there it is more of a news brief than a deep analytical piece."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "AI chatbots can give safe medical advice \u2014 until they get pushback",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article addresses an important AI safety failure mode in medical chatbots, but it fits Slot 3 (Tech/AI) far better than Slot 1 (Healthcare/Biotech), which is reserved for FDA decisions, clinical trial data, M&A, and pipeline news\u2014not AI governance research; additionally, the reader taste profile flags 'AI impact' and 'AI and biology intersection' as strong preferences that map to Slot 3, not Slot 1."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The full article text is a stub \u2014 only topic teasers and 'upcoming posts' lists with no substantive analysis actually reproduced, making it impossible to verify the depth claimed in the shortlist summary."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+    "source": "Nautilus",
+    "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article delivers genuine practitioner depth on the AI-biology interface through a first-person account from an evolutionary geneticist actively testing an Anthropic-generated conjecture, directly matching the reader's strong preference for AI-biology intersection content and analytical depth."
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "2027 Outlook: 'Everything is sort of abnormal' as payers, providers navigate new pressures",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is substantive but belongs to Slot 1 (Healthcare/Biopharma) as a structural payer-provider dynamics analysis, not Slot 4 Wildcard, and while it has real depth it leans toward advisory/consulting commentary rather than the cross-domain curiosity or 'would I forward this?' quality required for the Wildcard slot."
   }
 ]

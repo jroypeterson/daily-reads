@@ -4328,5 +4328,27 @@
         "url": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "checked_unique": 35,
+    "checked_slots": 35,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 0,
+      "triage_dropped": 1,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [],
+    "dropped_items": [
+      {
+        "surface": "triage",
+        "source": "Stratechery",
+        "headline": "Sharp Tech on Video: Building New Computers, OpenAI\u2019s Skydive and Claude Widgets, Physical World Moats",
+        "url": ""
+      }
+    ]
   }
 ]

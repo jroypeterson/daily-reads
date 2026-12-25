@@ -1,0 +1,33 @@
+{
+  "run_date": "2026-12-25",
+  "generated_at": "2026-12-25T18:19:11Z",
+  "counts": {
+    "gmail_items": 113,
+    "tier2_items": 80,
+    "selected_articles": 1
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "936aaaf30aa4ef8f",
+      "headline": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+      "source": "Nautilus",
+      "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+      "slot": 3,
+      "summary": "University of Chicago biologist Amy Herbert describes her lab's experience testing one of Anthropic's 270 'Claude Conjectures'\u2014AI-generated hypotheses about shark olfactory receptors drawn from public genomic databases\u2014as part of a $100M grant program. Herbert notes the actual lab collaboration has been 'very AI-light,' mediated through a human Anthropic researcher, with wet-lab validation (fluorescent RNA probes on olfactory epithelium tissue) only just beginning. The article cuts through the headline hype by emphasizing that the real innovation is the hypothesis-generation funnel\u20142.3 million leads narrowed to 270\u2014not the downstream experimental work, which remains conventional biology.",
+      "why_it_matters": "Provides a credible, unvarnished practitioner read on the gap between AI-generated scientific hypotheses and actual wet-lab validation, essential context for calibrating expectations around AI drug-discovery and genomics investment theses.",
+      "signal_tags": [
+        "priority:high",
+        "AI_biology_intersection",
+        "practitioner_perspective",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    }
+  ]
+}
