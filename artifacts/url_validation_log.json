@@ -4350,5 +4350,20 @@
         "url": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "checked_unique": 28,
+    "checked_slots": 28,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 0,
+      "triage_dropped": 0,
+      "always_read_dropped": 0,
+      "substack_dropped": 0
+    },
+    "warned_articles": [],
+    "substituted_articles": [],
+    "dropped_items": []
   }
 ]

@@ -18412,5 +18412,176 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "The article is substantive but belongs to Slot 1 (Healthcare/Biopharma) as a structural payer-provider dynamics analysis, not Slot 4 Wildcard, and while it has real depth it leans toward advisory/consulting commentary rather than the cross-domain curiosity or 'would I forward this?' quality required for the Wildcard slot."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+    "source": "BioSpace / Endpoints News",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VW8MWh5PV22ZW2ynZ2z6_Xz8WW6B8lDm5YTqnnN5j5FQR5nR3bW7Y9pgv6lZ3m5W1HJPH31ngqW2N8ZRN-gHCD73W9793yH1P-btXW5-wFxl6X00TPW14rWM94jfTn8W57yxyR851kD2W17dY7X3jcqFHW7hnTBS5g1_NTVWL1q76-32xJN1SgNJv9HgPxW5Vnn_b4lVW2zW22L0wN6Nyht5MvQT-6YW0kLW88s7pD7MW6_8W61KBrv7gQnX7W6FMZZB4GpjBVW7H7WVW5NP2bWW14lQ4K5FDg3TMJwNGfpktpDW6GYRHc1F24pGW8JR_vK3kYw6FW8hk-VC4wzZy2N4vBJQVh1Q-qV5bFJB57lt-TW93_3cC4DjJTTW6QYjb55MgtRxW2pgMwp3LDRTNW73Qqk_6MgkBJW1mR0tS49ZsnGV79MVw8Hh2WjW3r8YVV6sfXkxVg5ZBQ6hCvJSW1r0WLg6D0DnDW4561NK2wRL1-W2qM9sp6-Nw17W5qvcb68vgXRNW4HBww31vbnVtW4n5rt_47W1YJW5zThls3rPdpVW2Z_0Mj99DR6TW6-Dh2n7lyY2CW52QQF12KJd6tf41QPl-04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The full article text is just a redirect page with no actual content \u2014 the article body is inaccessible, so substance cannot be verified despite the shortlist summary being plausible."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Federal investigators ramp up scrutiny of Epic's alleged information blocking practices",
+    "source": "STAT News",
+    "url": "https://marketing.statnews.com/e3t/Ctc/LV+113/cp47z04/VWH3tz7jTS3yN1Y1M4vfdN5qW1k1H6J5YT_N1N8kT_BW3qgz0W7lCdLW6lZ3pgVRPFBJ3fYR42N2v5lh8LlkWsVp8NM-18LWqlW9cSbnQ5Mx60dW3d59b87pkBW8W8s4G0y6_LC4BW5gLYzF2BjqB4W3NSyYH5h3SM-W4859H16mx_ZsW3R3-yQ5N34rXW2VLVGZ1wZKzMW6gns0z3BKTtnW422bz46PvvxLW3qjH8W4vfMcYW34Ndz34qD5w2W7lYS8M41CKM9W104FPp3P5937W7cr3RJ7b64NPW2K-ZGf4S6zQgW2P4Z037wT6VNW6373bP34MxlvW26KbFt7XKXqzW7BzvlQ8r1v2zW5YMq4C8Ytg-_f1D3-9l04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article URL resolves to a redirect/tracking page with no actual article content \u2014 only a redirect message \u2014 making it impossible to verify substance, depth, or accuracy of the shortlist summary."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article is clearly a Tech/AI and finance piece covering HEICO, Broadcom, NVIDIA, Amazon, and Mistral \u2014 it has zero relevance to the Healthcare/Biotech slot and should not be evaluated for Slot 1."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "2027 Outlook: 'Everything is sort of abnormal' as payers, providers navigate new pressures",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a consulting-flavored outlook piece with moderate depth but lacks actionable investment specificity \u2014 it reads more like a trade publication roundup of advisor quotes than a substantive structural analysis, and the truncation limits full assessment, but what's present is too thin and generic for the reader's strong preference for analytical depth and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Inside Elevance Health's push for greater data connectivity",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a thin PR-adjacent piece about an Epic certification milestone with no substantive financial data, competitive analysis, or investment-grade insight \u2014 it reads more like a vendor partnership announcement than a strategic analysis relevant to ELV's market position or health data infrastructure plays."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Inference Cooperative",
+    "source": "Hacker News / inference.coop",
+    "url": "https://docs.inference.coop/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is essentially a documentation/landing page for a cooperative AI inference project \u2014 it has no analytical depth, no investment thesis, and bears no relevance to Healthcare/Biotech (Slot 1); while it touches AI infrastructure, the content is a thin index of links rather than substantive analysis worthy of any digest slot."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Apollo Daily Spark: Consumers Expect Stagflation",
+    "source": "Apollo Daily Spark (Torsten Slok)",
+    "url": "https://apolloacademy.com/the-daily-spark/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a macro/finance article about stagflation expectations from consumers \u2014 it belongs to Slot 2 (Finance/Macro), not Slot 1 (Healthcare/Biotech), and the healthcare angle is a secondary inference, not substantiated by the article itself."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "WSJ Markets A.M.: Four Charts That Defined Investing This Year",
+    "source": "WSJ Newsletters",
+    "url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=djemMarketsAM",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "This is a generic year-end market summary article that does not fit Slot 1 (Healthcare/Biotech) and is too broad and thin for any slot given the reader's preference for analytical depth over chart-based recaps."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Apollo Daily Spark: Consumers Expect Stagflation",
+    "source": "Apollo Daily Spark (Torsten Slok)",
+    "url": "https://apolloacademy.com/the-daily-spark/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The actual article content is extremely thin \u2014 just two charts and two sentences noting that consumers expect higher unemployment and inflation \u2014 lacking the analytical depth, structural market insight, or actionable investment framing the reader profile demands."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "WSJ Markets A.M.: Four Charts That Defined Investing This Year",
+    "source": "WSJ Newsletters",
+    "url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=djemMarketsAM",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "The article is a year-end chart roundup that is too generic and visually-dependent to provide the analytical depth this reader values, and the summary is speculative (the full article is paywalled), making it too thin for confident selection."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The full article text is a collection of teaser snippets and table-of-contents blurbs from multiple Scuttleblurb issues \u2014 there is no substantive analytical content actually present to evaluate, only headlines and brief one-liners previewing paywalled posts."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article has no relevance to Healthcare/Biotech (Slot 1) \u2014 it covers AI infrastructure, semiconductor companies (NVDA, AVGO), HEICO, and Amazon, with no meaningful healthcare or biopharma content."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Gilead scores 'unprecedented' CAR T approval for Zenddmya in multiple myeloma",
+    "source": "BioSpace",
+    "url": "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article delivers substantive FDA approval coverage with specific clinical data, competitive positioning analysis, analyst price targets, safety differentiation, and clear investment implications across GILD and LEGN \u2014 well-suited for Slot 1."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Consumer telehealth platforms, including Hims & Hers and Ro, roll out Novo's newly approved weight loss drug",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/telehealth/consumer-telehealth-platforms-including-hims-hers-and-ro-roll-out-novos-newly-approved",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a thin press-release aggregation of platform launch announcements with no analytical depth on distribution economics, channel strategy implications, or HIMS valuation \u2014 it restates CEO quotes and pricing without structural insight."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "2027 Outlook: 'Everything is sort of abnormal' as payers, providers navigate new pressures",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is substantive and structurally relevant but belongs to Slot 1 (Healthcare/Biopharma) as a forward-looking industry dynamics piece on payer-provider relations, not Slot 2 Finance/Macro, which requires macro moves, earnings, sector rotation, or policy impact on markets framed through a financial/investment lens."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Iran and U.S. Politics Test the Gulf's A.I. Ambitions",
+    "source": "NYT Business",
+    "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "The article addresses a substantive geopolitical-meets-tech-policy angle \u2014 U.S. chip export controls intersecting with Gulf AI ambitions amid the Iran conflict \u2014 with direct investment relevance to NVDA's international revenue and the broader AI infrastructure thesis, aligning well with the reader's strong interest in AI impact and geopolitical risks."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article text is a thin teaser/table-of-contents snippet from Scuttleblurb's slops edition \u2014 it lists topics and upcoming posts but contains no actual analytical substance, arguments, or data that could be evaluated for depth."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "2027 Outlook: Will policymakers go back to the drawing board on the No Surprises Act?",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/2027-outlook-will-policymakers-go-back-drawing-board-no-surprises-act",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a healthcare policy/regulatory article about the No Surprises Act that clearly belongs to Slot 1 or 2, not Slot 3 Tech/AI \u2014 it contains zero technology or AI content."
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Inside Elevance Health's push for greater data connectivity",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a lightly sourced press-release-style piece about an Epic certification win with limited analytical depth \u2014 it describes what Elevance is doing but offers no structural insight into competitive moats, AI strategy, or data infrastructure architecture that would satisfy the reader's strong preferences for analytical depth and investment-relevant insight; it fits better as a Slot 1 healthcare operational note than a substantive Tech/AI deep dive."
   }
 ]

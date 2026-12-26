@@ -1,0 +1,51 @@
+{
+  "run_date": "2026-12-26",
+  "generated_at": "2026-12-26T17:25:01Z",
+  "counts": {
+    "gmail_items": 101,
+    "tier2_items": 74,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "fa27463b81d45867",
+      "headline": "Gilead scores 'unprecedented' CAR T approval for Zenddmya in multiple myeloma",
+      "source": "BioSpace",
+      "url": "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma",
+      "slot": 1,
+      "summary": "The FDA granted accelerated approval to Gilead's Zenddmya (anito-cel) for relapsed/refractory multiple myeloma after \u22653 prior lines of therapy, based on the Phase 2 iMMagine-1 study showing 96% overall response rate and 76% complete response rate. Priced at $618,000, Zenddmya's key competitive edge over Carvykti is its cleaner safety profile \u2014 notably no parkinsonism or IEC-EC signals \u2014 with analysts projecting peak sales of $4.6B and an 'unprecedented' fourth-line label that undercuts Carvykti's historical positioning. Gilead is pursuing earlier-line indications via the Phase 3 iMMagine-3 study, with a potential filing before year-end and approval as early as 2028.",
+      "why_it_matters": "The approval creates immediate long/short dynamics \u2014 constructive on GILD given manufacturing readiness and pipeline expansion, while LEGN faces structural share loss and limited CAR-T market growth, making this a high-conviction catalyst event with multi-year commercial implications.",
+      "signal_tags": [
+        "ticker_match:GILD",
+        "catalyst_proximity",
+        "FDA_approval",
+        "actionability",
+        "novelty"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "6a9bb227c92d3e26",
+      "headline": "Iran and U.S. Politics Test the Gulf's A.I. Ambitions",
+      "source": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "slot": 2,
+      "summary": "The Iran-Gulf conflict is complicating the UAE and other Gulf states' ambitious AI infrastructure programs, as U.S. export controls on advanced chips tighten amid concerns about re-export risks and regional instability. The piece examines how shifting U.S. AI export policy is reshaping access to frontier compute for sovereign AI programs in the Gulf, putting pressure on deals that were central to Nvidia's international growth narrative. This creates a feedback loop between geopolitical risk and the global AI infrastructure buildout thesis.",
+      "why_it_matters": "Export control uncertainty directly threatens Nvidia's international revenue trajectory and raises structural questions about where frontier AI compute can legally flow, making this essential context for positioning in AI infrastructure names.",
+      "signal_tags": [
+        "ticker_match:NVDA",
+        "geopolitical_risks",
+        "AI_impact",
+        "regulatory_affairs",
+        "novelty"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": true
+    }
+  ]
+}
