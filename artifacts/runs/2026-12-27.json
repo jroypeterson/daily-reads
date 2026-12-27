@@ -1,0 +1,52 @@
+{
+  "run_date": "2026-12-27",
+  "generated_at": "2026-12-27T17:52:57Z",
+  "counts": {
+    "gmail_items": 98,
+    "tier2_items": 73,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "cd2fea443b5cb154",
+      "headline": "2027 Outlook: 'Everything is sort of abnormal' as payers, providers navigate new pressures",
+      "source": "Fierce Healthcare",
+      "url": "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027",
+      "slot": 1,
+      "summary": "Healthcare advisors and consultants describe 2026 as having reset the baseline for payer-provider relations, driven by Medicaid enrollment reductions from new work requirements, expiration of marketplace subsidies boosting uncompensated care, and an escalating AI-fueled arms race in revenue cycle vs. payment integrity. Experts are divided on whether mounting financial pressure will deepen adversarial contract disputes \u2014 which a Brown University/Health Affairs study found are becoming more frequent and public \u2014 or force a collaborative 'epiphany' moment in 2027. The piece synthesizes structural dynamics across managed care, health systems, and health IT with direct commentary from senior practitioners.",
+      "why_it_matters": "The payer-provider tension dynamic directly affects earnings visibility for managed care (UNH, CVS/Aetna, ELV) and hospital operators (HCA, THC), while the AI revenue cycle arms race has investment implications for health IT platforms like Waystar and R1 RCM \u2014 making this a useful framework for sub-sector positioning heading into 2027.",
+      "signal_tags": [
+        "deep_business_diligence",
+        "regulatory_affairs",
+        "analytical_depth",
+        "forward_looking",
+        "structural_market_insight"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "c9d0b3d7adcc733a",
+      "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source": "Epoch AI (via Hacker News)",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "slot": 3,
+      "summary": "Epoch AI's analysis of the Epoch Capabilities Index finds that sub-40B open-weight models lag frontier AI by an average of 11.2 months (90% CI: 9.8\u201312.2 months), with the gap widening from 6.3 months in January 2024 to 16.2 months today as frontier models improve at 17.2 ECI points/year versus 13.5 for small models. The lag is narrowest on agentic coding and STEM reasoning (5\u20137 months) but as wide as 28 months on offline factual recall, which scales with parameter count rather than release date. Top open-weight models under 40B (Meta Muse Glimmer 1.5, Qwen4 35B-A3B, Inkling 2 Mini) are verified to run practically on a 48GB MacBook Pro with 256K token context windows.",
+      "why_it_matters": "The quantified and widening ~1-year capability moat reinforces durable competitive advantages for closed frontier providers (OpenAI, Anthropic, Google) while delineating where open-weight inference infrastructure plays remain viable \u2014 particularly in agentic coding workflows.",
+      "signal_tags": [
+        "novelty",
+        "data_infrastructure",
+        "AI_impact",
+        "analytical_depth",
+        "forward_looking",
+        "hn_score:1135"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": false
+    }
+  ]
+}

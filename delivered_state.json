@@ -1,14 +1,6 @@
 {
   "delivered": [
     {
-      "id": "709d30c0db7bf58e",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "0de523e9669dc807",
-      "date": "2026-12-12"
-    },
-    {
       "id": "91eeeadabfae4165",
       "date": "2026-12-13"
     },
@@ -127,6 +119,14 @@
     {
       "id": "6a9bb227c92d3e26",
       "date": "2026-12-26"
+    },
+    {
+      "id": "cd2fea443b5cb154",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "c989b4556ab1b198",
+      "date": "2026-12-27"
     }
   ],
   "reader_pushed": {
@@ -479,6 +479,8 @@
     "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": "2026-12-24",
     "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/": "2026-12-25",
     "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma": "2026-12-26",
-    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html": "2026-12-26"
+    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html": "2026-12-26",
+    "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027": "2026-12-27",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "2026-12-27"
   }
 }

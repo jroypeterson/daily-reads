@@ -18583,5 +18583,104 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "The article is a lightly sourced press-release-style piece about an Epic certification win with limited analytical depth \u2014 it describes what Elevance is doing but offers no structural insight into competitive moats, AI strategy, or data infrastructure architecture that would satisfy the reader's strong preferences for analytical depth and investment-relevant insight; it fits better as a Slot 1 healthcare operational note than a substantive Tech/AI deep dive."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
+    "source": "BioSpace / Endpoints News",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VW8MWh5PV22ZW2ynZ2z6_Xz8WW6B8lDm5YTqnnN5j5FQR5nR3bW7Y9pgv6lZ3m5W1HJPH31ngqW2N8ZRN-gHCD73W9793yH1P-btXW5-wFxl6X00TPW14rWM94jfTn8W57yxyR851kD2W17dY7X3jcqFHW7hnTBS5g1_NTVWL1q76-32xJN1SgNJv9HgPxW5Vnn_b4lVW2zW22L0wN6Nyht5MvQT-6YW0kLW88s7pD7MW6_8W61KBrv7gQnX7W6FMZZB4GpjBVW7H7WVW5NP2bWW14lQ4K5FDg3TMJwNGfpktpDW6GYRHc1F24pGW8JR_vK3kYw6FW8hk-VC4wzZy2N4vBJQVh1Q-qV5bFJB57lt-TW93_3cC4DjJTTW6QYjb55MgtRxW2pgMwp3LDRTNW73Qqk_6MgkBJW1mR0tS49ZsnGV79MVw8Hh2WjW3r8YVV6sfXkxVg5ZBQ6hCvJSW1r0WLg6D0DnDW4561NK2wRL1-W2qM9sp6-Nw17W5qvcb68vgXRNW4HBww31vbnVtW4n5rt_47W1YJW5zThls3rPdpVW2Z_0Mj99DR6TW6-Dh2n7lyY2CW52QQF12KJd6tf41QPl-04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The full article text is just a redirect page with no actual content \u2014 the article body is inaccessible, so substance cannot be verified regardless of how strong the shortlist summary appears."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This article is a Scuttleblurb digest covering HEICO, AVGO, NVDA, AMZN, and Mistral \u2014 all tech/finance topics with zero healthcare or biopharma substance, making it entirely unsuitable for Slot 1."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "source": "Epoch AI (via Hacker News)",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a Tech/AI article about open-weight model capability benchmarking, with no relevance to healthcare, biopharma, FDA decisions, or clinical data \u2014 it does not fit Slot 1 at all."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "US AI Compute to More Than Quintuple by 2028",
+    "source": "Apollo Daily Spark (Torsten Slok)",
+    "url": "https://www.apollo.com/insights-news",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is extremely thin \u2014 the full text is essentially a brief data snippet (two sentences of actual content) embedded in an Apollo website shell with navigation boilerplate, containing no substantive analysis, no healthcare/biotech relevance, and far too little depth to meet selection criteria for any slot."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "Inside Elevance Health's push for greater data connectivity",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a thin, PR-adjacent piece about Elevance Health earning an Epic Blue Ribbon certification \u2014 it reads more like a vendor partnership announcement than substantive analysis of data infrastructure strategy, lacking the analytical depth or investment implications the reader requires."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "2027 Outlook: 'Everything is sort of abnormal' as payers, providers navigate new pressures",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/providers/everything-sort-abnormal-where-payer-provider-relations-stand-going-2027",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article offers substantive, forward-looking synthesis from named healthcare advisors at BRG, Deloitte, Kaufman Hall, and Chartis on structural payer-provider tensions heading into 2027, grounded in specific policy drivers (One Big Beautiful Bill Medicaid cuts, MA margin pressure, AI in revenue cycle), making it genuinely useful for framing managed care and hospital sector investment positioning."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "[scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The full article text is a stub \u2014 it contains only teaser headlines and bullet fragments with no substantive analysis, making it impossible to verify the depth claimed in the shortlist summary."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "US AI Compute to More Than Quintuple by 2028",
+    "source": "Apollo Daily Spark (Torsten Slok)",
+    "url": "https://www.apollo.com/insights-news",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The full article text is essentially a stub \u2014 the Apollo Daily Spark page shows only brief one-to-two sentence teasers for each date entry with no substantive analysis, charts, or data accessible, making the actual content too thin to evaluate or recommend despite the compelling shortlist summary."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "McKinsey Quarterly: Top 10 articles of 2026",
+    "source": "McKinsey & Company",
+    "url": "https://email.mckinsey.com/T/v71000001a2b8315689c3e993f4bbcfb648/b513d79b112e4b3c0000021ef3a0bcc2/b513d79b-112e-4b3c-b66e-a21dbb9bd1ed",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "A year-end roundup of 'most-read' articles is a meta-compilation without original analysis \u2014 it's a table of contents, not substantive content, and fails the depth test regardless of source quality."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a Tech/AI or Healthcare slot article at best, not Finance/Macro \u2014 it lacks any market, earnings, pricing, or macro dimension \u2014 and even redirected to Slot 3, it's a thin news summary of a study with no analytical depth, no ticker relevance, and no structural investment insight that would satisfy this reader's strong preference for analytical depth and investment-relevant content."
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "source": "Epoch AI (via Hacker News)",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "The article delivers rigorous empirical analysis with quantified capability gaps, trend rates, and benchmark breakdowns that directly inform the closed-vs-open model competitive landscape relevant to enterprise AI infrastructure investing."
   }
 ]
