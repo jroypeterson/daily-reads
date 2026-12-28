@@ -18682,5 +18682,77 @@
     "extraction_tier": "trafilatura",
     "passed": true,
     "reason": "The article delivers rigorous empirical analysis with quantified capability gaps, trend rates, and benchmark breakdowns that directly inform the closed-vs-open model competitive landscape relevant to enterprise AI infrastructure investing."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "UnitedHealth Gets Another Shot at Surgery Partners",
+    "source": "Fierce Healthcare / Becker's Payer",
+    "url": "https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners",
+    "extraction_tier": "trafilatura",
+    "passed": true,
+    "reason": "This is a substantive, live M&A situation with direct ticker implications for SGRY and UNH, featuring a competitive bidding dynamic between UnitedHealth ($28\u2013$30/share) and HealthSpan Partners ($25/share) with a shareholder vote scheduled and clear corporate governance mechanics detailed in SEC filings."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Gilead Scores 'Unprecedented' CAR-T Approval to Rival Carvykti",
+    "source": "BioSpace",
+    "url": "https://marketing.biospace.com/e3t/Ctc/GC+113/cx1qw04/VW8MWh5PV22ZW2ynZ2z6_Xz8WW6B8lDm5YTqnnN5j5FQR5nR3bW7Y9pgv6lZ3m5W1HJPH31ngqW2N8ZRN-gHCD73W9793yH1P-btXW5-wFxl6X00TPW14rWM94jfTn8W57yxyR851kD2W17dY7X3jcqFHW7hnTBS5g1_NTVWL1q76-32xJN1SgNJv9HgPxW5Vnn_b4lVW2zW22L0wN6Nyht5MvQT-6YW0kLW88s7pD7MW6_8W61KBrv7gQnX7W6FMZZB4GpjBVW7H7WVW5NP2bWW14lQ4K5FDg3TMJwNGfpktpDW6GYRHc1F24pGW8JR_vK3kYw6FW8hk-VC4wzZy2N4vBJQVh1Q-qV5bFJB57lt-TW93_3cC4DjJTTW6QYjb55MgtRxW2pgMwp3LDRTNW73Qqk_6MgkBJW1mR0tS49ZsnGV79MVw8Hh2WjW3r8YVV6sfXkxVg5ZBQ6hCvJSW1r0WLg6D0DnDW4561NK2wRL1-W2qM9sp6-Nw17W5qvcb68vgXRNW4HBww31vbnVtW4n5rt_47W1YJW5zThls3rPdpVW2Z_0Mj99DR6TW6-Dh2n7lyY2CW52QQF12KJd6tf41QPl-04",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article URL is a redirect/tracking link with no actual article content \u2014 the full text contains only a redirect notice, making it impossible to verify substance or depth."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Interactive Brokers: The Business of Best Execution",
+    "source": "MBI Deep Dives (Substack)",
+    "url": "https://mbideepdives.substack.com/p/interactive-brokers-the-business",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "This is a substantive, long-form practitioner-level deep dive into IBKR's structural moat, margin profile, revenue-per-account trends, and valuation \u2014 directly matching the reader's strong preferences for competitive moat analysis, analytical depth, and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "US AI Compute to More Than Quintuple by 2028",
+    "source": "Apollo Daily Spark (Torsten Slok)",
+    "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The actual article text is almost entirely boilerplate legal disclaimers with only two data points repeated verbatim from the shortlist summary, making it too thin and lacking any real analytical depth, methodology, or actionable insight."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "5 Payers Accuse CMS of 1st Amendment Retaliation in Medicare Advantage Star Ratings Fight",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-accuse-cms-of-1st-amendment-retaliation-in-medicare-advantage-star-ratings-fight/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a healthcare regulatory/legal story about Medicare Advantage star ratings litigation \u2014 it has no relevance to the Tech/AI slot and belongs in Slot 1 (Healthcare) or possibly Slot 2 (Finance/Markets) given its financial implications for CNC and ELV."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Fierce Healthcare's Top 15 Stories of 2026",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/health-tech/editors-corner-fierce-healthcares-top-10-stories-2026",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a listicle year-in-review roundup that lacks analytical depth \u2014 it summarizes headlines rather than providing substantive insight into AI in healthcare, and the AI content is thin and derivative rather than the deep, forward-looking analysis the reader profile demands."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Winding Down 2026",
+    "source": "The Transcript (Substack)",
+    "url": "https://thetranscript.substack.com/p/12-28-2026-winding-down-2026",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This article is a brief earnings-call quote aggregator covering macro/consumer/finance themes with only a thin mention of AI agents; it lacks the analytical depth on Tech/AI required for Slot 3 and fits better as a macro finance read, but even there it is too shallow and listy to meet the depth standard the reader profile demands."
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "[Scuttleslops] HEI, AVGO, Mistral, AMZN, NVDA",
+    "source": "Scuttleblurb (Substack)",
+    "url": "https://scuttleblurb.com",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The full article text is effectively a truncated teaser/table-of-contents with no substantive content \u2014 the actual analysis on GPU prices, Broadcom, Mistral, and Amazon is paywalled and not present, making it impossible to verify depth or accuracy of the shortlist summary."
   }
 ]

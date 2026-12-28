@@ -1,0 +1,51 @@
+{
+  "run_date": "2026-12-28",
+  "generated_at": "2026-12-28T22:03:31Z",
+  "counts": {
+    "gmail_items": 103,
+    "tier2_items": 89,
+    "selected_articles": 2
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "7a69c9330c6f8f89",
+      "headline": "UnitedHealth Gets Another Shot at Surgery Partners",
+      "source": "Fierce Healthcare / Becker's Payer",
+      "url": "https://www.fiercehealthcare.com/providers/bon-secours-mercy-health-acquire-majority-stake-surgery-partners",
+      "slot": 1,
+      "summary": "Surgery Partners' (SGRY) special committee has determined that UnitedHealth Group's unsolicited $28/share bid (with up to $2 in ticking fees) is 'reasonably likely' to constitute a Superior Proposal over the existing $25/share HealthSpan Partners (Bon Secours Mercy Health affiliate) deal. The board has opened formal negotiations with UNH while keeping the HealthSpan agreement intact and continuing to recommend shareholder approval of the original deal ahead of a January 25, 2027 vote. This is an active three-way situation involving Bain Capital (39% shareholder rolling over shares), a nonprofit health system acquirer, and a major managed care payer seeking to expand into outpatient surgical assets.",
+      "why_it_matters": "The bidding war between UNH and HealthSpan creates a live merger arbitrage opportunity in SGRY with a defined catalyst timeline (Jan 25 shareholder vote), while UNH's strategic push into ambulatory surgery centers signals a broader vertical integration thesis with competitive moat implications for the outpatient surgery sector.",
+      "signal_tags": [
+        "ticker_match:SGRY",
+        "ticker_match:UNH",
+        "catalyst_proximity",
+        "novelty",
+        "actionability"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "81aab2237554e0ba",
+      "headline": "Interactive Brokers: The Business of Best Execution",
+      "source": "MBI Deep Dives (Substack)",
+      "url": "https://mbideepdives.substack.com/p/interactive-brokers-the-business",
+      "slot": 2,
+      "summary": "MBI Deep Dives delivers a detailed history and business analysis of Interactive Brokers, tracing founder Thomas Peterffy's journey from Hungarian immigrant to market-maker pioneer, and examining how the brokerage evolved from a Timber Hill back-office tool into a capital-light compounder with 5.8M accounts, ~$900B in client equity, and a 77% pretax margin on ~3,200 employees. The piece interrogates the core tension in IBKR's growth story: account count is rising 30%+ YoY but revenue-per-account has fallen from ~$3,900 in 2016 to ~$1,600 in 2025, raising questions about whether the customer mix shift (toward smaller retail accounts via IBKR Lite) is dilutive to the franchise. It also stress-tests the net interest income dependency, execution quality moat, and whether the current ~30x NTM earnings valuation is justified versus a 5-year average of ~21x.",
+      "why_it_matters": "For investors, this analysis frames the key dilemma in owning IBKR at a premium multiple: whether structurally superior execution and global account growth can offset NII cyclicality and revenue-per-account compression \u2014 a question directly relevant to position sizing in a potential rate-cut or bear market environment.",
+      "signal_tags": [
+        "priority:high",
+        "deep_business_diligence",
+        "competitive_moat_analysis",
+        "long_form_investment_writing",
+        "actionability"
+      ],
+      "reading_time": "18 min",
+      "snippet_only": false
+    }
+  ]
+}
