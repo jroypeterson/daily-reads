@@ -18754,5 +18754,113 @@
     "extraction_tier": "trafilatura",
     "passed": false,
     "reason": "The full article text is effectively a truncated teaser/table-of-contents with no substantive content \u2014 the actual analysis on GPU prices, Broadcom, Mistral, and Amazon is paywalled and not present, making it impossible to verify depth or accuracy of the shortlist summary."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "[scuttleslops] NVDA, Anthropic, OpenAI, LEGO",
+    "source": "Scuttleblurb",
+    "url": "https://scuttleblurb.com",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a table-of-contents/teaser aggregation of multiple Scuttleblurb 'slops' editions with no substantive article body \u2014 the full text is entirely composed of topic previews and upcoming post lists, not actual analysis \u2014 and it belongs to Slot 3 (Tech/AI) given its focus on NVDA's software moat, AI infrastructure, and competitive dynamics, not healthcare/biotech."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "STAT+: As health AI exploded in 2026, here's how researchers met the moment with evidence",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is paywalled (STAT+) and the full text was not retrievable \u2014 only navigation chrome was returned \u2014 making it impossible to verify substance, depth, or accuracy of the shortlist summary."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Interactive Brokers: The Business of Best Execution",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/interactive-brokers-the-business",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "This is a deep, substantive article but it belongs to Finance/Markets (Slot 2), not Healthcare/Biotech (Slot 1) \u2014 it is a long-form business analysis of Interactive Brokers, a financial infrastructure compounder, with no healthcare or biopharma content."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "US healthcare providers face 'deteriorating' 2027 outlook: Fitch",
+    "source": "Becker's Hospital Review",
+    "url": "https://www.beckershospitalreview.com/finance/us-healthcare-providers-face-deteriorating-2027-outlook-fitch/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is thin \u2014 it summarizes a Fitch ratings outlook in a few sentences without providing substantive analysis, specific data, ticker-level implications, or actionable depth beyond the headline claim."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "31 states planning to delay Medicaid work rules enforcement",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicaid/3-states-planning-to-delay-medicaid-work-rules-enforcement/",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is essentially a listicle of 31 states opting into the Medicaid work requirement delay \u2014 it has breadth but no analytical depth on enrollment attrition curves, managed care revenue impact, or investment implications, which are the reader's core interests."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Top 10 McKinsey Health Institute articles of 2026",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a2b899b23d937e576e96c566a0/edc82066bc0a49b40000021ef3a0bcc2/edc82066-bc0a-49b4-9ad5-e0b79213e0c7",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "A listicle-style year-in-review compilation of consulting articles is too broad and thin for Slot 1, lacking the specific clinical, regulatory, or investment catalyst depth required for the healthcare/biotech slot."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "source": "NYT Business",
+    "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "This is a geopolitical/tech export controls story about Nvidia and chip smuggling to China \u2014 it does not fit Slot 1 (Healthcare/Biotech) and belongs in Slot 3 (Tech/AI) or Slot 2 (Finance/Macro)."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Alignment hit with shareholder lawsuit after whistleblower alleged inflated profits",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/legal/alignment-hit-with-shareholder-lawsuit-after-whistleblower-alleged-inflated-profits/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article has substantive depth on ALHC shareholder litigation, with specific figures on accounting misclassification, insider stock sales, EBITDA revisions, and sequential stock price drops \u2014 directly actionable for investors tracking Medicare Advantage value-based care names."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Interactive Brokers: The Business of Best Execution",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/interactive-brokers-the-business",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "This is a substantive, analytically deep long-form business analysis of Interactive Brokers that examines its structural moat, technology infrastructure advantages, and compounding economics \u2014 directly matching the reader's strong preferences for competitive moat analysis, deep business diligence, and data infrastructure themes."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "[scuttleslops] NVDA, Anthropic, OpenAI, LEGO",
+    "source": "Scuttleblurb",
+    "url": "https://scuttleblurb.com",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article text is a collection of teaser blurbs and headlines from a Scuttleblurb newsletter digest \u2014 there is no substantive full article content, only one-line topic previews and an unrelated excerpt about Limbach (a mechanical contractor), making it impossible to assess depth or deliver real analytical value."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "source": "NYT Business",
+    "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "The article offers substantive investigative depth on export control enforcement gaps and NVDA supply chain risk, directly relevant to AI infrastructure and geopolitical risk themes the reader values."
+  },
+  {
+    "date": "2026-12-29",
+    "headline": "Top 10 McKinsey Health Institute articles of 2026",
+    "source": "McKinsey",
+    "url": "https://email.mckinsey.com/T/v71000001a2b899b23d937e576e96c566a0/edc82066bc0a49b40000021ef3a0bcc2/edc82066-bc0a-49b4-9ad5-e0b79213e0c7",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "McKinsey Health Institute is a high-priority consulting source, and a curated year-in-review spanning longevity, mental health economics, AI in clinical settings, and workforce productivity offers genuine consulting-grade synthesis relevant to the Wildcard slot's cross-domain thinking criteria."
   }
 ]

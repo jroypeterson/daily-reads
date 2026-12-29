@@ -1,14 +1,6 @@
 {
   "delivered": [
     {
-      "id": "7e2fcf3bae6d10ac",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "468a60be38f0d3cf",
-      "date": "2026-12-14"
-    },
-    {
       "id": "09a27adad8be2d7b",
       "date": "2026-12-15"
     },
@@ -131,6 +123,22 @@
     {
       "id": "81aab2237554e0ba",
       "date": "2026-12-28"
+    },
+    {
+      "id": "8fda820f0ac9a662",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "05cf2bb355ef71f5",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "2eef0f104d435066",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "2a2dccc95039237d",
+      "date": "2026-12-29"
     }
   ],
   "reader_pushed": {
@@ -488,6 +496,10 @@
     "https://epoch.ai/data-insights/laptop-open-models-eci-gap": "2026-12-27",
     "https://mbideepdives.substack.com/p/interactive-brokers-the-business": "2026-12-28",
     "https://mbideepdives.substack.com/p/interactive-brokers-the-business?r=w2qs&token=eyJ1c2VyX2lkIjoxNDk2NTQ4LCJwb3N0X2lkIjoyMzAyMDI4NTMsImlhdCI6MTc5ODQ3MDQyNSwiZXhwIjoxODAxMDYyNDI1LCJpc3MiOiJwdWItMTQ0NDE3OCIsInN1YiI6InBvc3QtcmVhY3Rpb24ifQ.n1SQKcukfr2dCSsb6WOk_fliRzGdxFRIQzUPjeUhKWY": "2026-12-28",
-    "https://thetranscript.substack.com/subscribe?r=w2qs&next=https%3A%2F%2Fthetranscript.substack.com%2Fp%2F12-28-2026-winding-down-2026": "2026-12-28"
+    "https://thetranscript.substack.com/subscribe?r=w2qs&next=https%3A%2F%2Fthetranscript.substack.com%2Fp%2F12-28-2026-winding-down-2026": "2026-12-28",
+    "https://www.beckerspayer.com/legal/alignment-hit-with-shareholder-lawsuit-after-whistleblower-alleged-inflated-profits/": "2026-12-29",
+    "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html": "2026-12-29",
+    "https://email.mckinsey.com/T/v71000001a2b899b23d937e576e96c566a0/edc82066bc0a49b40000021ef3a0bcc2/edc82066-bc0a-49b4-9ad5-e0b79213e0c7": "2026-12-29",
+    "https://aletteraday.substack.com/subscribe?r=w2qs&next=https%3A%2F%2Faletteraday.substack.com%2Fp%2F2026-index-a-letter-a-day": "2026-12-29"
   }
 }

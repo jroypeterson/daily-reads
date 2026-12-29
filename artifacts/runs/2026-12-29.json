@@ -1,0 +1,90 @@
+{
+  "run_date": "2026-12-29",
+  "generated_at": "2026-12-29T19:41:38Z",
+  "counts": {
+    "gmail_items": 93,
+    "tier2_items": 89,
+    "selected_articles": 4
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "8fda820f0ac9a662",
+      "headline": "Alignment hit with shareholder lawsuit after whistleblower alleged inflated profits",
+      "source": "Becker's Payer Issues",
+      "url": "https://www.beckerspayer.com/legal/alignment-hit-with-shareholder-lawsuit-after-whistleblower-alleged-inflated-profits/",
+      "slot": 1,
+      "summary": "A Louisiana pension fund filed a class action against Alignment Healthcare (ALHC) on Dec. 21, alleging executives misclassified $8\u201310M in operating expenses as capex in 2024, inflating adjusted EBITDA from a $7\u20139M loss to a $1.3M gain while CEO John Kao and President Dawn Maroney sold ~$100M in stock. The suit builds on a July whistleblower complaint by former CTO Hakan Kardes, whose case survived a dismissal bid in October. ALHC has seen three major stock drops this year totaling ~50% and has slashed its full-year EBITDA outlook from $145\u2013163M to at least $100M.",
+      "why_it_matters": "The combination of surviving whistleblower litigation, a new class action, insider selling at scale, and deteriorating MA cost trends makes ALHC a live governance and short-side signal for the broader value-based care subsector.",
+      "signal_tags": [
+        "ticker_match:ALHC",
+        "corporate_governance",
+        "catalyst_proximity",
+        "actionability",
+        "value_based_care"
+      ],
+      "reading_time": "3 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "05cf2bb355ef71f5",
+      "headline": "Interactive Brokers: The Business of Best Execution",
+      "source": "MBI Deep Dives",
+      "url": "https://mbideepdives.substack.com/p/interactive-brokers-the-business",
+      "slot": 2,
+      "summary": "MBI Deep Dives traces Interactive Brokers from Thomas Peterffy's Hungarian immigrant origins through Timber Hill's market-making dominance to today's 5.8 million client, $900B AUM brokerage franchise. The piece dissects the structural advantages behind IBKR's 'best execution' claim \u2014 including proprietary order routing technology, the SmartRouting system, and cost discipline that yields industry-leading margins with only ~3,200 employees. It frames IBKR as a technology infrastructure business masquerading as a broker, with compounding advantages that are extremely difficult to replicate.",
+      "why_it_matters": "For an investor focused on competitive moat durability and data/infrastructure platform businesses, this analysis provides a practitioner-grade framework for evaluating whether IBKR's execution and technology advantages are structural or transient \u2014 directly applicable to portfolio positioning in financial infrastructure names.",
+      "signal_tags": [
+        "priority:high",
+        "deep_business_diligence",
+        "competitive_moat_analysis",
+        "data_infrastructure",
+        "long_form_investment_writing",
+        "analytical_depth"
+      ],
+      "reading_time": "18 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "2eef0f104d435066",
+      "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "source": "NYT Business",
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "slot": 3,
+      "summary": "Internal documents reveal how Megaspeed, a little-known Singaporean firm, was used as a conduit to route Nvidia AI chips to China in violation of US export controls, with executive Alice Huang now facing criminal charges in Singapore. The case exposes structural weaknesses in US chip export enforcement and the ease with which intermediary shell entities can circumvent restrictions. It represents a live regulatory risk for Nvidia and the broader AI chip supply chain.",
+      "why_it_matters": "With escalating US-China chip restrictions, the Megaspeed prosecution signals tightening enforcement that could materially affect NVDA's global distribution networks and raises broader questions about compliance risk across AI infrastructure plays.",
+      "signal_tags": [
+        "ticker_match:NVDA",
+        "ticker_match:3320",
+        "geopolitical_risks",
+        "regulatory_affairs",
+        "catalyst_proximity",
+        "actionability"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": true
+    },
+    {
+      "article_id": "2a2dccc95039237d",
+      "headline": "Top 10 McKinsey Health Institute articles of 2026",
+      "source": "McKinsey",
+      "url": "https://email.mckinsey.com/T/v71000001a2b899b23d937e576e96c566a0/edc82066bc0a49b40000021ef3a0bcc2/edc82066-bc0a-49b4-9ad5-e0b79213e0c7",
+      "slot": 4,
+      "summary": "McKinsey Health Institute's top 10 articles of 2026 compile the year's most substantive consulting research across structural health themes including longevity science, mental health's economic burden, AI adoption in clinical environments, and workforce productivity. The compilation serves as a synthesized view of the forces most likely to shape health policy, employer strategy, and investment priorities in 2027. As a year-in-review from a high-priority source, it offers breadth with consulting-grade analytical depth.",
+      "why_it_matters": "MHI's curated synthesis surfaces the structural health trends most relevant to investment thesis-building across the healthcare coverage universe, particularly around AI-in-care delivery and longevity \u2014 both strong reader interest areas.",
+      "signal_tags": [
+        "ticker_match:HCAT",
+        "priority:high",
+        "source:mckinsey",
+        "management_consulting_research",
+        "forward_looking_perspective",
+        "analytical_depth"
+      ],
+      "reading_time": "8 min",
+      "snippet_only": true
+    }
+  ]
+}
