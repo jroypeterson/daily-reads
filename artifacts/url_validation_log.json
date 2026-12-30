@@ -4410,5 +4410,27 @@
     "warned_articles": [],
     "substituted_articles": [],
     "dropped_items": []
+  },
+  {
+    "date": "2026-12-30",
+    "checked_unique": 48,
+    "checked_slots": 48,
+    "broken": {
+      "article_warnings": 0,
+      "article_substituted": 0,
+      "triage_dropped": 0,
+      "always_read_dropped": 0,
+      "substack_dropped": 1
+    },
+    "warned_articles": [],
+    "substituted_articles": [],
+    "dropped_items": [
+      {
+        "surface": "substack",
+        "source": "",
+        "headline": "",
+        "url": "https://email.mg-d1.substack.com/c/eJxU0LuO6yAQgOGnMV0sbsF2QXGavAbiMnY4sQHBsKvk6VfebZJ6NP98Gm8Rtlyfeq0Al2_YfT6ABC0WR2evCGg2LfN1maRkBA4bd7NBgmoRgrH4NqVsIXd9XZWiwIAyNwVPF79yyZXiITghYfYkak65YlxQyrmkdBTjpIQQlFsRQIp1Wcdctvvr8QqDpMd2CWxs3TW0_jH6fJDYzIk9LRprB7LrO2Jpg_g38NvAb5vFXL0tEe3-uZoLJIPV-kdMm2m9lAqtQdCkdGd8Po6eIj4NJOt2CH_50t0evcWYk4lBC64mpkjV_2t-FkCoLadB0u0E_V5p3YV82Jj0u4Tg5497g3r2mFzUVc7kS_OfAAAA__87y4WD"
+      }
+    ]
   }
 ]

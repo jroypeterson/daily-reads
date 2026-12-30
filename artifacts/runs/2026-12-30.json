@@ -1,0 +1,70 @@
+{
+  "run_date": "2026-12-30",
+  "generated_at": "2026-12-30T19:08:41Z",
+  "counts": {
+    "gmail_items": 88,
+    "tier2_items": 88,
+    "selected_articles": 3
+  },
+  "feedback_summary": {
+    "low_score_count": 0,
+    "should_rewrite": true
+  },
+  "articles": [
+    {
+      "article_id": "0fda405b25b32bf6",
+      "headline": "21 payers suing over 2027 Medicare Advantage star ratings",
+      "source": "Becker's Payer Issues",
+      "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/",
+      "slot": 1,
+      "summary": "At least 21 health insurers have sued CMS over their 2027 Medicare Advantage star ratings, alleging the agency applied quality measures never formally adopted through rulemaking \u2014 a legal theory stemming from a May 2026 federal ruling in the Clover Health case. The combined financial exposure exceeds $4.4 billion in lost bonus payments, with individual payer impacts ranging from $15 million (Essence Healthcare) to hundreds of millions for UnitedHealth's 51 affected contracts. Five payers have escalated further by adding First Amendment retaliation claims after CMS warned that court wins could actually lower other contract scores.",
+      "why_it_matters": "With UNH, CVS, Centene, Elevance, and 17 other payers all exposed to material earnings risk from star rating downgrades, and a pivotal appellate argument set for January 21, this litigation cascade is a near-term catalyst for managed care names and a structural signal about CMS's MA payment methodology heading into the 2028 payment year.",
+      "signal_tags": [
+        "ticker_match:ALHC",
+        "ticker_match:ALGN",
+        "ticker_match:STAR",
+        "regulatory_affairs",
+        "catalyst_proximity",
+        "actionability",
+        "novelty"
+      ],
+      "reading_time": "5 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "05cf2bb355ef71f5",
+      "headline": "Interactive Brokers: The Business of Best Execution",
+      "source": "MBI Deep Dives",
+      "url": "https://mbideepdives.substack.com/p/interactive-brokers-the-business",
+      "slot": 2,
+      "summary": "MBI Deep Dives delivers a detailed examination of Interactive Brokers' origins \u2014 from Thomas Peterffy's market-making roots at Timber Hill to the evolution of IBKR into a 5.8M-account, $900B client-equity brokerage generating $4.7B pre-tax income on ~3,200 employees. The piece traces how IBKR's proprietary technology infrastructure, built for internal market-making operations, became the durable competitive moat underpinning its brokerage business. The analysis explores IBKR's cost structure, client acquisition flywheel, and the structural reasons why its execution quality and pricing advantages compound over time.",
+      "why_it_matters": "IBKR's business model \u2014 where technology-driven execution quality and low-cost infrastructure create a self-reinforcing client flywheel \u2014 offers a replicable framework for evaluating competitive moats in fintech and financial infrastructure businesses, with direct relevance to portfolio positioning in brokerage and trading technology names.",
+      "signal_tags": [
+        "priority_source:high",
+        "competitive_moat_analysis",
+        "deep_business_diligence",
+        "analytical_depth",
+        "long_form_investment_writing"
+      ],
+      "reading_time": "18 min",
+      "snippet_only": false
+    },
+    {
+      "article_id": "8e2340e8eccb19bd",
+      "headline": "Top 10 McKinsey Health Institute articles of 2026",
+      "source": "McKinsey (MHI)",
+      "url": "https://email.mckinsey.com/T/v71000001a2b899b23d937e576e96c566a0/edc82066bc0a49b40000021ef3a0bcc2/edc82066-bc0a-49b4-9ad5-e0b79213e0c7",
+      "slot": 4,
+      "summary": "McKinsey Health Institute compiled its 10 most-read strategic healthcare articles of 2026, spanning longevity science, mental health system reform, AI adoption in clinical settings, and health workforce transformation. The roundup reflects which healthcare disruption narratives gained the most institutional traction during the year, offering a consulting-caliber synthesis of structural themes. It serves as a compact, high-signal entry point into the strategic priorities shaping health systems heading into 2027.",
+      "why_it_matters": "MHI's research agenda directly influences health system investment priorities and policy direction; understanding which themes dominated 2026 institutional thinking helps position for the structural shifts \u2014 particularly AI in clinical workflows and longevity \u2014 that will drive capital allocation in 2027.",
+      "signal_tags": [
+        "priority_source:high",
+        "ticker_match:HCAT",
+        "forward_looking_perspective",
+        "analytical_depth"
+      ],
+      "reading_time": "6 min",
+      "snippet_only": true
+    }
+  ]
+}

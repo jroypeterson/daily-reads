@@ -18862,5 +18862,95 @@
     "extraction_tier": "snippet_fallback",
     "passed": true,
     "reason": "McKinsey Health Institute is a high-priority consulting source, and a curated year-in-review spanning longevity, mental health economics, AI in clinical settings, and workforce productivity offers genuine consulting-grade synthesis relevant to the Wildcard slot's cross-domain thinking criteria."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "[scuttleslops] NVDA, Anthropic, OpenAI, LEGO",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article content is a stub/teaser digest of Scuttleblurb's 'slops' roundup \u2014 it contains only brief one-line blurbs and upcoming post lists with no substantive analysis visible in the full text, and it is clearly misassigned to Slot 1 (Healthcare/Biotech) when its relevant content is Tech/AI."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "21 payers suing over 2027 Medicare Advantage star ratings",
+    "source": "Becker's Payer Issues",
+    "url": "https://www.beckerspayer.com/payer/medicare-advantage/5-payers-suing-over-2027-medicare-advantage-star-ratings/",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "The article provides substantive, ticker-specific detail on a $4.4B+ litigation wave across 21 named payers \u2014 including UNH, CVS/Aetna, Centene, and Elevance \u2014 with individual case breakdowns, legal theory, and CMS's novel First Amendment retaliation counter-move, making it highly actionable for managed care investors."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+    "source": "NYT Business (via Reuters/NYT)",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantive and highly relevant to AI competitive dynamics, but it belongs firmly in Slot 3 (Tech/AI) rather than Slot 2 (Finance/Macro), as it covers AI governance, model IP, and competitive dynamics among frontier labs rather than macro moves, earnings, or market-level finance."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Top 10 McKinsey Health Institute articles of 2026",
+    "source": "McKinsey (MHI)",
+    "url": "https://email.mckinsey.com/T/v71000001a2b899b23d937e576e96c566a0/edc82066bc0a49b40000021ef3a0bcc2/edc82066-bc0a-49b4-9ad5-e0b79213e0c7",
+    "extraction_tier": "snippet_fallback",
+    "passed": false,
+    "reason": "This is a year-end listicle/roundup format that is inherently thin and generic \u2014 it aggregates other articles rather than delivering original analysis, making it too shallow for Slot 2 (Finance/Macro) and misaligned with the reader's strong preference for analytical depth and investment-relevant insights."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Trump signs sweeping healthcare package with PBM reforms, Medicare payment fixes into law",
+    "source": "Fierce Healthcare",
+    "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article is a legislative news roundup with thin analytical depth \u2014 it catalogues stakeholder reactions and bill provisions without examining the investment implications for PBM stocks (CVS, CI, UNH), hospital systems, or managed care margins, making it too thin for a reader who prioritizes analytical depth and actionable structural insight."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Interactive Brokers: The Business of Best Execution",
+    "source": "MBI Deep Dives",
+    "url": "https://mbideepdives.substack.com/p/interactive-brokers-the-business",
+    "extraction_tier": "jina",
+    "passed": true,
+    "reason": "This is a substantive, analytically deep long-form business analysis of Interactive Brokers that directly matches the reader's strong preferences for competitive moat analysis, deep business diligence, and structural market insight \u2014 well-suited for Slot 2."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "[scuttleslops] NVDA, Anthropic, OpenAI, LEGO",
+    "source": "Scuttleblurb",
+    "url": "https://www.scuttleblurb.com/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "The article text is a collection of teaser blurbs and table-of-contents snippets from multiple Scuttleblurb digest issues \u2014 there is no substantive analysis visible in the provided content, only headline-level descriptions and upcoming post lists, making it impossible to verify the depth claimed in the shortlist summary."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+    "source": "NYT Business (via Reuters/NYT)",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "extraction_tier": "jina",
+    "passed": false,
+    "reason": "The article is substantive and the story is genuinely important for AI competitive dynamics and IP governance, but the full text is paywalled/truncated \u2014 the actual article content available is just navigation chrome with no reportable substance, making it impossible to verify depth or accuracy, and the reader taste profile flags paywalled content as an AVOID pattern."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "8 charts that show just how broken the U.S. health insurance system really is",
+    "source": "STAT News",
+    "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/",
+    "extraction_tier": "trafilatura",
+    "passed": false,
+    "reason": "This is a healthcare policy/insurance cost explainer that belongs to Slot 1 or Slot 4, not Slot 3 (Tech/AI) \u2014 it contains no AI, technology, or infrastructure content whatsoever."
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "Top 10 McKinsey Health Institute articles of 2026",
+    "source": "McKinsey (MHI)",
+    "url": "https://email.mckinsey.com/T/v71000001a2b899b23d937e576e96c566a0/edc82066bc0a49b40000021ef3a0bcc2/edc82066-bc0a-49b4-9ad5-e0b79213e0c7",
+    "extraction_tier": "snippet_fallback",
+    "passed": true,
+    "reason": "A McKinsey Health Institute year-end roundup covering AI in clinical settings, longevity, and workforce transformation is a high-priority consulting source with structural healthcare themes that match the Wildcard slot's 'consulting insights, cross-domain thinking' criteria and the reader's strong preference for analytical depth and investment-relevant insights."
   }
 ]
